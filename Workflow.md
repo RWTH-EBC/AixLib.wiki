@@ -1,11 +1,9 @@
-We use a workflow similar to that of the Annex 60 Library. Therefore, the following text is taken from [the Annex 60 Wiki](https://github.com/iea-annex60/modelica-annex60/wiki/Workflow-for-code-changes) with minor modifications:
-
 We have two major, **permanently** existing branches:
 
 1. **master** - This branch should always be a stable version. Bugfixes will be merged directly into the master, with changing version number (eg. from 0.1.12 -> 0.1.13, [see Semantic Versioning](http://semver.org/)) and a new release on GitHub.
 2. **development** - Between each each minor (e.g. v0.1.13 -> v0.2.0) and major (e.g. v1.6.5 -> v2.0.0) release the development of new features and minor revision is coordinated in this branch. The targets of each release are documented via Milestones (e.g. Milestone v0.3.0). After all issues of a release Milestone are successfully implemented in the development branch, the development branch is merged into the master, and a new version will be released. The development branch is also kept up to date with the master (bugfixes).
 
-If you want to contribute to AixLib, please follow this workflow:
+If you want to contribute to AixLib, we use a workflow similar to that of the Annex 60 Library. Therefore, the following text is taken from [the Annex 60 Wiki](https://github.com/iea-annex60/modelica-annex60/wiki/Workflow-for-code-changes) with minor modifications:
 
 1.	Open a new issue, and assign it to the one who can address it (which may be you).
 2.	Make a new branch starting from the **development** branch (new features) or from the **master** branch (bugfixes). Call this branch something like issue17_templateBoiler, use the issue number and a brief description of the revised feature/bug.
