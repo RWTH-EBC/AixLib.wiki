@@ -7,25 +7,26 @@
   * If a parameter value can range over a large region, do not provide a default value. Examples are nominal mass flow rates.
   * If a parameter value does not vary significantly but need to be verified by the user, provide a default value by using its start attribute. For example, for a heat exchanger, use
 
-```modelica
 
-         parameter Real eps(start=0.8, min=0, max=1, unit="1")
-           "Heat exchanger effectiveness";
-```
+      ```modelica
+      parameter Real eps(start=0.8, min=0, max=1, unit="1")
+        "Heat exchanger effectiveness";
+      ```
 
-Do not use `parameter Real eps=0.8` as this can lead to errors 
-          that are difficult to detect if a modeller forgets to overwrite
-          the default value of ``0.8`` with the actual value. The model will simulate, 
-          but gives wrong results due to unsuited parameter values and there will be no warning.
-          On the other hand, using ``parameter Real eps(start=0.8)`` will give a warning
-          and hence users can assign better values.
+      Do not use `parameter Real eps=0.8` as this can lead to errors 
+      that are difficult to detect if a modeller forgets to overwrite
+      the default value of ``0.8`` with the actual value. The model will simulate, 
+      but gives wrong results due to unsuited parameter values and there will be no warning.
+      On the other hand, using ``parameter Real eps(start=0.8)`` will give a warning
+      and hence users can assign better values.
   * If a parameter value can be precomputed based on other parameters, set its value to this equation. For example,
 
-```modelica
+      ```modelica
 
          parameter Medium.MassFlowRate m_flow_small(min=0) = 1E-4*m_flow_nominal
          ...
-```
+      ```
+
 
   * If a parameter value should not be changed by a user,
       use the ``final`` keyword.
