@@ -1,6 +1,5 @@
 #  Type Declarations
 -----------------
-
 * Declare all public parameters before protected ones. 
 * Declare variables and final parameters that are not of interest to users as protected.
 * Set default parameter values as follows:
