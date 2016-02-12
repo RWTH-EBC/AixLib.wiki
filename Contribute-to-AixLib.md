@@ -7,4 +7,4 @@ If you are a member of [RWTH-EBC](https://github.com/RWTH-EBC) you can directly 
 * [new release](https://github.com/RWTH-EBC/AixLib/wiki/Release-a-new-version)  
 * [New/improving features](https://github.com/RWTH-EBC/AixLib/wiki/Develop-a-new-feature)
 
-[test](https://github.com/RWTH-EBC/AixLib/wiki/Structure-of-AixLib-repository/branches)
+[test](https://github.com/RWTH-EBC/AixLib/wiki/Structure-of-AixLib-repository#branches)
