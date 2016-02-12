@@ -1,7 +1,10 @@
 #  Type Declarations
 -----------------
-* Declare all public parameters before protected ones. 
+## Protected
+* Declare all public parameters before protected ones.
 * Declare variables and final parameters that are not of interest to users as protected.
+
+## Default Values
 * Set default parameter values as follows:
   * If a parameter value can range over a large region, do not provide a default value. Examples are nominal mass flow rates.
   * If a parameter value does not vary significantly but need to be verified by the user, provide a default value by using its start attribute. For example, for a heat exchanger, use
@@ -26,10 +29,11 @@
          ...
       ```
 
-
-  * If a parameter value should not be changed by a user,
+## Final
+* If a parameter value should not be changed by a user,
       use the ``final`` keyword.
 
+## Start/Min/Max
 * For parameters and variables, provide values for the ``min`` and
    ``max`` attribute where applicable.
    Be aware, that these bounds are not enforced by the simulator.
@@ -45,4 +49,6 @@
 
 * For any variable or parameter that may need to be solved numerically,
    provide a value for the ``start`` and ``nominal`` attribute.
-* Use types from ``Modelica.SIunits`` where possible.
+
+## SIUnits
+* All variables that have a physical correspondence, including physical ratios, must have a unit. Use (derived) SI units, and where possible, use types from `Modelica.SIunits`. Non-SI units are to be kept at an absolute minimum, and they must be declared as `protected`.
