@@ -34,14 +34,13 @@
 * For parameters and variables, provide values for the ``min`` and
    ``max`` attribute where applicable.
    Be aware, that these bounds are not enforced by the simulator.
-   If the ``min`` and ``max`` attribute are set, each violation of the# se bounds
+   If the ``min`` and ``max`` attribute are set, each violation of these bounds
    during the simulation may raise a warning.
 
    Simulators may allow to supress these warnings. In Dymola, violation of
    bounds can be checked using
 
 ```
-
       Advanced.AssertAllInsideMinMax=true;
 ```
 
