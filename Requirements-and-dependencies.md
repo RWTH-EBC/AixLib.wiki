@@ -1,1 +1,8 @@
-coming soon...
+**AixLib** is a Modelica model library for building performance simulations. Therefore, in order to use **AixLib**, you will need a simulation environment supporting the modeling language [Modelica](https://modelica.org/). Currently, we are using the simulation environment [Dymola](http://www.3ds.com/products-services/catia/products/dymola) and try to at least ensure, that **AixLib** opens in [OpenModelica](https://www.openmodelica.org/) without errors. For the future, we plan to support other simulation environments as well.
+
+If you need an introduction to [Modelica](https://modelica.org/), we recommend Michael Tiller's free online book [Modelica by Example](http://book.xogeny.com/).
+
+For working with **AixLib** and its repository, we assume you are familiar with using Git (see our [Git Workflow](https://github.com/RWTH-EBC/AixLib/wiki/Git-workflow)) and Python (e.g. for [running the unit tests](https://github.com/RWTH-EBC/AixLib/wiki/Running-the-unit-tests)), and that you have the necessary software installed on your system.
+
+For all developers, we recommend to install the Python packages [BuildingsPy](https://github.com/lbl-srg/BuildingsPy) and [ModelicaRes](https://github.com/kdavies4/ModelicaRes). We use [BuildingsPy](https://github.com/lbl-srg/BuildingsPy) for [running the unit tests](https://github.com/RWTH-EBC/AixLib/wiki/Running-the-unit-tests) as well as for automating the merge of [AixLib and Annex 60](https://github.com/RWTH-EBC/AixLib/wiki/AixLib-and-Annex-60) and automating the simulation of models with Python. [ModelicaRes](https://github.com/kdavies4/ModelicaRes) is useful for analyzing Modelica result files in Python.
+
