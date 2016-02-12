@@ -1,4 +1,0 @@
-Master
-Development
-Branch/Feature Branch
-Releases
