@@ -1,5 +1,5 @@
 [Home](https://github.com/RWTH-EBC/AixLib/wiki)
-* [Getting started](https://github.com/RWTH-EBC/AixLib/wiki/Getting-started)
+* [Basics](https://github.com/RWTH-EBC/AixLib/wiki/Basics)
    * [Requirements](https://github.com/RWTH-EBC/AixLib/wiki/Requirements-and-dependencies)
    * [AixLib and Annex 60](https://github.com/RWTH-EBC/AixLib/wiki/AixLib-and-Annex-60)
    * [Running the unit tests](https://github.com/RWTH-EBC/AixLib/wiki/Running-the-unit-tests)
