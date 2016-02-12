@@ -50,5 +50,5 @@
 * For any variable or parameter that may need to be solved numerically,
    provide a value for the ``start`` and ``nominal`` attribute.
 
-## SIUnits
+## SI Units
 * All variables that have a physical correspondence, including physical ratios, must have a unit. Use (derived) SI units, and where possible, use types from `Modelica.SIunits`. Non-SI units are to be kept at an absolute minimum, and they must be declared as `protected`.
