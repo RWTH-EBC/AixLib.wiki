@@ -10,7 +10,7 @@ If you are a member of [RWTH-EBC](https://github.com/RWTH-EBC) you can directly 
 5. Increase the version number in [README](https://github.com/RWTH-EBC/AixLib/blob/master/README.md) and [package.mo of **AixLib**](https://github.com/RWTH-EBC/AixLib/blob/master/AixLib/package.mo) in a single commit.
 5. Create a pull request with **master** as _base_ and your branch as _compare_. And assign the pull request to someone for reviewing and merging it into the **master**.
 6. When reviewing other's code, add your comments on the issue tracker. If the revisions need further work, assign these to the original author.
-7. If the revisions are reviewed and correct, accept the pull requests, delete the branch, close the issue and publish a new release with a self explaining release title like "Bugfix in Class Y").
+7. If the revisions are reviewed and correct, accept the pull requests, delete the branch, close the issue and publish a new release with a self explaining release title like "Bugfix in Class Y"). Furthermore, create a pull request with **development** as _base_ and **master** as _compare_, you can accept this pull request by yourself. 
 
 ## New/improve feature
 
