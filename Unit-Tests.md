@@ -4,7 +4,7 @@ A unit test for a Modelica model in our case consists of an example model that i
 
 ### Setting up your system for running the unit tests
 
-This section assumes you are on a Windows system and have Dymola and Python installed. As [BuildingsPy](https://github.com/lbl-srg/BuildingsPy) currently only supports Python 2, the Python installation should be a recent version of Python 2. We are often using [WinPython](https://winpython.github.io/). In this case, make sure to use the `WinPython Command Prompt` when installing packages and running the unit tests.
+This section assumes you are on a Windows system and have Dymola and Python installed. As [BuildingsPy](https://github.com/lbl-srg/BuildingsPy) currently only supports Python 2, the Python installation should be a recent version of Python 2.
 
 In order to run the unit tests of **AixLib** you will need a few things:
 
@@ -12,13 +12,18 @@ In order to run the unit tests of **AixLib** you will need a few things:
 
 When installing [BuildingsPy](https://github.com/lbl-srg/BuildingsPy) (and [ModelicaRes](https://github.com/kdavies4/ModelicaRes)), we recommend to clone their respective repositories. You should then have a local version of them at `<path-to-your-cloned-repository>`.Then install the packages by typing `pip install -e <path-to-your-cloned-repository>` into your `cmd` prompt. This is because other **AixLib** developers will also work with the current master of these packages from the repositories instead of with current official release versions. Therefore, using `pip install buildingspy` or `pip install modelicares` may lead to you using different versions than other **AixLib** developers. 
 
-##### Have pytidylib installed
+##### Have pytidylib installed and `libtidy.dll` set up
 
-This should automatically be collected with the installation of the BuildingsPy package.
+pytidylib should automatically be collected with the installation of the BuildingsPy package. Otherwise, you can install it with `pip install pytidylib`. Unfortunately, on Windows you also have to make sure to set up `libtidy.dll`.
+To do this, follow these steps:
+
+- Download the `libtidy.dll` from [http://www.paehl.com/open_source/?HTML_Tidy_for_Windows](http://www.paehl.com/open_source/?HTML_Tidy_for_Windows) (Click on *LIBTIDY DLL*)
+- Un-zip the file to a directory of your choice (let's call the path `<path-to-your-libtidy.dll>`)
+- Set your `PATH` variable to point to the `libtidy.dll`-file, i.e. add `<path-to-your-libtidy.dll>` to your `PATH` variable (Info from [ http://countergram.com/open-source/pytidylib/docs/index.html]( http://countergram.com/open-source/pytidylib/docs/index.html))
 
 ##### Have [matplotlib](http://matplotlib.sourceforge.net/) and [numpy](http://numpy.scipy.org/) installed
 
-As fundamental changes to these packages happen more rarely, it is ok to install them by simply typing `pip install matplotlib` and `pip install numpy` into your `cmd` prompt. That is just in case you do not have them already installed, which is the default for many Python distributions like [WinPython](https://winpython.github.io/).
+As fundamental changes to these packages happen more rarely, it is ok to install them by simply typing `pip install matplotlib` and `pip install numpy` into your `cmd` prompt. That is just in case you do not have them already installed, which is the default for many Python distributions. In that case, it does not hurt to update to the latest release with `pip install numpy --upgrade` or `pip install matplotlib --upgrade` .
 
 
 
