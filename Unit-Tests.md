@@ -25,6 +25,12 @@ To do this, follow these steps:
 
 As fundamental changes to these packages happen more rarely, it is ok to install them by simply typing `pip install matplotlib` and `pip install numpy` into your `cmd` prompt. That is just in case you do not have them already installed, which is the default for many Python distributions. In that case, it does not hurt to update to the latest release with `pip install numpy --upgrade` or `pip install matplotlib --upgrade` .
 
+##### Have your `PATH` environmental variable point to your Dymola executable
+
+In order to be able to start Dymola for the simulation of the unit test example model, `PATH` must point to the Dymola executable. Therefore, add e.g. `C:\Program Files (x86)\Dymola 2015 FD01\bin64` tp your `PATH` variable.
+
+
+
 
 
 ...this is currently a work in progress.
