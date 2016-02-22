@@ -27,13 +27,35 @@ As fundamental changes to these packages happen more rarely, it is ok to install
 
 ##### Have your `PATH` environmental variable point to your Dymola executable
 
-In order to be able to start Dymola for the simulation of the unit test example model, `PATH` must point to the Dymola executable. Therefore, add e.g. `C:\Program Files (x86)\Dymola 2015 FD01\bin64` tp your `PATH` variable.
+In order to be able to start Dymola for the simulation of the unit test example model, `PATH` must point to the Dymola executable. Therefore, add e.g. `C:\Program Files (x86)\Dymola 2015 FD01\bin64` to your `PATH` variable.
+
+With all this in place, you should be ready to go and be able to run the unit tests.
+
+### Run the unit tests
+
+In order to run the unit tests open a command prompt and `cd` to the directory into which you cloned the **AixLib** repository. Let's call this directory `<path-to-AixLib>`. In `<path-to-AixLib>` there should be the directory `AixLib` that contains the `package.mo` file for the library. Next, `cd` to `AixLib`, so that your command prompt is now at `<path-to-AixLib>\AixLib`. From here, you can run the unit tests by typing `Resources\Scripts\runUnitTests.py`.
+
+As a default, the unit tests simulate the example models and compare the simulation results with the reference results. In addition, the unit tests check the model documentations for correct html syntax. In some cases, it may be useful not to run all functions of the unit tests, but only part of it. For this, the unit test script offers a few modifiers:
+
+##### Run unit tests to validate html syntax only, without simulating models
+
+When updating the documentation of models, it may be faster to only run the html syntax check on the models, without simulating all the models. To do this, run the unit tests with the modifier `--validate-html-only`. Thus, from `<path-to-AixLib>\AixLib` execute `Resources\Scripts\runUnitTests.py --validate-html-only`.
+
+##### Run unit tests in batch mode, without user interaction
+
+In normal operation, the unit tests will require a user interaction if any changes from the reference results are detected. To avoid this user interaction, use the modifier `-b` or `--batch`. Thus, from `<path-to-AixLib>\AixLib` execute `Resources\Scripts\runUnitTests.py -b`.
+
+##### Specify the number of processors available for the unit tests
+
+As default, the unit tests will use all available processors. If you want to limit the number of processors used for the unit tests, use the modifier `-n <number-of-processors>`. Thus, for example for using only 2 processors, from `<path-to-AixLib>\AixLib` execute `Resources\Scripts\runUnitTests.py -n 2`.
+
+##### Run unit tests for a subpackage only, not for all of **AixLib**
+
+Especially for development, it may be useful to only run the unit tests for a specific subpackage, instead of for the whole library. To do this, use the modifier `-s <AixLib.package>`, with `<AixLib.package>` being a model path in dot notation. E.g. to only test the low order building models, from `<path-to-AixLib>\AixLib` execute `Resources\Scripts\runUnitTests.py -s AixLib.Building.LowOrder`. This will test the specified package and all its subpackages.
 
 
+...this is still a work in progress
 
-
-
-...this is currently a work in progress.
 
 
 
