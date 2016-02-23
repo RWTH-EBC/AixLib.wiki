@@ -17,5 +17,5 @@ Parameter and variables names are usually a character, such as `T` for temperatu
 Names of models, blocks and packages should start with an upper-case letter and be a noun or a noun with a combination of adjectives and nouns. Use camel-case notation to combine multiple words, such as `HeatTransfer`.
 
 ## Displayed Names
-- The **instance name** of a component is always displayed in its icon (= text string "%name") in **blue colour**. A connector class has the instance name definition in the diagram layer and not in the icon layer.
-- If displayed, **parameter values**, e.g. resistance, mass, gear ratio, are displayed in the icon in **black colour** in a smaller font size as the instance name.
+The **instance name** of a component is always displayed in its icon (= text string "%name") in **blue colour**. A connector class has the instance name definition in the diagram layer and not in the icon layer.
+If displayed, **parameter values**, e.g. resistance, mass, gear ratio, are displayed in the icon in **black colour** in a smaller font size as the instance name.
