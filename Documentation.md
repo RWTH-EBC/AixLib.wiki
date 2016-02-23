@@ -13,7 +13,7 @@ annotation (Dialog(group="Nominal condition"));
 
 or use
 
-```
+```Modelica
 parameter Types.Dynamics substanceDynamics=energyDynamics "Formulation of substance balance"   
 annotation(Evaluate=true, Dialog(tab = "Assumptions", group="Dynamics"));
 ```
