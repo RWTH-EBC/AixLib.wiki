@@ -5,7 +5,7 @@ Models, Functions and Blocks must be implemented file-wise, i.e. one model, func
 Partial classes and base classes that are not of interest to the user should be stored in a subdirectory called BaseClasses. Each other class except for constants must have an icon
 
 ## Examples
-Examples and validation models should be in directories such as **Valves.Examples** and **Valves.Validations**. A script for the regression tests must be added as described below.
+Examples and validation models should be in directories such as `Valves.Examples` and `Valves.Validations`. A script for the regression tests must be added as described below.
 
 ## Fluid Flow Systems
 In the case of fluid flow systems, implement components by extending the partial classes in Annex60.Fluid.Interfaces.
