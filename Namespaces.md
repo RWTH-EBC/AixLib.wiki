@@ -1,14 +1,14 @@
 ## General
-Class, instance and constant names are written in upper and lower case letters and may contain numbers, e.g., "ElectricCurrent". An underscore is only used at the end of a name to characterize a lower or upper index, e.g., "pin_a".
+Class, instance and constant names are written in upper and lower case letters and may contain numbers, e.g., `ElectricCurrent`. An underscore is only used at the end of a name to characterize a lower or upper index, e.g., `pin_a`.
 
 ## Class Names
 **Class names** start always with an upper case letter.
 
 ## Instance Names
-**Instance names**, i.e., names of component instances and of variables (with the exception of constants), start usually with a lower case letter with only a few exceptions if this is common sense (such as "T" for a temperature variable).
+**Instance names**, i.e., names of component instances and of variables (with the exception of constants), start usually with a lower case letter with only a few exceptions if this is common sense (such as `T` for a temperature variable).
 
 ## Constant Names
-**Constant names**, i.e., names of variables declared with the "constant" prefix, start usually with a upper case letter with only a few exceptions if this is common sense  e.g. pi, cp.
+**Constant names**, i.e., names of variables declared with the `constant` prefix, start usually with a upper case letter with only a few exceptions if this is common sense  e.g. `pi`, `cp`.
 
 ## Parameter and Variable Names
 Parameter and variables names are usually a character, such as `T` for temperature and `p` for pressure, or a combination of the first three characters of a word, such as `higPreSetPoi` for high pressure set point. In Addition see chapter [Variable Naming](https://github.com/RWTH-EBC/AixLib/wiki/Variable-Naming). 
