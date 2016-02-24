@@ -9,7 +9,6 @@
    * [Contribute to AixLib](https://github.com/RWTH-EBC/AixLib/wiki/Contribute-to-AixLib)
        * [Bugfixes](https://github.com/RWTH-EBC/AixLib/wiki/Contribute-to-AixLib#bugfixes)
        * [New features](https://github.com/RWTH-EBC/AixLib/wiki/Contribute-to-AixLib#newimprove-feature)
-       * [Release a new version](https://github.com/RWTH-EBC/AixLib/wiki/Contribute-to-AixLib#new-release)
 * [Modelica Guidelines](https://github.com/RWTH-EBC/AixLib/wiki/Modelica-guidelines)
    * [Namespaces](https://github.com/RWTH-EBC/AixLib/wiki/Namespaces)
        * [Variable Naming](https://github.com/RWTH-EBC/AixLib/wiki/Variable-Naming)
