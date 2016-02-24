@@ -61,7 +61,7 @@ which looks like:
 `</p>`
 `<p align="center">`
 `<img alt="Image of ..."`
-`src="modelica://Annex60/Resources/Images/Fluid/FixedResistances/FixedResistanceDpM.png"/>`
+`src="modelica://AixLib/Resources/Images/Fluid/FixedResistances/FixedResistanceDpM.png"/>`
 `</p>`
 `<p>`
 
@@ -76,7 +76,7 @@ Start headings with `<h4>`.
 
 ## Hyperlinks
 Add hyperlinks to other models using their full name, i.e. use
-`see <a href="modelica://Annex60.Fluid.Sensors.Density"> Annex60.Fluid.Sensors.Density</a>.`
+`see <a href="modelica://AixLib.Fluid.Sensors.Density"> AixLib.Fluid.Sensors.Density</a>.`
 
 ## References
 To refer to names of parameters or variables in the documentation and revision sections, use the syntax `<code>...</code>`. Do not use `<tt>...</tt>`.
