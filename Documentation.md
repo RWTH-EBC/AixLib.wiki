@@ -82,7 +82,7 @@ Add hyperlinks to other models using their full name, i.e. use
 To refer to names of parameters or variables in the documentation and revision sections, use the syntax `<code>...</code>`. Do not use `<tt>...</tt>`.
 
 ## Default Component Name
-Add a default component name, such as `annotation(defaultComponentName="senDen",  )`, to objects that will be used as drag and drop elements, as this automatically assigns them this name
+Add a default component name, such as `annotation(defaultComponentName="senDen", ...)`, to objects that will be used as drag and drop elements, as this automatically assigns them this name
 
 ## Line Length
 Keep the line length to no more than around 80 characters.
@@ -91,7 +91,7 @@ Keep the line length to no more than around 80 characters.
 For complex packages, provide a User's Guide, and reference the User's Guide in Annex60.UsersGuide.
 
 ## FixMe
-Use the string "fixme" within development branches to mark passages, that still needs to be revises (i.e. to improve code, to fix bugs,  ). Before merging a branch into the master, all "fixme"s must be removed. Within the master, no "fixme" shall exist.
+Use the string "fixme" within development branches to mark passages, that still needs to be revises (i.e. to improve code, to fix bugs, ...). Before merging a branch into the master, all "fixme"s must be removed. Within the master, no "fixme" shall exist.
 
 ## HTML-Tags
 Always use html-tags with lower case.
