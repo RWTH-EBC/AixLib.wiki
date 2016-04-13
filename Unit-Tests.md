@@ -54,7 +54,7 @@ As default, the unit tests will use all available processors. If you want to lim
 Especially for development, it may be useful to only run the unit tests for a specific subpackage, instead of for the whole library. To do this, use the modifier `-s <AixLib.package>`, with `<AixLib.package>` being a model path in dot notation. E.g. to only test the low order building models, from `<path-to-AixLib>\AixLib` execute `Resources\Scripts\runUnitTests.py -s AixLib.Building.LowOrder`. This will test the specified package and all its subpackages.
 
 
-#### New Results
+### New Results
 
 You should accept new results for your new unit test and commit these results before submitting a pull request. If results have changed for existing unit tests, only accept the changes if you can explain them and make sure to document the reasons for the change on the issue tracker/ in the pull request.
 
