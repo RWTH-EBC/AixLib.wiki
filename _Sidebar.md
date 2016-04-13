@@ -3,7 +3,6 @@
    * [Requirements](https://github.com/RWTH-EBC/AixLib/wiki/Requirements-and-dependencies)
    * [AixLib and Annex 60](https://github.com/RWTH-EBC/AixLib/wiki/AixLib-and-Annex-60)
    * [Unit Tests](https://github.com/RWTH-EBC/AixLib/wiki/Unit-Tests)
-       * [Running the unit tests](https://github.com/RWTH-EBC/AixLib/wiki/Running-the-unit-tests)
 * [Git Workflow](https://github.com/RWTH-EBC/AixLib/wiki/Git-workflow)
    * [Structure of Repository](https://github.com/RWTH-EBC/AixLib/wiki/Structure-of-AixLib-Repository)
    * [Contribute to AixLib](https://github.com/RWTH-EBC/AixLib/wiki/Contribute-to-AixLib)
