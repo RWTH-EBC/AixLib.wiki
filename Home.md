@@ -8,4 +8,7 @@ The Wiki is divided into three main parts:
 | [Git Workflow](https://github.com/RWTH-EBC/AixLib/wiki/Git-workflow)  | How to manage working with Git and AixLib |
 | [Modelica Guidelines](https://github.com/RWTH-EBC/AixLib/wiki/Modelica-guidelines) | What to consider when developing new or improving existing models |
 
+###Hackday
+Here go the notes for our hackday
+
 
