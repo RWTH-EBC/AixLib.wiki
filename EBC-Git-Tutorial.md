@@ -40,7 +40,14 @@ Instead of just making changes (intentional or accidental) on the one version of
 
 You can use Git for version control on your local machine to better manage your files helping with the **History** issue mentioned above, but in order to also address the **Danger** of losing your work locally and to work in **Collaboration** with others, we will need to exchange data with a server. Let's use a similar visualization as introduced above to illustrate this concept: 
 
-![04_server](https://cloud.githubusercontent.com/assets/5516900/16151368/d7aece56-349c-11e6-9290-32d55c7630c2.png)
+![05_serverr_stage](https://cloud.githubusercontent.com/assets/5516900/16151700/bc2d3b20-349e-11e6-8c81-e44f4b1706e8.png)
+
+Git is a centralized version control system. This means that your local computer as well as the server and any other computers working on a given project will have a full copy of the repo on their systems. If you are used to working with SVN (another version control system, but a centralized one), this is a notable difference. In Git, you can start new branches, save your commits and checkout alternative versions all locally without being connected to the server. This is great e.g. for working on a train without Wi-Fi, but we will have to keep in mind to actively synchronize our work with the server. We will get to this. 
+
+In addition to the repositories on your local computer and on the server, the figure above shows a part called "working copy". We will use this term to refer to what you are actually seeing in your Windows explorer like we showed in the first figure of this document. You will notice any Git repositories in your file system by a folder named `.git` in the top-level directory of the repo (you may have to tell Windows to show you hidden folders for this). When you checkout different branches from your local repo, the working copy will appear to "magically" change to the version that was last committed into this branch. It is absolutely important to understand how the working copy and the repository interact. Please note:
+* If you make changes to your local files in your working copy, neither the repo on your local machine nor the one on the server are directly affected by this.
+* Changes in your working copy have to be actively committed into your local repository.
+* Changes in the working copy can be undone and any commit from the repo can be retrieved into the working copy.
 
 
 
