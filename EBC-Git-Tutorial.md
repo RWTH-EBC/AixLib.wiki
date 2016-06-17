@@ -24,4 +24,15 @@ Unfortunately, before getting our hands on an example that demonstrates how to u
 
 If your computer is running a Windows system, you are used to files being displayed in the explorer. For a local copy of **AixLib**, this may look something like this:
 
+![File system screenshot](https://cloud.githubusercontent.com/assets/5516900/16150660/b4608894-3498-11e6-9ac7-442ab3c4fb1a.png)
+
+Let's imagine all these files at a specific moment in time (a "snapshot" of the entire file system within a given parent directory) to be represented by a blue dot that looks like this:
+
+![A blue dot representing the a snapshot of the file system](https://cloud.githubusercontent.com/assets/5516900/16150744/413e13d0-3499-11e6-9eac-e0e38728b66e.png)
+
+What a version control system like Git does is that it allows us to save, organize and manage many of such snapshots within a *repository*. We may visualize the concept of such a *repository* (or *repo* in short) like this:
+
+![Concept drawing of the repository](https://cloud.githubusercontent.com/assets/5516900/16150788/a09a27ec-3499-11e6-9549-4a4db6a57518.png)
+
+Instead of just making changes (intentional or accidental) on the one version of the files that the explorer view offers us and hoping for the best, a version-controlled *repo* enables (and encourages) us to save such snapshots, giving us a timeline of changes that we can inspect and go back in, if we want to undo some changes.
 
