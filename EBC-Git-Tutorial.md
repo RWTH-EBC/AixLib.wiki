@@ -147,6 +147,16 @@ Agreed? Ok, then let's do our first commit. To do this, we have at least to opti
 
 ![17_commit](https://cloud.githubusercontent.com/assets/5516900/16155747/24e915fa-34b1-11e6-998b-ec5e118499e5.gif)
 
+## Pushing our changes from the local repo to the server
+
+So far, we have made a first commit to our local repo. If you have also done these steps on your own, you can see that your repo on the server is still empty. In order to get the two repos back in synch, we will send our local changes to the server repo. In Git-lingo, this is called to *push* the local changes to the server. The corresponding git command is `git push`. But in order to tell our local Git repo, which server and branch to push to, we have to add two more keywords to `git push`. The first can be interpreted as the "address" where to send our package of data. Such a connection is called a *remote*. When cloning from a server, Git automatically sets a remote with the name `origin` to the server. You can add many more remotes and juggle your data with multiple server repos, but we will not cover that here. Instead, we are satisfied to push to the server's `master` branch by using `git push origin master` for the moment. Here is our concept view of this step:
+
+![18_push](https://cloud.githubusercontent.com/assets/5516900/16155996/4e624c5c-34b2-11e6-91be-cb631d4c5e38.png)
+
+In the console, this will look like this:
+
+![19_push](https://cloud.githubusercontent.com/assets/5516900/16156027/7dd4d270-34b2-11e6-8aab-016ac7dd3219.gif)
+
 
 
 
