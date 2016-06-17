@@ -49,5 +49,16 @@ In addition to the repositories on your local computer and on the server, the fi
 * Changes in your working copy have to be actively committed into your local repository.
 * Changes in the working copy can be undone and any commit from the repo can be retrieved into the working copy.
 
+Unfortunately, it will get just one step more complicated before we can start working with Git: We cannot directly commit from our working copy into the local repo. First, we have to *stage* all files we want to include in our commit. We are aware that this may seem unneccessary in the beginning, but you will get used to it and see that it makes sense in order to bundle different changes into different commits to make your history clearer and easier to understand and retrack.
+
+# Different servers
+
+There are several options where the server repository may be hosted. Obviously, there is *GitHub* ([https://github.com/](https://github.com/)). GitHub is probably the most popular service for hosting Git repos. All open-source projects are hosted on GitHub for free, closed-source projects have to be paid. We use GitHub for all our open-source projects like [AixLib](https://github.com/RWTH-EBC/AixLib) and [TEASER](https://github.com/RWTH-EBC/TEASER) (and there's always more to come!).
+
+In addition, RWTH Aachen University runs its own Git Server called RWTH GitLab at [https://git.rwth-aachen.de/](https://git.rwth-aachen.de/). You can log in to RWTH GitLab with your TIM account, making it ideal for starting your own projects (e.g. for your thesis). 
+
+Another very important aspect about these Git servers is that they offer a web-view of your repository, integrating an issue tracker, pull requests, network-graphs and much more with your files. 
+
+# 
 
 
