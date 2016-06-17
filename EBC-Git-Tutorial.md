@@ -90,9 +90,19 @@ At this moment, the repo is empty and exists only on the server. Using the visua
 ## Cloning the repo to my local machine
 
 Now we want to start working with this repository. In a limited way, some Git platforms will allow us to modify files 
-on their web interface, but usually we will want to have the repo locally and work there. Thus, we *clone* the repo to our local machine. To do that, we use the command `git clone <server address of our new repo>` in the command prompt:
+on their web interface, but usually we will want to have the repo locally and work there. Thus, we *clone* the repo to our local machine. To do that, we use the command `git clone <server address of our new repo>` in the command prompt (right-click on the image and chose "show image" for a larger version):
 
 ![11_clone](https://cloud.githubusercontent.com/assets/5516900/16154153/e0477fb0-34a9-11e6-8280-e3e211c024fe.gif)
+
+We do get a warning that we seem to have cloned an empty repository, but as this is what we expected, we will not worry about that. Instead, let's go back to the concept view to see what happened:
+
+![10_clone](https://cloud.githubusercontent.com/assets/5516900/16154278/632f4250-34aa-11e6-85ae-62b3765f3121.png)
+
+With `git clone https://...` we created a local repository that is linked to the server repo by the address we gave with the command. Now, the repo exists twice, on the server, and on our local machine. Also, the working copy that we can see in the Windows file system shows us the empty repo. we see a directory that is empty except for the `.git` folder, that indicates that this directory is in fact a git repo:
+
+![12_files](https://cloud.githubusercontent.com/assets/5516900/16154403/f3d9c438-34aa-11e6-8fea-d85c2d0e5f3a.png)
+
+
 
 
 
