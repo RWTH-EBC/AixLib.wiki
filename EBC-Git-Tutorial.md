@@ -157,7 +157,19 @@ In the console, this will look like this:
 
 ![19_push](https://cloud.githubusercontent.com/assets/5516900/16156027/7dd4d270-34b2-11e6-8aab-016ac7dd3219.gif)
 
+As a response, we see that we successfully pushed from our local `master` to the server repo's `master`
 
+Checking back with the server, we see that we were indeed successful:
+
+![20_server](https://cloud.githubusercontent.com/assets/5516900/16156117/e5cf0120-34b2-11e6-938e-abc43e9014cc.png)
+
+## Working with the issue tracker
+
+We already mentioned, that in addition to the repo itself, servers like GitHub and RWTH GitLab offer us additional services. One of the most important such services is the issue tracker. This allows us to define workflows that are better to manage and facilitating collaboration as well as quality control. Often, workflows are defined in a project's Wiki. It is not a bad idea to take a minute and have a look at the workflow definitions of [AixLib](https://github.com/RWTH-EBC/AixLib/wiki/Contribute-to-AixLib), [the Annex 60 library](https://github.com/iea-annex60/modelica-annex60/wiki/Workflow-for-code-changes), [BuildingSystems](https://github.com/UdK-VPT/BuildingSystems/wiki/How-To-Bug), or [IDEAS](https://github.com/open-ideas/IDEAS/wiki/Style-Guide-and-GitHub-Good-Practice).
+
+A general idea for working on existing projects (let's assume our example project is by now also quite "existing") is to first create an issue on the project's issue tracker and describe briefly what you intend to do. The issue will automatically be assigned by the system with a number. Now we can create a branch, usually naming it after the issue and its number and start working. In our example, let's create an issue to announce that we will add some text to our empty text file:
+
+![21_issue](https://cloud.githubusercontent.com/assets/5516900/16156476/bec66eae-34b4-11e6-99fd-8d3c054ea52b.gif)
 
 
 
