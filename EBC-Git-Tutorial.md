@@ -87,7 +87,7 @@ At this moment, the repo is empty and exists only on the server. Using the visua
 
 ![09_start](https://cloud.githubusercontent.com/assets/5516900/16153880/9410830e-34a8-11e6-93fa-558667fc5ae1.png)
 
-## Cloning the repo to my local machine
+## Cloning the repo to our local machine
 
 Now we want to start working with this repository. In a limited way, some Git platforms will allow us to modify files 
 on their web interface, but usually we will want to have the repo locally and work there. Thus, we *clone* the repo to our local machine. To do that, we use the command `git clone <server address of our new repo>` in the command prompt (right-click on the image and chose "show image" for a larger version):
@@ -101,6 +101,53 @@ We do get a warning that we seem to have cloned an empty repository, but as this
 With `git clone https://...` we created a local repository that is linked to the server repo by the address we gave with the command. Now, the repo exists twice, on the server, and on our local machine. Also, the working copy that we can see in the Windows file system shows us the empty repo. we see a directory that is empty except for the `.git` folder, that indicates that this directory is in fact a git repo:
 
 ![12_files](https://cloud.githubusercontent.com/assets/5516900/16154403/f3d9c438-34aa-11e6-8fea-d85c2d0e5f3a.png)
+
+## Commiting a text file to the repo
+
+### Creating example1.txt
+
+Now we can start to demonstrate a few Git features and workflows. First we'll add an empty text file to the working copy (The green symbol on the newly created text file is added by Tortoise Git, a GUI that we will talk about in a short while. Please ignore the symbol for now):
+
+![13_newfile](https://cloud.githubusercontent.com/assets/5516900/16154534/a136e660-34ab-11e6-89e5-7aca9feb1a42.gif)
+
+Remember that this change until now only affects the working copy. The repo has noticed the change, but has not yet done anything to save or manage our new file within its history.
+
+### Checking the current status of working copy and repo
+
+We can use `git status` to get some information about the current state of our working copy and the repo:
+
+![15_status](https://cloud.githubusercontent.com/assets/5516900/16154859/fd048118-34ac-11e6-996e-6bbdf32c416f.gif)
+
+As a response, git tells us that we are on branch `master`, that there are untracked files (`example1.txt`) and that nothing is currently added to commit, meaning that the stage is currently empty.
+
+### Adding the text file to the stage
+
+Before we can commit the file into the repo, first we will thus have to add it to the stage. On a concept level, we are trying to do this:
+
+![14_add](https://cloud.githubusercontent.com/assets/5516900/16154906/3c7c4dda-34ad-11e6-817e-5e68d3e09927.png)
+
+To add the file to the stage, we use the command `git add example1.txt`. After checking again with `git status`, we see that the file is now staged for commit.
+
+![16_add](https://cloud.githubusercontent.com/assets/5516900/16154950/6fe3978c-34ad-11e6-9608-079e05d05fea.gif)
+
+### Committing the file
+
+Now, finally, we are ready to commit the file to our local repo. Again, this is what we are trying to do:
+
+![15_commit](https://cloud.githubusercontent.com/assets/5516900/16155069/f5faed5c-34ad-11e6-9351-010141427da9.png)
+
+Before we actually commit the file to the repo, let's take a second to reflect on what this will do. We will save a snapshot into the history of our project. For this example project, the requirements may not be too strict, but let's have a look into a larger project like **AixLib**. You can see the history of all commits made to the `master` branch at [https://github.com/RWTH-EBC/AixLib/commits/master](https://github.com/RWTH-EBC/AixLib/commits/master). You can browse through all code changes and retrack the history of each individual file. This may be necessary, when trying to determine when and why a change was made that later turned out to cause unwanted side effects. For this, the history built by our commits is a crucial tool. With this in mind, you can see that there are two important aspects for commits:
+
+* A good commit message
+* Keeping your commits small, comprehensible and well-structured.
+
+You have to write the commit message for you commit manually. Please write this message in the most useful way for your collaborators and your future self you can come up with. Also, it helps a great deal if you structure your commits in small units. Making many changes to your code today? Make a commit for each task separately rather than one large commit before leaving work and it will be much easier to retrack the history for you and others.
+
+Agreed? Ok, then let's do our first commit. To do this, we have at least to options. First, let's do the faster one. Committing in general is done by using `git commit`. We can directly add the commit message with the `-m modifier`. For example, we can now type `git commit -m "<My commit message>"` (e.g. `git commit -m "Add an empty example text file"`). Like so:
+
+![17_commit](https://cloud.githubusercontent.com/assets/5516900/16155747/24e915fa-34b1-11e6-998b-ec5e118499e5.gif)
+
+
 
 
 
