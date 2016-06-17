@@ -69,5 +69,24 @@ Now you are almost ready to use Git for version control. For this tutorial we wi
 
 ![06_path](https://cloud.githubusercontent.com/assets/5516900/16152765/9cde5a92-34a3-11e6-8ff0-53feafd4bf23.gif)
 
+# A simple Git example
+
+For this example, we will use the RWTH GitLab Server. But if you have no access to that server, any other Git Server is pretty similar.
+
+After logging in to RWTH GitLab at [https://git.rwth-aachen.de/](https://git.rwth-aachen.de/) we can start a new project by clicking on the green button:
+
+![07_new_project](https://cloud.githubusercontent.com/assets/5516900/16153588/3e0957ac-34a7-11e6-9227-8a0d15eb32f2.png)
+
+We can then fill in project name, description, chose a privacy setting and create the project:
+
+![08_project](https://cloud.githubusercontent.com/assets/5516900/16153753/e9f940b8-34a7-11e6-8fcc-3f4bf93afb04.gif)
+
+
+
+
+
+
+
+
 
 
