@@ -171,6 +171,44 @@ A general idea for working on existing projects (let's assume our example projec
 
 ![21_issue](https://cloud.githubusercontent.com/assets/5516900/16156476/bec66eae-34b4-11e6-99fd-8d3c054ea52b.gif)
 
+## Creating a new branch and commiting changes
+
+For the next steps, we will assume our example project to be a bit larger than it is. Let's imagine, this is a large open-source project used by people who rely on a stable version in the `master` branch for their work. We have now informed them with our issue #1 that we intend to make changes to the repo. In order to have the stable `master` running while we work hard on issue #1, we will split the development's timeline by creating a new parallel branch. In our case, we will call the new branch `issue1_text`. This is what we will try to do:
+
+![22branch](https://cloud.githubusercontent.com/assets/5516900/16156701/c0e4da9e-34b5-11e6-9c0b-401932399125.png)
+
+We will create and switch our working copy to a new branch by typing `git checkout -b issue1_text`:
+
+![23branch](https://cloud.githubusercontent.com/assets/5516900/16156856/60421656-34b6-11e6-87db-afd9c6348e17.gif)
+
+As a result, our local working copy will look the same in the explorer view, but the repo is now in a parallel branch. That means that no matter what we do in this branch, the empty file in the `master` will be safe and unaffected.
+
+Next, we add some text to the example file:
+
+![24text](https://cloud.githubusercontent.com/assets/5516900/16157052/45e5dbac-34b7-11e6-82bb-0a2dda983de4.gif)
+
+Again, we have to stage the changes before committing. In order to net let this become boring, we use a new command for that `git add .`. This adds all changed files to the stage. But note that it does not stage deleted files. To really add all changes, use `git add --all`. But please be careful with this an do not commit changes you did not do intentionally. This is e.g. important with Modelica files if you work in Dymola. Dymola tends to add white space changes to files you did not explicitly work on. Those changes should not be committed.
+
+![25stage](https://cloud.githubusercontent.com/assets/5516900/16157114/7d9bae5a-34b7-11e6-8eb5-d36a386fff12.gif)
+
+And now, we will use the second way of writing our commit message. If we only run `git commit` without the `-m` modifier, a text editor will open. We can write after pressing e.g. `i` for `insert` mode, exit insert mode by pressing `ESC` and save the changes by typing `:wq` (maybe meaning `write` and `quit`). Have look:
+
+![26commit](https://cloud.githubusercontent.com/assets/5516900/16157412/bc5c6b38-34b8-11e6-9409-b845c5d04ddd.gif)
+
+The nice thing about this editor, apart from reminding us of earlier computing days, is that it's coloring reminds us to keep the first line of the commit message below 80 characters of length, an empty second line and restarting text add the third line if we want to add more info. This is good style, as it will comply with many server websites and make browsing the history easier. Also, note that we included a reference to issue one by typing `For #1`. This will magically mention the commit in our issue tracker once we have pushed our changes. After pushing with `git push origin issue1_text`
+
+![27push](https://cloud.githubusercontent.com/assets/5516900/16157499/1d1e8b68-34b9-11e6-9e39-de0da35bff92.gif)
+
+Our issue tracker mentions the commit as:
+
+![28_issue](https://cloud.githubusercontent.com/assets/5516900/16157543/4256fda2-34b9-11e6-9ef1-5ef1d0bd2a1f.png)
+
+This is useful to show others following the issue that there is ongoing work here.
+
+
+
+
+
 
 
 
