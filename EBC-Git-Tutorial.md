@@ -73,14 +73,26 @@ Now you are almost ready to use Git for version control. For this tutorial we wi
 
 For this example, we will use the RWTH GitLab Server. But if you have no access to that server, any other Git Server is pretty similar.
 
+## Creating a new project on the server
+
 After logging in to RWTH GitLab at [https://git.rwth-aachen.de/](https://git.rwth-aachen.de/) we can start a new project by clicking on the green button:
 
 ![07_new_project](https://cloud.githubusercontent.com/assets/5516900/16153588/3e0957ac-34a7-11e6-9227-8a0d15eb32f2.png)
 
-We can then fill in project name, description, chose a privacy setting and create the project:
+We can then fill in project name, description (it says optional, but please always provide a description), chose a privacy setting and create the project:
 
 ![08_project](https://cloud.githubusercontent.com/assets/5516900/16153753/e9f940b8-34a7-11e6-8fcc-3f4bf93afb04.gif)
 
+At this moment, the repo is empty and exists only on the server. Using the visualization scheme from above, the situation is this:
+
+![09_start](https://cloud.githubusercontent.com/assets/5516900/16153880/9410830e-34a8-11e6-93fa-558667fc5ae1.png)
+
+## Cloning the repo to my local machine
+
+Now we want to start working with this repository. In a limited way, some Git platforms will allow us to modify files 
+on their web interface, but usually we will want to have the repo locally and work there. Thus, we *clone* the repo to our local machine. To do that, we use the command `git clone <server address of our new repo>` in the command prompt:
+
+![11_clone](https://cloud.githubusercontent.com/assets/5516900/16154153/e0477fb0-34a9-11e6-8280-e3e211c024fe.gif)
 
 
 
