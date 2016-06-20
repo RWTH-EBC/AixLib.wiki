@@ -209,6 +209,8 @@ This is useful to show others following the issue that there is ongoing work her
 
 Let's assume we are satisfied with our work in branch `issue1_text` and want to make this development available to all users by taking the changes from the branch into the `master`. To combine the developments of two branches and continue with one single common timeline in one single branch is called to *merge* one branch into another branch. In our case, we want to *merge* branch `issue1_text` into the `master` branch. In a good Git workflow we often do not do this directly, but first issue a formal *request* for what we want to do. In projects in which 2 or more people collaborate, this is a good way to have some quality control. The developer of the new features or bug fixes usually issues a request, so that a second person can check the code, make comments, and finally accepts or declines the request. More info on e.g. the workflow of **AixLib** can be found here: [https://github.com/RWTH-EBC/AixLib/wiki/Contribute-to-AixLib](https://github.com/RWTH-EBC/AixLib/wiki/Contribute-to-AixLib). 
 
+### Merge Requests / Pull Requests
+
 The *request* we have been referring to is called a *Pull Request* on GitHub and *Merge Request* at GitLab. Apart from the name difference, the procedure is quite the same. The requests can be created on the projects webpage. For **AixLib** on GitHub, you can have a look at the pull requests at [https://github.com/RWTH-EBC/AixLib/pulls](https://github.com/RWTH-EBC/AixLib/pulls). For our example, creating a merge request can look something like this:
 
 ![28_merge](https://cloud.githubusercontent.com/assets/5516900/16190132/06590fc6-36de-11e6-87ac-98da523910b9.gif)
@@ -218,6 +220,8 @@ As shown above, we click to create a *New Merge Request*. In the next page, we s
 In this case, Peter accepted the request directly. We can see the merging of our two branches (and their "timelines") visualized by clicking on *Commits* in GitLab's left-aligned menu and choosing the *Network* view in the top menu:
 
 ![30merge](https://cloud.githubusercontent.com/assets/5516900/16190455/a53905be-36df-11e6-85f8-574d69cb2017.png)
+
+### Pull changes from the server to the local repo
 
 So now we have successfully merged the two branches on our server repo on GitLab. But we have to keep in mind, that this does not directly affect our local repo. The current state in our concept view can be shown like this:
 
@@ -235,6 +239,9 @@ Now our local working copy is back on the master, enabling us to pull the server
 
 ![34_pull](https://cloud.githubusercontent.com/assets/5516900/16191363/23c718e0-36e4-11e6-8747-95524656eaf3.png)
 
+Just like with the `git push` command, we use the name of the `remote` (by default, that is `origin`) and the name of the branch we want to *pull* (in our example: `master`) to construct the *pull command* to be `git pull origin master`. We can think of this command as if it were "Please `git`, `pull` the `master` branch from the remote at `origin` and merge it with the current state of my working copy". In action, this looks like this:
+
+![35 pull](https://cloud.githubusercontent.com/assets/5516900/16191589/4c7e92bc-36e5-11e6-9443-1ce0347b4555.gif)
 
 
 
