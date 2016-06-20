@@ -205,7 +205,13 @@ Our issue tracker mentions the commit as:
 
 This is useful to show others following the issue that there is ongoing work here.
 
+## Merging a branch back into the master
 
+Let's assume we are satisfied with our work in branch `issue1_text` and want to make this development available to all users by taking the changes from the branch into the `master`. To combine the developments of two branches and continue with one single common timeline in one single branch is called to *merge* one branch into another branch. In our case, we want to *merge* branch `issue1_text` into the `master` branch. In a good Git workflow we often do not do this directly, but first issue a formal *request* for what we want to do. In projects in which 2 or more people collaborate, this is a good way to have some quality control. The developer of the new features or bug fixes usually issues a request, so that a second person can check the code, make comments, and finally accepts or declines the request. More info on e.g. the workflow of **AixLib** can be found here: [https://github.com/RWTH-EBC/AixLib/wiki/Contribute-to-AixLib](https://github.com/RWTH-EBC/AixLib/wiki/Contribute-to-AixLib). 
+
+The *request* we have been referring to is called a *Pull Request* on GitHub and *Merge Request* at GitLab. Apart from the name difference, the procedure is quite the same. The requests can be created on the projects webpage. For **AixLib** on GitHub, you can have a look at the pull requests at [https://github.com/RWTH-EBC/AixLib/pulls](https://github.com/RWTH-EBC/AixLib/pulls). For our example, creating a merge request can look something like this:
+
+![28_merge](https://cloud.githubusercontent.com/assets/5516900/16190132/06590fc6-36de-11e6-87ac-98da523910b9.gif)
 
 
 
