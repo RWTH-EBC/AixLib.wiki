@@ -223,10 +223,17 @@ So now we have successfully merged the two branches on our server repo on GitLab
 
 ![31_merge](https://cloud.githubusercontent.com/assets/5516900/16190586/6346fcaa-36e0-11e6-9cab-cada02d67c1b.png)
 
-In order to get the changes from the server repo to our local repo, we have to actively ask for them. Above, we *pushed* our local changes to the server repo. In a similar way, we will now *pull* the changes on the server back to our local repo. But calling `git status` again on our local repo reminds us, that our checked out working copy is still on branch `issue1_text`:
+In order to get the changes from the server repo to our local repo, we have to actively ask for them. Above, we *pushed* our local changes to the server repo. In a similar way, we will now *pull* the changes on the server back to our local repo. But calling `git status` again on our local repo reminds us, that our checked out working copy is still on branch `issue1_text` (you can also see this in the drawing above, where the working copy has that branch's background color):
 
 ![32_status](https://cloud.githubusercontent.com/assets/5516900/16190923/ea7755e8-36e1-11e6-8fee-3059e60f5ed0.gif)
 
+And of course, branch `issue1_text` has not been changed on the server repo. The changes affected the server's `master` branch, into which we merged branch `issue1_text`. What we actually want now is to *pull* the latest changes from the server's `master` branch into our local `master` branch. To do that, we thus switch back our local working copy to the master branch. We can do this by calling `git checkout master`:
+
+![33_master](https://cloud.githubusercontent.com/assets/5516900/16191065/b9cc9cfe-36e2-11e6-87ea-d8f3d675996a.gif)
+
+Now our local working copy is back on the master, enabling us to pull the server's master:
+
+![34_pull](https://cloud.githubusercontent.com/assets/5516900/16191363/23c718e0-36e4-11e6-8747-95524656eaf3.png)
 
 
 
