@@ -213,6 +213,21 @@ The *request* we have been referring to is called a *Pull Request* on GitHub and
 
 ![28_merge](https://cloud.githubusercontent.com/assets/5516900/16190132/06590fc6-36de-11e6-87ac-98da523910b9.gif)
 
+As shown above, we click to create a *New Merge Request*. In the next page, we select our *source branch* and the *target branch* we want to merge into. In our case, as mentioned above, we want to *merge* branch `issue1_text` into the `master` branch. Then we give a quick description of what this merge request addressed, including a reference to the issue we have created before to document our intented developments. Finally, we assign one of our colleagues (in this case we assigned Peter) to check our code, give feedback and accept or decline the request.
+
+In this case, Peter accepted the request directly. We can see the merging of our two branches (and their "timelines") visualized by clicking on *Commits* in GitLab's left-aligned menu and choosing the *Network* view in the top menu:
+
+![30merge](https://cloud.githubusercontent.com/assets/5516900/16190455/a53905be-36df-11e6-85f8-574d69cb2017.png)
+
+So now we have successfully merged the two branches on our server repo on GitLab. But we have to keep in mind, that this does not directly affect our local repo. The current state in our concept view can be shown like this:
+
+![31_merge](https://cloud.githubusercontent.com/assets/5516900/16190586/6346fcaa-36e0-11e6-9cab-cada02d67c1b.png)
+
+In order to get the changes from the server repo to our local repo, we have to actively ask for them. Above, we *pushed* our local changes to the server repo. In a similar way, we will now *pull* the changes on the server back to our local repo. But calling `git status` again on our local repo reminds us, that our checked out working copy is still on branch `issue1_text`:
+
+![32_status](https://cloud.githubusercontent.com/assets/5516900/16190923/ea7755e8-36e1-11e6-8fee-3059e60f5ed0.gif)
+
+
 
 
 
