@@ -1,7 +1,10 @@
 Thanks for contributing to the **AixLib**, the following page describes tasks and responsibilites by changing code.
 We encourage you to follow this workflow, which is inspired by [Annex60](https://github.com/iea-annex60/modelica-annex60), [BuildingSystem](https://github.com/UdK-VPT/BuildingSystems) and [IDEAS](https://github.com/open-ideas/IDEAS).
 
-If you are not familiar with Git we suggest to have a look at the basics. Some useful pages are:
+If you are not familiar with Git we suggest to have a look at the basics. We created a Git tutorial specifically from the perspective of students at EBC:
+* [Tutorial EBC-Git-101](https://github.com/RWTH-EBC/EBC-Tutorials/tree/master/EBC-Git-101)
+
+Some other useful pages are:
 * [Why do engineers need version control?](http://blog.xogeny.com/blog/version-control/ )
 * [Set Up Git - (GitHub help page)](https://help.github.com/articles/set-up-git/)
 * [Git tutorial by Roger Dudler](http://rogerdudler.github.io/git-guide/)
