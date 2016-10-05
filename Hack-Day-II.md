@@ -1,3 +1,10 @@
+Overview of models in HVAC:
+- ActiveWalls: Panelheating_1d_Dis, Panel_Dis1D, Contributor
+- BufferStorage: BufferStorageHeatingCoils
+- Compressor
+
+
+
 Workflow:
 
 - Check for example files demonstrating the use of the chosen component
