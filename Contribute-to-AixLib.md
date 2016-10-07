@@ -28,3 +28,6 @@ Whenever you accept a pull request into the master, you need to make sure to pub
 ### As a reviewer:
 1. When reviewing others code, add your comments on the issue tracker. If the revisions need further work, assign these to the original author.
 2. If the revisions are reviewed and correct, accept the pull requests, delete the branch and close the issue.
+
+***
+[Behind the Scenes](https://github.com/RWTH-EBC/AixLib/wiki/Behind-the-Scenes)
