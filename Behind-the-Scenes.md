@@ -4,7 +4,7 @@ Well, [github.com](https://github.com) comes with a lot of helpful feature to or
 
 Every **new feature** or **bugfix** follows the workflow defined in [Contribute to AixLib](https://github.com/RWTH-EBC/AixLib/wiki/Contribute-to-AixLib). This should ensure that every **issue** is assigned to at least one **responsible person**. 
 
-**Flags** help us organizing broader tasks, indicate who might be helpful and allow filtering the issues' list.
+[**Labels**](https://github.com/RWTH-EBC/AixLib/labels) help us organizing broader tasks, indicate who might be helpful and allow filtering the issues' list.
 
 All feature developments are assigned to a [**milestone**](https://github.com/RWTH-EBC/AixLib/milestones) that in turn marks a [**new release**](https://github.com/RWTH-EBC/AixLib/wiki/Structure-of-AixLib-Repository#Versions).
 
