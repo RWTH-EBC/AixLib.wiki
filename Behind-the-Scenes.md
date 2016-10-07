@@ -2,7 +2,7 @@ You are a member of our Institute or you simply would like to now how we maintai
 
 Well, [github.com](https://github.com) comes with a lot of helpful feature to organize and automate your workflow.
 
-Every new feature follows the workflow defined in 
+Every new feature or bugfix follows the workflow defined in [Contribute to AixLib](https://github.com/RWTH-EBC/AixLib/wiki/Contribute-to-AixLib). This should ensure that every issue is assigned to at least one responsible person. Flags help us organizing broader tasks, indicate who might be helpful and allow filtering the issues' list. All feature developments are assigned to a milestone that in turn marks a new release.
 
 
 ## Bugfixes and features
