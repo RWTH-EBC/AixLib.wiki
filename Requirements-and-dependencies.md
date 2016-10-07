@@ -8,3 +8,5 @@ For all developers, we recommend to install the Python packages [BuildingsPy](ht
 
 When installing [BuildingsPy](https://github.com/lbl-srg/BuildingsPy) and [ModelicaRes](https://github.com/kdavies4/ModelicaRes) on Windows, we recommend to clone their respective repositories and install the packages by typing `pip install -e <path-to-your-cloned-repository>` into your `cmd` prompt. This is because other **AixLib** developers will also work with the current master of these packages from the repositories instead of with current official release versions. Therefore, using `pip install buildingspy` or `pip install modelicares` may lead to you using different versions than other **AixLib** developers. 
 
+***
+[AixLib and Annex 60](https://github.com/RWTH-EBC/AixLib/wiki/AixLib-and-Annex-60)
