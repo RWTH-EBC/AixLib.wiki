@@ -6,7 +6,7 @@ Every **new feature** or **bugfix** follows the workflow defined in [Contribute 
 
 **Flags** help us organizing broader tasks, indicate who might be helpful and allow filtering the issues' list.
 
-All feature developments are assigned to a **milestone** that in turn marks a **new release**.
+All feature developments are assigned to a **milestone** that in turn marks a [**new release**](https://github.com/RWTH-EBC/AixLib/wiki/Structure-of-AixLib-Repository#Versions).
 
 
 ## Bugfixes and features
