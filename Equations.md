@@ -36,3 +36,6 @@ Next, translate the model again to see what functions cannot be differentiated s
 
 ## If... ElseIf... Else
 Each `if ... elseif` section needs an `else` condition even if the `else` condition contains just a message like `"This should never happen"`.
+
+***
+[Functions](https://github.com/RWTH-EBC/AixLib/wiki/Functions)
