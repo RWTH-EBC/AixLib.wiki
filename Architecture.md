@@ -15,3 +15,6 @@ Use the full package names when instantiating a class.
 
 ## Comments
 Comments should be added to each class (e.g. package, model, function). The first character should be upper case. For one-line comments of parameters, variables and classes, no period should be used at the end of the comment.
+
+***
+[Type Declarations](https://github.com/RWTH-EBC/AixLib/wiki/Type-Declarations)
