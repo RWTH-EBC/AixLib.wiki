@@ -13,7 +13,7 @@ If you are a member of [RWTH-EBC](https://github.com/RWTH-EBC) you can directly 
 
 ### As a reviewer/admin:
 
-1. When reviewing others code, add your comments on the issue tracker. If the revisions need further work, assign these to the original author.
+1. When reviewing others code, add your comments on the issue tracker or even better [start a review](https://help.github.com/articles/about-pull-request-reviews). If the revisions need further work, assign these to the original author.
 2. If the revisions are reviewed and correct, accept the pull requests, delete the branch and close the issue.
 Whenever you accept a pull request into the master, you need to make sure to publish a new release. In the [Releases section](https://github.com/RWTH-EBC/AixLib/releases) hit the _Draft a new release_ button, enter the correct new version number and chose a self explaining release title (e.g. v0.2.0 or "Bugfix in Class Y"). Furthermore, create a pull request with **development** as _base_ and **master** as _compare_, you can accept this pull request by yourself, as the changes have already been reviewed.
 
@@ -26,7 +26,7 @@ Whenever you accept a pull request into the master, you need to make sure to pub
 5. Create a pull request with **development** as _base_ and your branch as _compare_. And assign the pull request to someone for reviewing and merging it into the **development**.
 
 ### As a reviewer:
-1. When reviewing others code, add your comments on the issue tracker. If the revisions need further work, assign these to the original author.
+1. When reviewing others code, add your comments on the issue tracker or even better [start a review](https://help.github.com/articles/about-pull-request-reviews). If the revisions need further work, assign these to the original author.
 2. If the revisions are reviewed and correct, accept the pull requests, delete the branch and close the issue.
 
 ***
