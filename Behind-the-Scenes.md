@@ -2,9 +2,9 @@ You are a member of our Institute or you simply would like to now how we maintai
 
 Well, [github.com](https://github.com) comes with a lot of helpful feature to organize and automate your workflow.
 
-Every **new feature** or **bugfix** follows the workflow defined in [Contribute to AixLib](https://github.com/RWTH-EBC/AixLib/wiki/Contribute-to-AixLib). This should ensure that every **issue** is assigned to at least one **responsible person**. 
+Every **new feature** or **bugfix** follows the workflow defined in [Contribute to AixLib](https://github.com/RWTH-EBC/AixLib/wiki/Contribute-to-AixLib). This should ensure that every [**issue**](https://github.com/RWTH-EBC/AixLib/issues) is assigned to at least one **responsible person**. 
 
-[**Labels**](https://github.com/RWTH-EBC/AixLib/labels) help us organizing broader tasks, indicate who might be helpful and allow filtering the issues' list.
+[**Labels**](https://github.com/RWTH-EBC/AixLib/labels) help us organizing broader tasks, indicate who might be helpful and allow filtering the [issues' list](https://github.com/RWTH-EBC/AixLib/issues).
 
 All feature developments are assigned to a [**milestone**](https://github.com/RWTH-EBC/AixLib/milestones) that in turn marks a [**new release**](https://github.com/RWTH-EBC/AixLib/wiki/Structure-of-AixLib-Repository#Versions).
 
