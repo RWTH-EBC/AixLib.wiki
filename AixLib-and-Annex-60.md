@@ -28,3 +28,6 @@ In order to merge the current Annex 60 library, make sure your local repositorie
 Also, make sure that both the Annex 60 library and **AixLib** are on you `MODELIAPATH` environmental variable.
 
 Then you can simply run the merge script at `AixLib\AixLib\Resources\Scripts\mergeAnnex60toAixLib.py`
+
+***
+[Unit Tests](https://github.com/RWTH-EBC/AixLib/wiki/Unit-tests)
