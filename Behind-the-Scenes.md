@@ -1,1 +1,1 @@
-This is to define the workflow for AixLib within our Institute
+# You are a member of our Institute or you simply would like to now how we maintain and manage our library?
