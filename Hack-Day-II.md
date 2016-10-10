@@ -7,8 +7,8 @@ Overview of models in HVAC:
 - Heat Exchanger: Radiator_ML (needed for `FastHVAC`, [#183](https://github.com/RWTH-EBC/AixLib/issues/183), [#225](https://github.com/RWTH-EBC/AixLib/issues/225))
 - Heat Exchanger: SubStation ([#274](https://github.com/RWTH-EBC/AixLib/issues/274))
 - Heat Exchanger: Moving Boundary HE
-- Heat Generators: BoilerWithController
-- Heat Generators: BoilerChillerSimple
+- Heat Generators: BoilerWithController ([#186](https://github.com/RWTH-EBC/AixLib/issues/186))
+- Heat Generators: BoilerChillerSimple ([#186](https://github.com/RWTH-EBC/AixLib/issues/186))
 - Heat Generators: CHP ([#188](https://github.com/RWTH-EBC/AixLib/issues/188))
 - Heat Generators: HeatPump ([#187](https://github.com/RWTH-EBC/AixLib/issues/187), [#264](https://github.com/RWTH-EBC/AixLib/issues/264))
 - HydraulicResistance (This may not be necessary due to [#232](https://github.com/RWTH-EBC/AixLib/issues/232), see also [#206](https://github.com/RWTH-EBC/AixLib/issues/206))
@@ -25,13 +25,13 @@ Overview of models in HVAC:
 
 Ranking by Priority (A suggestion):
 
-1. Heat Generators: BoilerWithController
-1. Heat Generators: BoilerChillerSimple
 1. Heat Generators: CHP ([#188](https://github.com/RWTH-EBC/AixLib/issues/188))
 1. Heat Generators: HeatPump ([#187](https://github.com/RWTH-EBC/AixLib/issues/187), [#264](https://github.com/RWTH-EBC/AixLib/issues/264))
 1. Pumps: PumpTableComplex ([#184](https://github.com/RWTH-EBC/AixLib/issues/184), [#268](https://github.com/RWTH-EBC/AixLib/issues/268))
 1. Pumps: Pump_Control_MFlow ([#184](https://github.com/RWTH-EBC/AixLib/issues/184), [#268](https://github.com/RWTH-EBC/AixLib/issues/268))
 1. Heat Exchanger: Radiator_ML (needed for `FastHVAC`, [#183](https://github.com/RWTH-EBC/AixLib/issues/183), [#225](https://github.com/RWTH-EBC/AixLib/issues/225))
+1. Heat Generators: BoilerWithController ([#186](https://github.com/RWTH-EBC/AixLib/issues/186))
+1. Heat Generators: BoilerChillerSimple ([#186](https://github.com/RWTH-EBC/AixLib/issues/186))
 
 
 
