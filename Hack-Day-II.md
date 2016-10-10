@@ -36,13 +36,3 @@ Ranking by Priority (A suggestion):
 1. Heat Exchanger: Radiator_ML (needed for `FastHVAC`, [#183](https://github.com/RWTH-EBC/AixLib/issues/183), [#225](https://github.com/RWTH-EBC/AixLib/issues/225))
 1. Heat Generators: BoilerWithController ([#186](https://github.com/RWTH-EBC/AixLib/issues/186))
 1. Heat Generators: BoilerChillerSimple ([#186](https://github.com/RWTH-EBC/AixLib/issues/186))
-
-
-
-
-Workflow:
-
-- Check for example files demonstrating the use of the chosen component
-  - Assert that the example simulates successfully
-  - Identify the important variables to prepare a verification of your transferred model
-- Analyze component model and make sure all sub-components are available in AixLib
