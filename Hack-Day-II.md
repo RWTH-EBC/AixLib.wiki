@@ -1,21 +1,21 @@
 Overview of models in HVAC:
 - ActiveWalls: Panelheating_1d_Dis, Panel_Dis1D, Contributor
-- BufferStorage: BufferStorageHeatingCoils
+- BufferStorage: BufferStorageHeatingCoils ([#189](https://github.com/RWTH-EBC/AixLib/issues/189))
 - Compressor
 - Facade Ventilation Unit: FVU, Heat Exchangers, Recuperator (*Under Construction*)
 - Geothermal Field: RadialGround, UPipe, CoaxialPipe, UPipeField
-- Heat Exchanger: Radiator_ML
-- Heat Exchanger: SubStation
+- Heat Exchanger: Radiator_ML (needed for `FastHVAC`, [#225](https://github.com/RWTH-EBC/AixLib/issues/225))
+- Heat Exchanger: SubStation ([#274](https://github.com/RWTH-EBC/AixLib/issues/274))
 - Heat Exchanger: Moving Boundary HE
 - Heat Generators: BoilerWithController
 - Heat Generators: BoilerChillerSimple
-- Heat Generators: CHP
-- Heat Generators: HeatPump
-- HydraulicResistance
-- HydraulicSepeartor
+- Heat Generators: CHP ([#188](https://github.com/RWTH-EBC/AixLib/issues/188))
+- Heat Generators: HeatPump ([#264](https://github.com/RWTH-EBC/AixLib/issues/264))
+- HydraulicResistance (This may not be necessary due to [#232](https://github.com/RWTH-EBC/AixLib/issues/232), see also [#206](https://github.com/RWTH-EBC/AixLib/issues/206))
+- HydraulicSeparator ([#197](https://github.com/RWTH-EBC/AixLib/issues/197))
 - Pipes: DynamicPipeEBC in variants
-- Pumps: PumpTableComplex
-- Pumps: Pump_Control_MFlow
+- Pumps: PumpTableComplex ([#184](https://github.com/RWTH-EBC/AixLib/issues/184), [#268](https://github.com/RWTH-EBC/AixLib/issues/268))
+- Pumps: Pump_Control_MFlow ([#184](https://github.com/RWTH-EBC/AixLib/issues/184), [#268](https://github.com/RWTH-EBC/AixLib/issues/268))
 - Solar: PVsystem
 - Solar: SolarCollectorSystem
 - Valves: ThermostaticRadiatorValve
