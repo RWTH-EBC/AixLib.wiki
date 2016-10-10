@@ -23,6 +23,16 @@ Overview of models in HVAC:
 - Valves: ValveIncompressible ([#182](https://github.com/RWTH-EBC/AixLib/issues/182))
 - Valves: MixingValve ([#182](https://github.com/RWTH-EBC/AixLib/issues/182))
 
+Ranking by Priority (A suggestion):
+1. Heat Generators: BoilerWithController
+1. Heat Generators: BoilerChillerSimple
+1. Heat Generators: CHP ([#188](https://github.com/RWTH-EBC/AixLib/issues/188))
+1. Heat Generators: HeatPump ([#187](https://github.com/RWTH-EBC/AixLib/issues/187), [#264](https://github.com/RWTH-EBC/AixLib/issues/264))
+1. Pumps: PumpTableComplex ([#184](https://github.com/RWTH-EBC/AixLib/issues/184), [#268](https://github.com/RWTH-EBC/AixLib/issues/268))
+1. Pumps: Pump_Control_MFlow ([#184](https://github.com/RWTH-EBC/AixLib/issues/184), [#268](https://github.com/RWTH-EBC/AixLib/issues/268))
+1. Heat Exchanger: Radiator_ML (needed for `FastHVAC`, [#183](https://github.com/RWTH-EBC/AixLib/issues/183), [#225](https://github.com/RWTH-EBC/AixLib/issues/225))
+
+
 
 
 Workflow:
@@ -30,5 +40,4 @@ Workflow:
 - Check for example files demonstrating the use of the chosen component
   - Assert that the example simulates successfully
   - Identify the important variables to prepare a verification of your transferred model
-- Analyse component model and make sure all sub-components are available in AixLib
-- 
+- Analyze component model and make sure all sub-components are available in AixLib
