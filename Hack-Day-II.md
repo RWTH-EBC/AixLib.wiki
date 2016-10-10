@@ -1,3 +1,7 @@
+Main aims:
+
+As agreed beforehand, the focus of Hack Day II is to transfer as many models as possible from the old HVAC library to AixLib. To this end, we should evaluate, which models are most useful, change them to use the Annex 60 base classes and add them to AixLib. To get ahead on this topic, we will postpone the addition of unit tests for the moment.
+
 Overview of models in HVAC:
 - ActiveWalls: Panelheating_1d_Dis, Panel_Dis1D, Contributor
 - BufferStorage: BufferStorageHeatingCoils ([#189](https://github.com/RWTH-EBC/AixLib/issues/189))
@@ -16,8 +20,8 @@ Overview of models in HVAC:
 - Pipes: DynamicPipeEBC in variants (related to [#134](https://github.com/RWTH-EBC/AixLib/issues/134))
 - Pumps: PumpTableComplex ([#184](https://github.com/RWTH-EBC/AixLib/issues/184), [#268](https://github.com/RWTH-EBC/AixLib/issues/268))
 - Pumps: Pump_Control_MFlow ([#184](https://github.com/RWTH-EBC/AixLib/issues/184), [#268](https://github.com/RWTH-EBC/AixLib/issues/268))
-- Solar: PVsystem
-- Solar: SolarCollectorSystem
+- Solar: PVsystem (No fluid)
+- Solar: SolarCollectorSystem (Includes its own sun model)
 - Valves: ThermostaticRadiatorValve ([#182](https://github.com/RWTH-EBC/AixLib/issues/182))
 - Valves: FloorheatingValve ([#182](https://github.com/RWTH-EBC/AixLib/issues/182))
 - Valves: ValveIncompressible ([#182](https://github.com/RWTH-EBC/AixLib/issues/182))
