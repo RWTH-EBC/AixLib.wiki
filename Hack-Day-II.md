@@ -16,7 +16,7 @@ Overview of models in HVAC:
 - Heat Generators: CHP ([#188](https://github.com/RWTH-EBC/AixLib/issues/188))
 - Heat Generators: HeatPump ([#187](https://github.com/RWTH-EBC/AixLib/issues/187), [#264](https://github.com/RWTH-EBC/AixLib/issues/264))
 - HydraulicResistance (This may not be necessary due to [#232](https://github.com/RWTH-EBC/AixLib/issues/232), see also [#206](https://github.com/RWTH-EBC/AixLib/issues/206))
-- HydraulicSeparator ([#197](https://github.com/RWTH-EBC/AixLib/issues/197))
+- HydraulicSeparator (already in AixLib, [#197](https://github.com/RWTH-EBC/AixLib/issues/197))
 - Pipes: DynamicPipeEBC in variants (related to [#134](https://github.com/RWTH-EBC/AixLib/issues/134))
 - Pumps: PumpTableComplex ([#184](https://github.com/RWTH-EBC/AixLib/issues/184), [#268](https://github.com/RWTH-EBC/AixLib/issues/268))
 - Pumps: Pump_Control_MFlow ([#184](https://github.com/RWTH-EBC/AixLib/issues/184), [#268](https://github.com/RWTH-EBC/AixLib/issues/268))
