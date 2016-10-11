@@ -46,3 +46,9 @@ Workflow for today:
 - Update existing branches to reference `development`
 - Solve many issues.
 
+
+Encoutered html-errors today:
+- Use of `&percnt;` is considered an error. Use `&#37;` instead.
+- Add an alternative description to all images: `alt=\"MY DESCRIPTION HERE\"`
+- Use of `&QUOT;` is considered an error. Use `&quot;` instead.
+
