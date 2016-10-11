@@ -48,6 +48,7 @@ Workflow for today:
 - Then, solve [#272](https://github.com/RWTH-EBC/AixLib/issues/272), delete old `AixLib.HVAC`
 - Update existing branches to reference `development`
 - Solve many issues.
+- Work to do after this but before next Hackday: Tag old SVN and create new branch where we delete all transferred models successively.
 
 
 Encoutered html-errors today:
