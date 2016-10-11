@@ -1,3 +1,6 @@
+Reference:
+The reference commit in development for this Hack Day is [https://github.com/RWTH-EBC/AixLib/tree/0fb49ed389d1180b14a1426172b5494d02aeafc9](https://github.com/RWTH-EBC/AixLib/tree/0fb49ed389d1180b14a1426172b5494d02aeafc9).
+
 Main aims:
 
 As agreed beforehand, the focus of Hack Day II is to transfer as many models as possible from the old HVAC library to AixLib. To this end, we should evaluate, which models are most useful, change them to use the Annex 60 base classes and add them to AixLib. To get ahead on this topic, we will postpone the addition of unit tests for the moment.
