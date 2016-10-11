@@ -36,3 +36,13 @@ Ranking by Priority (A suggestion):
 1. Heat Exchanger: Radiator_ML (needed for `FastHVAC`, [#183](https://github.com/RWTH-EBC/AixLib/issues/183), [#225](https://github.com/RWTH-EBC/AixLib/issues/225))
 1. Heat Generators: BoilerWithController ([#186](https://github.com/RWTH-EBC/AixLib/issues/186))
 1. Heat Generators: BoilerChillerSimple ([#186](https://github.com/RWTH-EBC/AixLib/issues/186))
+
+
+Workflow for today:
+
+- Move bugfix from master to development
+- Tag a release before accepting changes
+- Then, solve [#272](https://github.com/RWTH-EBC/AixLib/issues/272), delete old `AixLib.HVAC`
+- Update existing branches to reference `development`
+- Solve many issues.
+
