@@ -14,3 +14,6 @@ All [feature](https://github.com/RWTH-EBC/AixLib/wiki/Contribute-to-AixLib#newim
 * [New features](https://github.com/RWTH-EBC/AixLib/wiki/Contribute-to-AixLib#newimprove-feature) for the next [milestone](https://github.com/RWTH-EBC/AixLib/milestones): Who is developing what? Do we need to reschedule it to another milestone? 
 
 Here we try to keep track of our developments and steer the library's further way forward. This includes judging the activity by means of open/closed issues and pull requests.
+
+**Role of the Release Manager**
+* Merge the latest version of `Annex60` into `AixLib` using BuildingsPy, for more information, have a look at [BuildingsPy Documentation](http://simulationresearch.lbl.gov/modelica/buildingspy/development.html#module-buildingspy.development.merger).
