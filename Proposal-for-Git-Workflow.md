@@ -14,6 +14,8 @@ This is a bit of extra work, but we agree with the following part from the [GitL
 
 And it will give you a better foundation to spend your time on the right tasks and create great work.
 
+Once you have gone through this preparation process, you can finally start working on your model.
+
 ### Think and plan what you want to do
 
 At least take a minute to answer the following questions for yourself:
@@ -46,9 +48,20 @@ Our vision is to use the [AixLib issue tracker](https://github.com/RWTH-EBC/AixL
 
 In addition, it is great if you can quickly summarize the results of your search for previous work.
 
+### Follow best practices when writing your model
+
+At this point, we assume you have thought about what and why you want to model, you know the existing models that can help you, you have informed everyone about your plans, and received their feedback and input.
+
+Now it's time to actually start modeling. During this process, please keep the following things in mind:
+
+- Make sure to follow our [Modelica Guidelines](https://github.com/RWTH-EBC/AixLib/wiki/Modelica-guidelines), especially the [naming conventions for your variables](https://github.com/RWTH-EBC/AixLib/wiki/Namespaces)
+- Please document every model according to our [Documentation guidelines](https://github.com/RWTH-EBC/AixLib/wiki/Documentation)
+- Whenever possible, do provide an example model to demonstrate that your new development works as intended. The documentation of the example should include all the information any other person would need to check if the model runs correctly (i.e. What are you trying to show? How should the model behave? What result variables are interesting?...).
+- Regarding your Git workflow: Commit often, write good commit messages, and make the smallest pull requests possible. If you develop a large package, it is much appreciated to make multiple pull requests along the way. The faster we can review a pull request, the better.
 
 
 
+## Inspiration from the GitLab Handbook
 
 *This is largely copied from the [GitLab Handbook](https://about.gitlab.com/handbook/communication/#gitlab-workflow)*
 
