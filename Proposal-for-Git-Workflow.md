@@ -1,7 +1,7 @@
 **This is still a proposal under construction and should not be actively followed yet**
 
 
-##  Workflow
+##  Adding new models to the library
 
 **Before writing the first line of code**, always start with these 3 steps 
 1. think and plan what you want to do (and don't forget *why* you want to do it)
