@@ -1,5 +1,13 @@
 **This is still a proposal under construction and should not be actively followed yet**
 
+This page contains information on how to add new models to the library:
+
+- [Think and plan what you want to do](https://github.com/RWTH-EBC/AixLib/wiki/Proposal-for-Git-Workflow#think-and-plan-what-you-want-to-do) 
+- [Search for previous work](https://github.com/RWTH-EBC/AixLib/wiki/Proposal-for-Git-Workflow#search-for-previous-work) 
+- [Inform your colleagues on what you plan to do](https://github.com/RWTH-EBC/AixLib/wiki/Proposal-for-Git-Workflow#inform-your-colleagues-on-what-you-plan-to-do) 
+- [Follow best practices when writing your model](https://github.com/RWTH-EBC/AixLib/wiki/Proposal-for-Git-Workflow#follow-best-practices-when-writing-your-model)
+ 
+
 
 ##  Adding new models to the library
 
