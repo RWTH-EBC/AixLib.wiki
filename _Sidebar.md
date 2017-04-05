@@ -4,8 +4,6 @@
    * [AixLib and Annex 60](https://github.com/RWTH-EBC/AixLib/wiki/AixLib-and-Annex-60)
    * [Unit Tests](https://github.com/RWTH-EBC/AixLib/wiki/Unit-Tests)
 * [Contribute to AixLib](https://github.com/RWTH-EBC/AixLib/wiki/Contribute-to-AixLib)
-   * [Bugfixes](https://github.com/RWTH-EBC/AixLib/wiki/Contribute-to-AixLib#bugfixes)
-   * [New features](https://github.com/RWTH-EBC/AixLib/wiki/Contribute-to-AixLib#newimprove-feature)
 * [Git Workflow](https://github.com/RWTH-EBC/AixLib/wiki/Git-workflow)
    * [Structure of Repository](https://github.com/RWTH-EBC/AixLib/wiki/Structure-of-AixLib-Repository)
    * [Behind the Scenes](https://github.com/RWTH-EBC/AixLib/wiki/Behind-the-Scenes)
