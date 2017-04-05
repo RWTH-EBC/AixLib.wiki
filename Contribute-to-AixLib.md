@@ -2,6 +2,19 @@ Thanks for contributing to the **AixLib**, the following page describes tasks an
 
 If you are a member of [RWTH-EBC](https://github.com/RWTH-EBC) you can directly write to the repository. If you are not member you need to create a [fork](https://help.github.com/articles/fork-a-repo/) of **AixLib**.
 
+***
+**We are currently restructuring this part of the wiki, see [issue #356](https://github.com/RWTH-EBC/AixLib/issues/356)**
+***
+
+There are several ways in which you can contribute to AixLib:
+- [Report an error/suggest an improvement](https://github.com/RWTH-EBC/AixLib/wiki/Report-an-error)
+- [Fix or enhance an existing model](https://github.com/RWTH-EBC/AixLib/wiki/Enhance-an-existing-model)
+- [Add a new model](https://github.com/RWTH-EBC/AixLib/wiki/Adding-a-new-model)
+
+
+***
+*This is the old page, which we will keep until the new one is finished:*
+
 ## Bugfixes
 ### As a developer:
 1. Open a new issue in the [Issues section](https://github.com/RWTH-EBC/AixLib/issues/new), assign it to the one who can address it (which may be you) and apply the _bug_ label. The issue has to have a clear title (e.g. Bug in Class Y).
