@@ -6,7 +6,9 @@ Our vision is to use the [AixLib issue tracker](https://github.com/RWTH-EBC/AixL
 
 In addition, it is great if you can quickly summarize the results of your search for previous work.
 
-After you created the issue leave a comment for further information. The first comment should contain the newest progress. Therefor, your first comment should be updated regularly. Some useful tips can be found below.
+After you created the issue leave a comment for further information. The first comment should contain the newest progress. Therefor, your first comment should be updated regularly.
+
+More useful tips can be found below.
 
 
 
