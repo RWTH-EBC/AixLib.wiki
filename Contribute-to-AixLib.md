@@ -1,4 +1,4 @@
-Thanks for contributing to the **AixLib**, the following page describes tasks and responsibilities by changing code. We encourage you to follow this workflow, which is inspired by [Annex60](https://github.com/iea-annex60/modelica-annex60), [BuildingSystem](https://github.com/UdK-VPT/BuildingSystems) and [IDEAS](https://github.com/open-ideas/IDEAS).
+Thanks for contributing to **AixLib**, the following page describes tasks and responsibilities by changing code. We encourage you to follow this workflow, which is inspired by [Annex60](https://github.com/iea-annex60/modelica-annex60), [BuildingSystem](https://github.com/UdK-VPT/BuildingSystems) and [IDEAS](https://github.com/open-ideas/IDEAS).
 
 If you are a member of [RWTH-EBC](https://github.com/RWTH-EBC) you can directly write to the repository. If you are not member you need to create a [fork](https://help.github.com/articles/fork-a-repo/) of **AixLib**.
 
