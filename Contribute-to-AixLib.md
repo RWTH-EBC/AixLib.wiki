@@ -6,7 +6,9 @@ If you are a member of [RWTH-EBC](https://github.com/RWTH-EBC) you can directly 
 **We are currently restructuring this part of the wiki, see [issue #356](https://github.com/RWTH-EBC/AixLib/issues/356)**
 ***
 
-There are several ways in which you can contribute to AixLib:
+If you have never contributed to AixLib, you can have a look at our [short tutorial on how to make your first contribution to AixLib](https://github.com/RWTH-EBC/AixLib/wiki/First-contribution). Look out for the `good first issue` label on our [Issue Tracker](https://github.com/RWTH-EBC/AixLib/issues)!
+
+In addition, there are several other ways in which you can contribute to AixLib:
 - [Report an error/suggest an improvement](https://github.com/RWTH-EBC/AixLib/wiki/Report-an-error)
 - [Fix or enhance an existing model](https://github.com/RWTH-EBC/AixLib/wiki/Enhance-an-existing-model)
 - [Add a new model](https://github.com/RWTH-EBC/AixLib/wiki/Adding-a-new-model)
