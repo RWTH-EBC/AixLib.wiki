@@ -20,7 +20,7 @@ Once you have found a `good first issue` that noone is working on yet, you can u
 
 ## Solve your chosen issue
 
-Once you have informed everyone that you are working on the issue and clarified all your open questions via the [Issue Tracker](https://github.com/RWTH-EBC/AixLib/issues), you can actually work on the issue. To do this, you should create a new branch on your local AixLib repository named `issueX_Y` where X is the issue number and Y is 1-2 words describing your issue. See [the overview of our branches](https://github.com/RWTH-EBC/AixLib/branches) for examples of how we name them. Make sure your branch starts of the most recent version of the `development` branch.
+Once you have informed everyone that you are working on the issue and clarified all your open questions via the [Issue Tracker](https://github.com/RWTH-EBC/AixLib/issues), you can actually work on the issue. To do this, you should create a new branch on your local AixLib repository named `issueX_Y` where X is the issue number and Y is 1-2 words describing your issue. See [the overview of our branches](https://github.com/RWTH-EBC/AixLib/branches) for examples of how we name them. Make sure your branch starts off the most recent version of the `development` branch.
 
 Now you can open AixLib with your new branch active in Dymola and work on the issue. Make sure to stick to our [Modelica Guidelines](https://github.com/RWTH-EBC/AixLib/wiki/Modelica-guidelines). If you have any questions or problems while working on the issue, just use the issues conversation on the [Issue Tracker](https://github.com/RWTH-EBC/AixLib/issues) to ask for clarification or for help. 
 
