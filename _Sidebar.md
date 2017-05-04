@@ -4,6 +4,7 @@
    * [AixLib and Annex 60](https://github.com/RWTH-EBC/AixLib/wiki/AixLib-and-Annex-60)
    * [Unit Tests](https://github.com/RWTH-EBC/AixLib/wiki/Unit-Tests)
 * [Contribute to AixLib](https://github.com/RWTH-EBC/AixLib/wiki/Contribute-to-AixLib)
+   * [Make your first contribution](https://github.com/RWTH-EBC/AixLib/wiki/First-contribution)
    * [Report an error/suggest an improvement](https://github.com/RWTH-EBC/AixLib/wiki/Report-an-error)
    * [Fix or enhance an existing model](https://github.com/RWTH-EBC/AixLib/wiki/Enhance-an-existing-model)
    * [Add a new model](https://github.com/RWTH-EBC/AixLib/wiki/Adding-a-new-model)
