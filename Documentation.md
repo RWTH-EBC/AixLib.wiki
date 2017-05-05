@@ -97,7 +97,9 @@ Use the string "fixme" within development branches to mark passages, that still 
 Always use html-tags with lower case.
 
 ## Template
-Suggested Template:
+
+All our models should use parts or all of the following template as applicable. This template is based on the [template of the IBPSA Modelica Library](https://github.com/ibpsa/modelica-ibpsa/wiki/Style-Guide#documentation)
+
 ```html
 <p>
 A short introduction.
@@ -173,4 +175,5 @@ xxx
 <p>
 xxx
 </p>
-------------------
+
+-------------------
