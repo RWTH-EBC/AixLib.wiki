@@ -66,7 +66,30 @@ which looks like:
 `<p>`
 
 ## Author Information
-Add author information to the `revision` section.
+
+When making a change to a model or adding a new model, please add a brief note into the model's revision history. If you added a new model, please use the following template to add to the model's revision section:
+
+```html
+<ul>
+  <li>
+  January 1, 2017, by FirstName Surname:<br/>
+  First implementation (see <a href=\"https://github.com/RWTH-EBC/AixLib/issues/XXX\">issue XXX</a>).
+  </li>
+</ul>
+```
+Please replace the correct date, `FirstName` and `Surname` with your name (if you want to stay anonymous, feel free to use your GitHub Nickname or similar) and `XXX` with the corresponding issue number. 
+
+If you modified an existing model, just add a new list entry with a brief description of what you did:
+
+```html
+  <li>
+  January 1, 2017, by FirstName Surname:<br/>
+  Brief description of your changes... (see <a href=\"https://github.com/RWTH-EBC/AixLib/issues/XXX\">issue XXX</a>).
+  </li>
+```
+
+In case you modified an existing model in which the previous entries did not use these templates, feel free to reformat them accordingly.
+
 
 ## Spell check
 Run a spell check.
