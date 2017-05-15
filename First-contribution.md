@@ -26,6 +26,8 @@ Now you can open AixLib with your new branch active in Dymola and work on the is
 
 While working on your branch, make sure to commit every step to your local repository, using good commit messages and referencing the issue (by including the issue number with the hash sign in your commit message, e.g. `#372`). If you push your branch with these commits to the AixLib repository on GitHub, these commits will automatically appear on the issue's conversation. Thus, everyone can follow your developments and help you along the way.
 
+To receive the credit you deserve for all your efforts, please also do not forget to add your [author information to the model's revision history as described here](https://github.com/RWTH-EBC/AixLib/wiki/Documentation#author-information).
+
 ## Create a pull request
 
 Once you think you solved the issue in your local branch, you can create a [pull request](https://github.com/RWTH-EBC/AixLib/pulls). Before you do so, make sure to pull the latest version of the `development` branch to your local branch. Now push your branch to the AixLib repository on GitHub again. After that, you can go to the [pull requests page](https://github.com/RWTH-EBC/AixLib/pulls) to open a new pull request. This means that you suggest to merge your work into AixLibs main line of development. To do that, please make sure you choose the `development` branch as your base branch for the pull request, not the `master` branch. This is because we collect new features in the `development` branch before making releases to the `master` branch.
