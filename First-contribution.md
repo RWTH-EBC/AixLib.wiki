@@ -24,11 +24,11 @@ Once you have informed everyone that you are working on the issue and clarified 
 
 Now you can open AixLib with your new branch active in Dymola and work on the issue. Make sure to stick to our [Modelica Guidelines](https://github.com/RWTH-EBC/AixLib/wiki/Modelica-guidelines). If you have any questions or problems while working on the issue, just use the issues conversation on the [Issue Tracker](https://github.com/RWTH-EBC/AixLib/issues) to ask for clarification or for help. 
 
-While working on your branch, make sure to commit every step to your local repository, using good commit messages and referencing the issue (by including the issue number with the hash sign in your commit message, e.g. `#372`). If you push these commits to the AixLib repository on GitHub, these commits will automatically appear on the issue's conversation. Thus, everyone can follow your developments and help you along the way.
+While working on your branch, make sure to commit every step to your local repository, using good commit messages and referencing the issue (by including the issue number with the hash sign in your commit message, e.g. `#372`). If you push your branch with these commits to the AixLib repository on GitHub, these commits will automatically appear on the issue's conversation. Thus, everyone can follow your developments and help you along the way.
 
 ## Create a pull request
 
-Once you think you solved the issue in your local branch, you can create a [pull request](https://github.com/RWTH-EBC/AixLib/pulls). Before you do so, make sure to pull the latest version of the `development` branch to your local branch. Now push your branch to the AixLib repository on GitHub. After that, you can go to the [pull requests page](https://github.com/RWTH-EBC/AixLib/pulls) to open a new pull request. This means that you suggest to merge your work into AixLibs main line of development.
+Once you think you solved the issue in your local branch, you can create a [pull request](https://github.com/RWTH-EBC/AixLib/pulls). Before you do so, make sure to pull the latest version of the `development` branch to your local branch. Now push your branch to the AixLib repository on GitHub again. After that, you can go to the [pull requests page](https://github.com/RWTH-EBC/AixLib/pulls) to open a new pull request. This means that you suggest to merge your work into AixLibs main line of development.
 
 We will assign someone to review your code before we merge it. Please collaborate with your reviewer to fix any open points that come up during the review. Once the review is over, we will merge your work and you have become an active contributor to AixLib! Thank you for your contribution!
 
