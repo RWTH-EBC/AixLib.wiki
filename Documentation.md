@@ -123,6 +123,8 @@ Always use html-tags with lower case.
 
 All our models should use parts or all of the following template as applicable. This template is based on the [template of the IBPSA Modelica Library](https://github.com/ibpsa/modelica-ibpsa/wiki/Style-Guide#documentation)
 
+(Prefer to write your documentation in markdown and only copy the rendered html? [Here's the template in markdown](https://github.com/RWTH-EBC/AixLib/wiki/Documentation-template-markdown))
+
 ```html
 <p>
 A short introduction.
