@@ -133,7 +133,7 @@ A short introduction.
 <p>
 xxx
 </p>
-<h4>Assumption and limitations</h4>
+<h4>Assumptions and limitations</h4>
 <p>
 xxx
 </p>
@@ -176,7 +176,7 @@ A short introduction.
 <p>
 xxx
 </p>
-<h4>Assumption and limitations</h4>
+<h4>Assumptions and limitations</h4>
 <p>
 xxx
 </p>
