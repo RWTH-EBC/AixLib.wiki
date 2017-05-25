@@ -9,7 +9,7 @@ A short introduction.
 
 xxx
 
-#### Assumption and limitations
+#### Assumptions and limitations
 
 xxx
 
