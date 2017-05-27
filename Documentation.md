@@ -99,7 +99,9 @@ Start headings with `<h4>`.
 
 ## Hyperlinks
 Add hyperlinks to other models using their full name, i.e. use
-`see <a href="modelica://AixLib.Fluid.Sensors.Density"> AixLib.Fluid.Sensors.Density</a>.`
+```
+see <a href="modelica://AixLib.Fluid.Sensors.Density">AixLib.Fluid.Sensors.Density</a>
+```
 
 ## References
 To refer to names of parameters or variables in the documentation and revision sections, use the syntax `<code>...</code>`. Do not use `<tt>...</tt>`.
