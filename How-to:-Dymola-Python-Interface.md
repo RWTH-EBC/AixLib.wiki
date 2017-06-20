@@ -34,7 +34,7 @@ That may not be the best option, though.
 
 Now you can use the Interface to simulate models from Python. Here is a quick example to help you along:
 
-````Python
+```Python
 # Import dymola package
 from dymola.dymola_interface import DymolaInterface
 
