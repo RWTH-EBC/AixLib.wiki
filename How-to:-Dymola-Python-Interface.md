@@ -68,7 +68,7 @@ output = dymola.simulateExtendedModel(
 dymola.close()
 ```
 
-After this, you can work with the results stored in `output`. `output` returns a list of the format `[True, []]`, where `output[0]` is `True` for a successful simulation. `output[1]` is a list returning the values of the variables you requested with the parameter `finalNames` when running `dymola.simulateExtendedModel()`. For more information see the Dymola User Manual Vol. 2 as mentioned above.
+After this, you can work with the results stored in `output`. The variable `output` returns a list of the format `[True, []]`, where `output[0]` is `True` for a successful simulation. `output[1]` is a list returning the values of the variables you requested with the parameter `finalNames` when running `dymola.simulateExtendedModel()`. For more information see the Dymola User Manual Vol. 2 as mentioned above.
 
 ## Call to action
 
