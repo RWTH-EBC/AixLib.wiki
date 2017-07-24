@@ -25,7 +25,7 @@ This concept is also illustrated by the following figure:
 
 In order to merge the current Modelica IBPSA library, make sure your local repositories of [Modelica IBPSA](https://github.com/ibpsa/modelica-ibpsa) and of **AixLib** are up to date. Your Modelica IBPSA repository should be checked out to the current `master` branch. With **AixLib**, you should be on the branch you want to merge with. This branch should be up to date with the current `development` or `master` branch.
 
-Also, make sure that both the Modelica IBPSA library and **AixLib** are on you `MODELICAPATH` environmental variable.
+Also, make sure that both the **Modelica IBPSA** and **AixLib** libraries are on you `MODELICAPATH` environmental variable, and that you have the [BuildingsPy](https://github.com/lbl-srg/BuildingsPy) Python library installed on your computer. Although the installation via pip works, we recommend using the version found on GitHub, as this is the most up-to-date.
 
 Then you can simply run the merge script at `AixLib\AixLib\Resources\Scripts\mergeModelicaIBPSA.py`
 
