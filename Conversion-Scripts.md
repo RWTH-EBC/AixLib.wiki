@@ -18,7 +18,7 @@ annotation(..., version = "0.5.2", conversion(from(
    version="0.5.1",script="modelica://AixLib/Resources/Scripts/ConvertAixLib_from_0.5.1_to_0.5.2.mos")),...
 ```
 
-If now another library is opened, while the AixLib is already loaded, AixLib's conversion script(s) is automatically executed depending on the AixLib version in the `uses()` anotation of the other library's `package.mo` file.
+If now another library is opened, while the AixLib is already loaded, AixLib's conversion script(s) is/are automatically executed depending on the AixLib version in the `uses()` annotation of the other library's `package.mo` file.
 
 ## Important Take Away
 **If any change is made that makes AixLib incompatible in terms of a class name or a parameter name, it is necessary to create a conversion script, add it to the `conversion()` list and to increase AixLib's version number in the `annotation()` of AixLib's `package.mo` file.**
