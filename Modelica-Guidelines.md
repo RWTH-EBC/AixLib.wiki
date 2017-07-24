@@ -6,3 +6,4 @@
 | [Equations](https://github.com/RWTH-EBC/AixLib/wiki/Equations) | What to consider in the equations part |
 | [Functions](https://github.com/RWTH-EBC/AixLib/wiki/Functions) | Tips and tricks when developing new functions  |
 | [Documentation](https://github.com/RWTH-EBC/AixLib/wiki/Documentation) | Documentation guidelines and style for AixLib |
+| [Conversion Scripts](https://github.com/RWTH-EBC/AixLib/wiki/Conversion-Scripts) | How to create conversion scripts |
