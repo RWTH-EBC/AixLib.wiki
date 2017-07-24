@@ -21,11 +21,11 @@ This concept is also illustrated by the following figure:
 ![Scheme of different libraries using the Annex 60 library](https://cloud.githubusercontent.com/assets/5516900/13010562/b3fb9820-d1a2-11e5-8814-fee7ce592e7f.png)
 
 
-### How to merge the current Annex 60 library into **AixLib**
+### How to merge the current Modelica IBPSA Library into **AixLib**
 
-In order to merge the current Annex 60 library, make sure your local repositories of [Annex 60](https://github.com/iea-annex60/modelica-annex60) and of **AixLib** are up to date. Your Annex 60 repository should be checked out to the current `master` branch. With **AixLib**, you should be on the branch `A60toAixLib`. This branch should be up to date with the current `development` branch.
+In order to merge the current Annex 60 library, make sure your local repositories of [Modelica IBPSA](https://github.com/ibpsa/modelica-ibpsa) and of **AixLib** are up to date. Your Modelica IBPSA repository should be checked out to the current `master` branch. With **AixLib**, you should be on the branch you want to merge with. This branch should be up to date with the current `development` or `master` branch.
 
-Also, make sure that both the Annex 60 library and **AixLib** are on you `MODELIAPATH` environmental variable.
+Also, make sure that both the Modelica IBPSA library and **AixLib** are on you `MODELICAPATH` environmental variable.
 
 Then you can simply run the merge script at `AixLib\AixLib\Resources\Scripts\mergeAnnex60toAixLib.py`
 
