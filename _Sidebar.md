@@ -19,6 +19,7 @@
    * [Equations](https://github.com/RWTH-EBC/AixLib/wiki/Equations)
    * [Functions](https://github.com/RWTH-EBC/AixLib/wiki/Functions)
    * [Documentation](https://github.com/RWTH-EBC/AixLib/wiki/Documentation)
+   * [Conversion Scripts](https://github.com/RWTH-EBC/AixLib/wiki/Conversion-Scripts)
 * [How to ...](https://github.com/RWTH-EBC/AixLib/wiki/How-to-...)
   * [Conditional input connectors](https://github.com/RWTH-EBC/AixLib/wiki/How-to:-Conditional-input-connectors)
   * [Dymola Python Interface](https://github.com/RWTH-EBC/AixLib/wiki/How-to:-Dymola-Python-Interface)
