@@ -23,7 +23,7 @@ This concept is also illustrated by the following figure:
 
 ### How to merge the current Modelica IBPSA Library into **AixLib**
 
-In order to merge the current Annex 60 library, make sure your local repositories of [Modelica IBPSA](https://github.com/ibpsa/modelica-ibpsa) and of **AixLib** are up to date. Your Modelica IBPSA repository should be checked out to the current `master` branch. With **AixLib**, you should be on the branch you want to merge with. This branch should be up to date with the current `development` or `master` branch.
+In order to merge the current Modelica IBPSA library, make sure your local repositories of [Modelica IBPSA](https://github.com/ibpsa/modelica-ibpsa) and of **AixLib** are up to date. Your Modelica IBPSA repository should be checked out to the current `master` branch. With **AixLib**, you should be on the branch you want to merge with. This branch should be up to date with the current `development` or `master` branch.
 
 Also, make sure that both the Modelica IBPSA library and **AixLib** are on you `MODELICAPATH` environmental variable.
 
