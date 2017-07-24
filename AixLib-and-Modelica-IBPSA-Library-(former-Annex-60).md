@@ -27,7 +27,7 @@ In order to merge the current Modelica IBPSA library, make sure your local repos
 
 Also, make sure that both the Modelica IBPSA library and **AixLib** are on you `MODELICAPATH` environmental variable.
 
-Then you can simply run the merge script at `AixLib\AixLib\Resources\Scripts\mergeAnnex60toAixLib.py`
+Then you can simply run the merge script at `AixLib\AixLib\Resources\Scripts\mergeModelicaIBPSA.py`
 
 ***
 [Unit Tests](https://github.com/RWTH-EBC/AixLib/wiki/Unit-tests)
