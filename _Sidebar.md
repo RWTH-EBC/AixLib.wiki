@@ -24,3 +24,4 @@
   * [Conditional input connectors](https://github.com/RWTH-EBC/AixLib/wiki/How-to:-Conditional-input-connectors)
   * [Dymola Python Interface](https://github.com/RWTH-EBC/AixLib/wiki/How-to:-Dymola-Python-Interface)
   * [Exclude files or folders from merge](https://github.com/RWTH-EBC/AixLib/wiki/How-to:-Exclude-files-or-folder-from-merge)
+  * [Add images to the Wiki](https://github.com/RWTH-EBC/AixLib/wiki/How-to:-Add-images-to-the-Wiki)
