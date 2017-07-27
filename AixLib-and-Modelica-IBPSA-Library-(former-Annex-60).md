@@ -31,7 +31,7 @@ Then you can simply run the merge script at `AixLib\AixLib\Resources\Scripts\mer
 
 ### Lessons learned from latest merge, for release 0.5.2
 
-1. Script \AixLib\AixLib\Resources\Scripts\mergeModelica.IBPSA.py works differently than the older script for Annex60 merge, Wiki has been updated.
+1. Script `AixLib\AixLib\Resources\Scripts\mergeModelicaIBPSA.py` works differently than the older script for Annex60 merge, Wiki has been updated.
 2. Bugs with the script
 	a. Some Reference Results files are deleted and added is script runs two times in a row, so just ignore the deletions or rerun the script.
 	b. For each UsersGuide package a UsersGuide mention is added in the package.order, which is unnecessary. revert this changes
@@ -41,7 +41,7 @@ Then you can simply run the merge script at `AixLib\AixLib\Resources\Scripts\mer
 	* AixLib.Fluid.Sensors.RelativeHumidityTwoPort
 	* AixLib.Fluid.Sensors.TemperatureWetBulbTwoPort
 	* AixLib.Fluid.Sources.TraceSubstancesFlowSource
-4. AixLib.Utilities.Sources.NcDataReader on its own produces errors at checking. Load NcDataReader2 and the errors dissapear.
+4. AixLib.Utilities.Sources.NcDataReader on its own produces errors at checking. Load [NcDataReader2](https://github.com/tbeu/netCDF-DataReader) and the errors dissapear.
 
 ***
 [Unit Tests](https://github.com/RWTH-EBC/AixLib/wiki/Unit-tests)
