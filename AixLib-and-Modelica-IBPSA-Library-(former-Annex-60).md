@@ -29,5 +29,19 @@ Also, make sure that you have the [BuildingsPy](https://github.com/lbl-srg/Build
 
 Then you can simply run the merge script at `AixLib\AixLib\Resources\Scripts\mergeModelicaIBPSA.py`
 
+### Lessons learned from latest merge, for release 0.5.2
+
+1. Script \AixLib\AixLib\Resources\Scripts\mergeModelica.IBPSA.py works differently than the older script for Annex60 merge, Wiki has been updated.
+2. Bugs with the script
+	a. Some Reference Results files are deleted and added is script runs two times in a row, so just ignore the deletions or rerun the script.
+	b. For each UsersGuide package a UsersGuide mention is added in the package.order, which is unnecessary. revert this changes
+3. Some models produce errors when checking, this are ModelicaIBPSA models, nothing to be done
+	a. AixLib.Fluid.Humidifiers.SprayAirWasher_X
+	b. AixLib.Fluid.Humidifiers.SteamHumidifier_X
+	c. AixLib.Fluid.Sensors.RelativeHumidityTwoPort
+	d. AixLib.Fluid.Sensors.TemperatureWetBulbTwoPort
+	e. AixLib.Fluid.Sources.TraceSubstancesFlowSource
+4. AixLib.Utilities.Sources.NcDataReader on its own produces errors at checking. Load NcDataReader2 and the errors dissapear.
+
 ***
 [Unit Tests](https://github.com/RWTH-EBC/AixLib/wiki/Unit-tests)
