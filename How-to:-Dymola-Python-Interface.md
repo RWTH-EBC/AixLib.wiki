@@ -19,7 +19,7 @@ The Dymola Python Interface is supposed to be imported as a Python package named
 ```Python
 import os
 import sys
-sys.path.insert(0, os.path.join('D:\\',
+sys.path.insert(0, os.path.join('C:\\',
                                 'Program Files (x86)',
                                 'Dymola 2018',
                                 'Modelica',
