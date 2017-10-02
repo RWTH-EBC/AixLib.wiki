@@ -2,7 +2,7 @@ This is a copy of the IBPSA Project 1 naming convention table (Oct 2017).
 
 ## Naming conventions for all libraries
 
-| BuildingSystems  | Annex60                                     | AixLib            | Buildings                                   | IDEAS      | Meaning                           | SI unit      | Modelica Type                                           | 
+| BuildingSystems  | IBPSA                                       | AixLib            | Buildings                                   | IDEAS      | Meaning                           | SI unit      | Modelica Type                                           | 
 |------------------|---------------------------------------------|-------------------|---------------------------------------------|------------|-----------------------------------|--------------|---------------------------------------------------------| 
 | A                | A                                           | "A, area"         | A                                           | A/Awall    | Area                              | m2           | Modelica.SIUnits.Area                                   | 
 | abs              | absSol                                      | solar_absorptance | absSol                                      | SwAbs      | Short-wave absorptance            | 1            | BuildingSystems.Types.Absorptance                       | 
@@ -67,7 +67,7 @@ This is a copy of the IBPSA Project 1 naming convention table (Oct 2017).
 
 ## Subscripts of variable names
 
-| BuildingsSystems | Annex60  | AixLib         | Buildings | IDEAS                   | Meaning                    | 
+| BuildingsSystems | IBPSA    | AixLib         | Buildings | IDEAS                   | Meaning                    | 
 |------------------|----------|----------------|-----------|-------------------------|----------------------------| 
 |                  |          |                |           | not always a subscript! |                            | 
 | Air              |          | air            | Air       | /                       | Air                        | 
