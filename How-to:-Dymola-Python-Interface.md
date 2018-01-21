@@ -72,6 +72,19 @@ dymola.close()
 
 After this, you can work with the results stored in `output`. The variable `output` returns a list of the format `[True, []]`, where `output[0]` is `True` for a successful simulation. `output[1]` is a list returning the values of the variables you requested with the parameter `finalNames` when running `dymola.simulateExtendedModel()`. For more information see the Dymola User Manual Vol. 2 as mentioned above.
 
+## Further information
+
+### Setting experiment outputs
+
+If you would like to set experiment output flags, you can use `dymola.experimentSetupOutput()` (See https://stackoverflow.com/questions/48202469). This can be useful to e.g. stop Dymola from saving variables at events with `dymola.experimentSetupOutput(events=False)`. Be aware that all output flags must be set in exactly one of these function calls. If you would set two flags in two calls as in:
+
+```Python
+dymola.experimentSetupOutput(textual=True)
+dymola.experimentSetupOutput(events=False)
+```
+
+the second call overwrites the first call's value with the default. Instead, use `dymola.experimentSetupOutput(textual=True, events=False)`.
+
 ## Call to action
 
 If
