@@ -85,7 +85,8 @@ dymola.experimentSetupOutput(events=False)
 ```
 
 the second call overwrites the first call's value with the default. Instead, use 
-```
+
+```Python
 # Instead do this:
 dymola.experimentSetupOutput(textual=True, events=False)
 ```
