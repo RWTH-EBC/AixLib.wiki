@@ -79,11 +79,16 @@ After this, you can work with the results stored in `output`. The variable `outp
 If you would like to set experiment output flags, you can use `dymola.experimentSetupOutput()` (See https://stackoverflow.com/questions/48202469). This can be useful to e.g. stop Dymola from saving variables at events with `dymola.experimentSetupOutput(events=False)`. Be aware that all output flags must be set in exactly one of these function calls. If you would set two flags in two calls as in:
 
 ```Python
+# Warning - Don't do this:
 dymola.experimentSetupOutput(textual=True)
 dymola.experimentSetupOutput(events=False)
 ```
 
-the second call overwrites the first call's value with the default. Instead, use `dymola.experimentSetupOutput(textual=True, events=False)`.
+the second call overwrites the first call's value with the default. Instead, use 
+```
+# Instead do this:
+dymola.experimentSetupOutput(textual=True, events=False)
+```
 
 ## Call to action
 
