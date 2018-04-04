@@ -30,7 +30,7 @@ sys.path.insert(0, os.path.join('C:\\',
 
 That may not be the best option, though.
 
-If you are using conda, you can add the `dymola` package via a `.pth` file. This follows the recommendation given at [StackOverflow - Anaconda: Permanently include external packages (like in PYTHONPATH)](https://stackoverflow.com/questions/37006114). Simply add a file with any name of your choice ending in `.pth` (e.g. `dymola-python-interface.pth`) to the `site-package` folder in your conda environment (e.g. at `D:\Python\Miniconda\envs\<my-environment>\Lib\site-packages\<dymola-python-interface>.pth`). In this file, just include the path to your local `dymola.egg` file, e.g. `c:\Program Files (x86)\Dymola 2018\Modelica\Library\python_interface\dymola.egg`. With your next activation of your environment, you should be able to use `import dymola`.
+If you are using conda, you can add the `dymola` package via a `.pth` file. This follows the recommendation given at [StackOverflow - Anaconda: Permanently include external packages (like in PYTHONPATH)](https://stackoverflow.com/questions/37006114). Simply add a file with any name of your choice ending in `.pth` (e.g. `dymola-python-interface.pth`) to the `site-packages` folder in your conda environment (e.g. at `D:\Python\Miniconda\envs\<my-environment>\Lib\site-packages\<dymola-python-interface>.pth`). In this file, just include the path to your local `dymola.egg` file, e.g. `c:\Program Files (x86)\Dymola 2018\Modelica\Library\python_interface\dymola.egg`. With your next activation of your environment, you should be able to use `import dymola`.
 
 ### Usage
 
