@@ -47,3 +47,5 @@
 Open a (Windows) shell in the folder of your local repository:
 
 `git diff --name-only SHA1 SHA2 > C:\any_path\myList.txt`
+
+The expression ` > C:\any_path\myList.txt` writes the list into a text file. Just leave this statement out in order to list the files directly in the shell.
