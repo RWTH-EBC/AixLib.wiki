@@ -19,6 +19,12 @@
 	
 * Use units
 
+* For fluid models: Instantiate the replaceable medium package always as
+
+  `replaceable package Medium = Modelica.Media.Interfaces.PartialMedium "Medium model";`
+
+   instead of using directly a full media model like `AixLib.Media.Water`
+
 * Absolute paths to classes! -> AixLib.Fluid.HeatExchangers.Radiator - Avoid: HeatExchangers.Radiator
 
 * No Absolute paths to files! E.g. search for `C:` or `D:`. Replace with modelica://AixLib/...
