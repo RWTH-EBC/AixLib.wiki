@@ -23,6 +23,7 @@
 * [How to ...](https://github.com/RWTH-EBC/AixLib/wiki/How-to-...)
   * [Conditional input connectors](https://github.com/RWTH-EBC/AixLib/wiki/How-to:-Conditional-input-connectors)
   * [Dymola Python Interface](https://github.com/RWTH-EBC/AixLib/wiki/How-to:-Dymola-Python-Interface)
+  * [Structure a Building Performance Simulation](https://github.com/RWTH-EBC/AixLib/wiki/How-to:-Structure-a-Building-Performance-Simulation)
   * [Exclude files or folders from merge](https://github.com/RWTH-EBC/AixLib/wiki/How-to:-Exclude-files-or-folder-from-merge)
   * [Do a review](https://github.com/RWTH-EBC/AixLib/wiki/How-to:-Do-a-review)
   * [Add images to the Wiki](https://github.com/RWTH-EBC/AixLib/wiki/How-to:-Add-images-to-the-Wiki)
