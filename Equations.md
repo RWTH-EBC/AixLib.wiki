@@ -8,7 +8,7 @@ Only divide by quantities that cannot take on zero. For example, if `x` may take
 Use the `assert` function to check for invalid values of parameters or variables, i.e. use
 `assert(phi>=0, "Relative humidity must not be negative.")`
 
-##Graphical Modelling vs. Textual Code
+## Graphical Modelling vs. Textual Code
 Use either graphical modelling or textual code. A class should only contain `connect()` rows or concrete equations - but not a mixture of both
 
 ## Continuously Differentiable Equations
