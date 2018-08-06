@@ -16,4 +16,4 @@ All [feature](https://github.com/RWTH-EBC/AixLib/wiki/Contribute-to-AixLib#newim
 Here we try to keep track of our developments and steer the library's further way forward. This includes judging the activity by means of open/closed issues and pull requests.
 
 **Role of the Release Manager**
-* Merge the latest version of `Annex60` into `AixLib` using BuildingsPy, for more information, have a look at [BuildingsPy Documentation](http://simulationresearch.lbl.gov/modelica/buildingspy/development.html#module-buildingspy.development.merger).
+* Merge the latest version of the library `IBPSA` (former Annex60) into `AixLib` using BuildingsPy, for more information, have a look at [BuildingsPy Documentation](http://simulationresearch.lbl.gov/modelica/buildingspy/development.html#module-buildingspy.development.merger).
