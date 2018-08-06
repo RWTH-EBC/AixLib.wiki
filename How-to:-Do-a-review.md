@@ -29,11 +29,7 @@
 
 * No Absolute paths to files! E.g. search for `C:` or `D:`. Replace with modelica://AixLib/...
 
-* Is the documentation correct? 
-	* Read it carefully!
-	* Do links work?
-	* Revision section filled out?
-	* AixLib.UsersGuide.Conventions
+* Is the [documentation correct](https://github.com/RWTH-EBC/AixLib/wiki/Documentation)?
 
 * Icons ok? (Avoid images!)
 
