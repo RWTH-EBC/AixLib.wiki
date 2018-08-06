@@ -27,7 +27,7 @@ In order to merge the current Modelica IBPSA library, make sure your local repos
 
 Also, make sure that you have the [BuildingsPy](https://github.com/lbl-srg/BuildingsPy) Python library installed on your computer. Although the installation via `pip install` works, we recommend using the version found on GitHub, as this is the most up-to-date: `pip install -e [Path/to/your/BuildingsPy/Clone]`. If when running mergeModelicaIBPSA.py you introduce the wrong paths for the AixLib and Modelica IBPSA libraries, you have to delete the mergePaths.json file where the paths are stored. This file will be stored in the python installation.
 
-Then you can simply run the merge script at `AixLib\AixLib\Resources\Scripts\mergeModelicaIBPSA.py`
+Then you can simply run the merge script at `AixLib\AixLib\Resources\Scripts\mergeModelicaIBPSA.py`. More information available under [BuildingsPy Documentation](http://simulationresearch.lbl.gov/modelica/buildingspy/development.html#module-buildingspy.development.merger).
 
 ### Lessons learned from latest merge, for release 0.5.2
 
