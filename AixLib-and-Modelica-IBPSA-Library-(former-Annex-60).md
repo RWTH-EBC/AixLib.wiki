@@ -42,6 +42,7 @@ Then you can simply run the merge script at `AixLib\AixLib\Resources\Scripts\mer
 	* AixLib.Fluid.Sensors.TemperatureWetBulbTwoPort
 	* AixLib.Fluid.Sources.TraceSubstancesFlowSource
 	* AixLib.Media.Antifreeze.BaseClasses.PropertyCoefficients
+	* AixLib.Utilities.Psychrometrics.TWetBul_TDryBulXi
 4. AixLib.Utilities.Sources.NcDataReader on its own produces errors at checking. Load [NcDataReader2](https://github.com/tbeu/netCDF-DataReader) and the errors dissapear.
 
 ***
