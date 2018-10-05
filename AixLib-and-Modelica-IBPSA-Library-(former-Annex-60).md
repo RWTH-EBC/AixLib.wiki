@@ -29,7 +29,7 @@ Also, make sure that you have the [BuildingsPy](https://github.com/lbl-srg/Build
 
 Then you can simply run the merge script at `AixLib\AixLib\Resources\Scripts\mergeModelicaIBPSA.py`. More information available under [BuildingsPy Documentation](http://simulationresearch.lbl.gov/modelica/buildingspy/development.html#module-buildingspy.development.merger).
 
-### Lessons learned from latest merge, for release 0.6.1 (2018-10-04)
+### Lessons learned from latest merge, for release 0.7.0 (2018-10-04)
 
 Overall, 25 Errors, 2235 Warnings and 13134 Messages have been issued.
 
