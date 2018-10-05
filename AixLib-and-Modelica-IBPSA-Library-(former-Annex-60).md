@@ -31,11 +31,12 @@ Then you can simply run the merge script at `AixLib\AixLib\Resources\Scripts\mer
 
 ### Lessons learned from latest merge, for release 0.6.1 (2018-10-04)
 
-Overall, 12 Errors, 630 Warnings and 4876 Messages have been issued.
+Overall, 14 Errors, 1580 Warnings and 10515 Messages have been issued.
 
 1. Script `AixLib\AixLib\Resources\Scripts\mergeModelicaIBPSA.py` works differently than the older script for Annex60 merge, Wiki has been updated.
-2. Bugs with the script
-	a. Some Reference Results files are deleted and added is script runs two times in a row, so just ignore the deletions or rerun the script.
+2. Bugs with the script (brackets indicate errors that went fine in the last check)
+	a. (Some Reference Results files are deleted and added is script runs two times in a row, so just ignore the deletions or rerun the script.)
+        a. Package.order files seems not to be updated correctly while running once. Maybe a second run helps.
 	b. For each UsersGuide package a UsersGuide mention is added in the package.order, which is unnecessary. revert this changes
 3. Some models produce errors when checking, this are ModelicaIBPSA models, nothing to be done (brackets indicate models that had errors, but went fine in the last check)
 	* AixLib.Fluid.Humidifiers.SprayAirWasher_X
@@ -43,8 +44,8 @@ Overall, 12 Errors, 630 Warnings and 4876 Messages have been issued.
 	* (AixLib.Fluid.Sensors.RelativeHumidityTwoPort)
 	* (AixLib.Fluid.Sensors.TemperatureWetBulbTwoPort)
 	* (AixLib.Fluid.Sources.TraceSubstancesFlowSource)
-	* (AixLib.Media.Antifreeze.BaseClasses.PropertyCoefficients)
-	* (AixLib.Utilities.Psychrometrics.TWetBul_TDryBulXi)
+	* AixLib.Media.Antifreeze.BaseClasses.PropertyCoefficients
+	* AixLib.Utilities.Psychrometrics.TWetBul_TDryBulXi
 4. FastHVAC.Components.Storage.BaseClasses produce 8 errors due to an outer parameter n, that is defined with min=2 but during check assumed to be zero. Nothing to be done.
 4. AixLib.Utilities.Sources.NcDataReader on its own produces errors at checking. Load [NcDataReader2](https://github.com/tbeu/netCDF-DataReader) and the errors dissapear.
 
