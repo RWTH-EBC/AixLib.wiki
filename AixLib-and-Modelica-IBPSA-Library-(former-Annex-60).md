@@ -35,9 +35,9 @@ Overall, 14 Errors, 1580 Warnings and 10515 Messages have been issued.
 
 1. Script `AixLib\AixLib\Resources\Scripts\mergeModelicaIBPSA.py` works differently than the older script for Annex60 merge, Wiki has been updated.
 2. Bugs with the script (brackets indicate errors that went fine in the last check)
-	a. (Some Reference Results files are deleted and added is script runs two times in a row, so just ignore the deletions or rerun the script.)
-        a. Package.order files seems not to be updated correctly while running once. Maybe a second run helps.
-	b. For each UsersGuide package a UsersGuide mention is added in the package.order, which is unnecessary. revert this changes
+	1. (Some Reference Results files are deleted and added is script runs two times in a row, so just ignore the deletions or rerun the script.)
+        1. Package.order files seems not to be updated correctly while running once. Maybe a second run helps.
+	3. For each UsersGuide package a UsersGuide mention is added in the package.order, which is unnecessary. revert this changes
 3. Some models produce errors when checking, this are ModelicaIBPSA models, nothing to be done (brackets indicate models that had errors, but went fine in the last check)
 	* AixLib.Fluid.Humidifiers.SprayAirWasher_X
 	* (AixLib.Fluid.Humidifiers.SteamHumidifier_X)
