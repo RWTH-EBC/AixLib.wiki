@@ -31,6 +31,9 @@ Then you can simply run the merge script at `AixLib\AixLib\Resources\Scripts\mer
 
 ### Lessons learned from latest merge, for release 0.7.0 (2018-10-04)
 
+* Load AixLib in OpenModelica.
+* Check whole AixLib.
+
 Overall, 25 Errors, 2235 Warnings and 13134 Messages have been issued.
 
 1. Script `AixLib\AixLib\Resources\Scripts\mergeModelicaIBPSA.py` works differently than the older script for Annex60 merge, Wiki has been updated.
