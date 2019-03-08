@@ -2,7 +2,7 @@
 * [Basics](https://github.com/RWTH-EBC/AixLib/wiki/Basics)
    * [Requirements](https://github.com/RWTH-EBC/AixLib/wiki/Requirements-and-dependencies)
    * [AixLib and Modelica IBPSA Library (former Annex 60)](https://github.com/RWTH-EBC/AixLib/wiki/AixLib-and-Modelica-IBPSA-Library-(former-Annex-60))
-   * [Unit Tests](https://github.com/RWTH-EBC/AixLib/wiki/Unit-Tests)
+   * [Test Management](https://github.com/RWTH-EBC/AixLib/wiki/Test-Management)
 * [Contribute to AixLib](https://github.com/RWTH-EBC/AixLib/wiki/Contribute-to-AixLib)
    * [Make your first contribution](https://github.com/RWTH-EBC/AixLib/wiki/First-contribution)
    * [Report an error/suggest an improvement](https://github.com/RWTH-EBC/AixLib/wiki/Report-an-error)
