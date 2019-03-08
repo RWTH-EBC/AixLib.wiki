@@ -1,3 +1,6 @@
+# Introduction / Overview
+
+These [slides](https://modelica.org/events/modelica2017/documents/3ds_TestingTutorialSlides.pdf) give an **excellent overview** about possible solutions to test _Modelica libraries_ in a good manner.
 
 # Unit Tests
 
@@ -60,5 +63,4 @@ Especially for development, it may be useful to only run the unit tests for a sp
 ## New Results
 
 You should accept new results for your new unit test and commit these results before submitting a pull request. If results have changed for existing unit tests, only accept the changes if you can explain them and make sure to document the reasons for the change on the issue tracker/ in the pull request.
-
 
