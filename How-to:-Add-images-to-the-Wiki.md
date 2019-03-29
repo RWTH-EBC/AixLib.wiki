@@ -4,7 +4,14 @@ This page describes how to very quickly add an image to the Wiki.
 
 You want to add an image to the Wiki, but you have no / do not want to use a separate file server.
 
-## Adding images explained by adding images
+## The right way
+
+@megatux pointed out that there is a nice and clean solution for that explained [here](http://mikehadlow.blogspot.com/2014/03/how-to-add-images-to-github-wiki.html)
+
+Nevertheless if you want to use a ad-hoc solution, you can follow the steps below (Without having any permanently guaranteed solution)
+
+## The other way
+### Adding images explained by adding images
 
 This approach uploads files to GitHub and copies their upload url for use in the Wiki. For that, you will need a dummy issue, which you will not actually create.
 
