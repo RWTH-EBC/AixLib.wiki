@@ -7,6 +7,7 @@
    * [Make your first contribution](https://github.com/RWTH-EBC/AixLib/wiki/First-contribution)
    * [Report an error/suggest an improvement](https://github.com/RWTH-EBC/AixLib/wiki/Report-an-error)
    * [Add a new model](https://github.com/RWTH-EBC/AixLib/wiki/Adding-a-new-model)
+   * [Problems during contribution process](https://github.com/RWTH-EBC/AixLib/wiki/Problems-during-contribution-process)
 * [Git Workflow](https://github.com/RWTH-EBC/AixLib/wiki/Git-workflow)
    * [Structure of Repository](https://github.com/RWTH-EBC/AixLib/wiki/Structure-of-AixLib-Repository)
    * [Behind the Scenes](https://github.com/RWTH-EBC/AixLib/wiki/Behind-the-Scenes)
