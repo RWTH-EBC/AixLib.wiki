@@ -10,7 +10,6 @@ If you have never contributed to AixLib, you can have a look at our [short tutor
 
 In addition, there are several other ways in which you can contribute to AixLib:
 - [Report an error/suggest an improvement](https://github.com/RWTH-EBC/AixLib/wiki/Report-an-error)
-- [Fix or enhance an existing model](https://github.com/RWTH-EBC/AixLib/wiki/Enhance-an-existing-model)
 - [Add a new model](https://github.com/RWTH-EBC/AixLib/wiki/Adding-a-new-model)
 
 
