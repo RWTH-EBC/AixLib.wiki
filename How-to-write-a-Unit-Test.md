@@ -1,6 +1,6 @@
 1. Chose an example that does not have a unit test(maybe the example you just implemented).
 2. Make sure the example translates without warnings.
-3. Set up a simulation, fulfilling the requirements from [https://github.com/ibpsa/modelica-ibpsa/wiki/Unit-Tests](https://github.com/ibpsa/modelica-ibpsa/wiki/Unit-Tests) ("How to include models as part of the unit tests")
+3. Set up a simulation, fulfilling the requirements from [https://github.com/ibpsa/modelica-ibpsa/wiki/Unit-Tests](https://github.com/ibpsa/modelica-ibpsa/wiki/Unit-Tests) ("How to include models as part of the unit tests", points 1-6)
 	- I recommend using the number of intervals (500) for the output, instead of an interval length.
 4. Make sure the simulation runs without errors or warnings.
 5. Chose the relevant variables to plot and plot them in a way you like.
