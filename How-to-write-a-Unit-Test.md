@@ -9,9 +9,9 @@
 8. Save this script in the corresponding sub-directories under "AixLib\Resources\Scripts\Dymola".  The structure of the sub-directories has to mirror the library package hierarchy.
 9. Add a command for running this script (Simulation Window -> Commands -> Add command -> Run script + Description 'Simulate and plot')	
 10. Run the BuildingsPy routine runUnitTests.py for your example to check that everything runs correctly and generate reference results
-        - Make sure you satisfy the "Software requirements" listed from [https://github.com/ibpsa/modelica-ibpsa/wiki/Unit-Tests](https://github.com/ibpsa/modelica-ibpsa/wiki/Unit-Tests)
-	- Go into the folder where you have AixLib (all the packages).
-	- Run the following command python ../bin/runUnitTests.py --single-package _PackagePathInAixLib_ --tool dymola. This will run for the whole package where your example is located.
-	- When asked to save the reference results say yes.
-	- Solve any other warnings which might appear.
+        * Make sure you satisfy the "Software requirements" listed from [https://github.com/ibpsa/modelica-ibpsa/wiki/Unit-Tests](https://github.com/ibpsa/modelica-ibpsa/wiki/Unit-Tests)
+	* Go into the folder where you have AixLib (all the packages).
+	* Run the following command python ../bin/runUnitTests.py --single-package _PackagePathInAixLib_ --tool dymola. This will run for the whole package where your example is located.
+	* When asked to save the reference results say yes.
+        * Solve any other warnings which might appear.
 11. Commit your script and reference results
