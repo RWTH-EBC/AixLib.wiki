@@ -2,7 +2,7 @@
 2. Make sure the example translates without warnings.
 3. Set up a simulation, fulfilling the requirements from [https://github.com/ibpsa/modelica-ibpsa/wiki/Unit-Tests](https://github.com/ibpsa/modelica-ibpsa/wiki/Unit-Tests) ("How to include models as part of the unit tests", points 1-6)
    * I recommend using the number of intervals (500) for the output, instead of an interval length.
-   * Save the simulation set up in the model in order to get the "experiment" annotation.
+   * "Store in model" the simulation set up in order to get the "experiment" annotation.
 4. Make sure the simulation runs without errors or warnings.
 5. Chose the relevant variables to plot and plot them in a way you like.
 6. Generate a script for the plot (Simulation Window -> File -> Generate script -> Store script for plot setup). Save this script with the name of the example, this will be the script for your unit test.
