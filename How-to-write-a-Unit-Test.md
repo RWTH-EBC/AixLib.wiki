@@ -13,5 +13,5 @@
 	* Go into the folder where you have AixLib (all the packages).
 	* Run the following command python ../bin/runUnitTests.py --single-package _PackagePathInAixLib_ --tool dymola. This will run for the whole package where your example is located.
 	* When asked to save the reference results say yes.
- * Solve any other warnings which might appear.
+   * Solve any other warnings which might appear.
 11. Commit your script and reference results
