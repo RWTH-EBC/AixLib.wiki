@@ -25,11 +25,16 @@ annotation(..., version = "0.5.2", conversion(from(
 If now another library is opened, while the AixLib is already loaded, AixLib's conversion script(s) is/are automatically executed depending on the AixLib version in the `uses()` annotation of the other library's `package.mo` file.
 
 ### All commands suitable for conversion scripts
-The 3 possible commands are:
+
+**IMPORTANT:** Read chapter "Migrating to newer libraries" in "Dymola User Manual Volume 2" for detailed information!
+
+Summary:  
+The 4 possible commands are:
 
 ```Modelica
-convertClass    ("oldClass", "newClass");
-convertElement  ("oldClass", "oldElement", "newElement");
+convertClass("oldClass", "newClass");
+convertClassIf("OldClassName","para","val","NewClassName");
+convertElement("oldClass", "oldElement", "newElement");
 convertModifiers("oldClass", oldParameterBindings, newParameterBindings);
 ```
 
