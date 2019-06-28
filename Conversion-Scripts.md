@@ -41,14 +41,14 @@ convertModifiers("oldClass", oldParameterBindings, newParameterBindings);
 There are many options to create enhanced scripts, e.g. using curled brackets for array notation.
 For challenging conversions have a look at Dymola's user manuals.
 
-If possible, ConvertElement should be preferred to ConvertModifiers. You can find one example in [ConvertAixLib_from_0.3.2_to_0.4.mos](https://github.com/RWTH-EBC/AixLib/blob/master/AixLib/Resources/Scripts/ConvertAixLib_from_0.3.2_to_0.4.mos):
+If possible, `ConvertElement` should be preferred to `ConvertModifiers`. You can find an example in [ConvertAixLib_from_0.3.2_to_0.4.mos](https://github.com/RWTH-EBC/AixLib/blob/master/AixLib/Resources/Scripts/ConvertAixLib_from_0.3.2_to_0.4.mos):
 ```Modelica
 convertElement("AixLib.Controls.Continuous.PITemp", "RangeSwitch", "rangeSwitch");
 ```
 
 Hereby the old parameter name `RangeSwitch` will be renamed in all models to the new parameter name `rangeSwitch` for the model `AixLib.Controls.Continuous.PITemp`. Furthermore, the old parameter values will be applied to the new parameter.
 
-In case of deleted or changed default values ConvertModifiers is used. You can find an example of a deleted and a changed default value in a newer AixLib version in [ConvertAixLib_from_0.7.6_to_0.7.7.mos](https://github.com/RWTH-EBC/AixLib/blob/master/AixLib/Resources/Scripts/ConvertAixLib_from_0.7.6_to_0.7.7.mos):
+In case of deleted or changed default values `ConvertModifiers` is used. You can find an example of a deleted and a changed default value in a newer AixLib version in [ConvertAixLib_from_0.7.6_to_0.7.7.mos](https://github.com/RWTH-EBC/AixLib/blob/master/AixLib/Resources/Scripts/ConvertAixLib_from_0.7.6_to_0.7.7.mos):
 ```Modelica
 convertModifiers("AixLib.Utilities.HeatTransfer.HeatConv_outside", fill("",0), {"A=16", "calcMethodHConv=1"});
 ```
