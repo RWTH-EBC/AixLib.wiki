@@ -22,7 +22,7 @@ If now another library is opened, while the AixLib is already loaded, AixLib's c
 
 ### All commands suitable for conversion scripts
 
-**IMPORTANT:** Read chapter "Migrating to newer libraries" in "Dymola User Manual Volume 2" for detailed information!
+**IMPORTANT:** Read chapter "Migrating to newer libraries" in "[Dymola User Manual Volume 2](https://usermanual.wiki/Pdf/Dymola20User20Manual20Volume202.681485852/view)" for detailed information!
 
 Summary:  
 The 4 possible commands are:
