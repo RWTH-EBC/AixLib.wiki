@@ -1,5 +1,4 @@
-*Under Construction*
-## Versionsnummern
+## Version numbers
 In general, there is a definition for software, how the version numbers are named, which looks like this:
 
 **v1.3.5**
