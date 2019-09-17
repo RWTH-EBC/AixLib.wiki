@@ -29,12 +29,13 @@ Also, make sure that you have the [BuildingsPy](https://github.com/lbl-srg/Build
 
 Then you can simply run the merge script at `AixLib\AixLib\Resources\Scripts\mergeModelicaIBPSA.py`. More information available under [BuildingsPy Documentation](http://simulationresearch.lbl.gov/modelica/buildingspy/development.html#module-buildingspy.development.merger).
 
-### Lessons learned from latest merge, for release 0.7.0 (2018-10-04)
+### Lessons learned from latest merge, for release 0.8.0 (2019-09-17)
 
 * Load AixLib in OpenModelica.
 * Check whole AixLib.
 
-Overall, 25 Errors, 2235 Warnings and 13134 Messages have been issued.
+AixLib: Overall, 7 Errors, 1194 Warnings and 6486 Messages have been issued.
+IBPSA: Overall, 6 Errors, 841 Warnings and 8459 Messages have been issued.
 
 1. Script `AixLib\AixLib\Resources\Scripts\mergeModelicaIBPSA.py` works differently than the older script for Annex60 merge, Wiki has been updated.
 2. Bugs with the script
@@ -42,15 +43,10 @@ Overall, 25 Errors, 2235 Warnings and 13134 Messages have been issued.
 	* Package.order files seems not to be updated correctly while running once. Maybe a second run helps.
 	* For each UsersGuide package a UsersGuide mention is added in the package.order, which is unnecessary. revert this changes
 3. Some models produce errors when checking, this are ModelicaIBPSA models, nothing to be done
+	* AixLib.Fluid.HeatPumps.Calibration.BaseClasses.PartialWaterToWater
 	* AixLib.Fluid.Humidifiers.SprayAirWasher_X
 	* AixLib.Fluid.Humidifiers.SteamHumidifier_X
-	* AixLib.Fluid.Sensors.RelativeHumidityTwoPort
-	* AixLib.Fluid.Sensors.TemperatureWetBulbTwoPort
-	* AixLib.Fluid.Sources.TraceSubstancesFlowSource
-	* AixLib.Media.Antifreeze.BaseClasses.PropertyCoefficients
-	* AixLib.Utilities.Psychrometrics.TWetBul_TDryBulXi
-4. FastHVAC.Components.Storage.BaseClasses produce 8 errors due to an outer parameter n, that is defined with min=2 but during check assumed to be zero. Nothing to be done.
 4. AixLib.Utilities.Sources.NcDataReader on its own produces errors at checking. Load [NcDataReader2](https://github.com/tbeu/netCDF-DataReader) and the errors dissapear.
-
+5. The new Obsolete Package which came with v4.0 of IBPSA is not merged by the merge script yet and had to copied by hand, please hold this in mind. The problem is discussed in IBPSA [here](https://github.com/lbl-srg/BuildingsPy/issues/294).
 ***
 [Unit Tests](https://github.com/RWTH-EBC/AixLib/wiki/Unit-tests)
