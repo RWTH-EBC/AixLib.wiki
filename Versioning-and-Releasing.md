@@ -14,6 +14,7 @@ This means, if you found a bug and want to fix it, just raise the last number of
 * Merge IBPSA into AixLib (see below)
 * Merge `dev` into `master`
 * Make a release
+* Update this wiki entry if you find any problems during the process
 
 
 ### How to merge the current Modelica IBPSA Library into **AixLib**
