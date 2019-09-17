@@ -48,5 +48,6 @@ IBPSA: Overall, 6 Errors, 841 Warnings and 8459 Messages have been issued.
 	* AixLib.Fluid.Humidifiers.SteamHumidifier_X
 4. AixLib.Utilities.Sources.NcDataReader on its own produces errors at checking. Load [NcDataReader2](https://github.com/tbeu/netCDF-DataReader) and the errors dissapear.
 5. The new Obsolete Package which came with v4.0 of IBPSA is not merged by the merge script yet and had to copied by hand, please hold this in mind. The problem is discussed in IBPSA [here](https://github.com/lbl-srg/BuildingsPy/issues/294).
+6. IBPSA now has its own conversion script. This must be copied by hand into AixLib and linked as any other conversion scirpt in the package.mo. You also have to change the paths in the script from IBPSA.Package.model -> AixLib.Package.model. 
 ***
 [Unit Tests](https://github.com/RWTH-EBC/AixLib/wiki/Unit-tests)
