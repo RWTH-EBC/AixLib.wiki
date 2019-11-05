@@ -18,6 +18,9 @@ In order to run the unit tests of **AixLib** you will need a few things:
 
 When installing [BuildingsPy](https://github.com/lbl-srg/BuildingsPy) (and [ModelicaRes](https://github.com/kdavies4/ModelicaRes)), we recommend to clone their respective repositories. You should then have a local version of them at `<path-to-your-cloned-repository>`.Then install the packages by typing `pip install -e <path-to-your-cloned-repository>` into your `cmd` prompt. This is because other **AixLib** developers will also work with the current master of these packages from the repositories instead of with current official release versions. Therefore, using `pip install buildingspy` or `pip install modelicares` may lead to you using different versions than other **AixLib** developers. 
 
+**Important:**
+Currently for the coverage determination we have a line of code in our `runUnitTests.py` which is not supported by the original Buildingspy library. Please comment out [this line](https://github.com/RWTH-EBC/AixLib/blob/14ed456c48095e6a6fe1f8632fe79b68c101aa0d/bin/runUnitTests.py#L90) for running unittests.  
+
 #### Have pytidylib installed and `libtidy.dll` set up
 
 pytidylib should automatically be collected with the installation of the BuildingsPy package. Otherwise, you can install it with `pip install pytidylib`. Unfortunately, on Windows you also have to make sure to set up `libtidy.dll`.
@@ -45,19 +48,19 @@ As a default, the unit tests simulate the example models and compare the simulat
 
 #### Run unit tests to validate html syntax only, without simulating models
 
-When updating the documentation of models, it may be faster to only run the html syntax check on the models, without simulating all the models. To do this, run the unit tests with the modifier `--validate-html-only`. Thus, from `<path-to-AixLib>\AixLib` execute `Resources\Scripts\runUnitTests.py --validate-html-only`.
+When updating the documentation of models, it may be faster to only run the html syntax check on the models, without simulating all the models. To do this, run the unit tests with the modifier `--validate-html-only`. Thus, from `<path-to-AixLib>\AixLib` execute `..\bin\runUnitTests.py --validate-html-only`.
 
 #### Run unit tests in batch mode, without user interaction
 
-In normal operation, the unit tests will require a user interaction if any changes from the reference results are detected. To avoid this user interaction, use the modifier `-b` or `--batch`. Thus, from `<path-to-AixLib>\AixLib` execute `Resources\Scripts\runUnitTests.py -b`.
+In normal operation, the unit tests will require a user interaction if any changes from the reference results are detected. To avoid this user interaction, use the modifier `-b` or `--batch`. Thus, from `<path-to-AixLib>\AixLib` execute `..\bin\runUnitTests.py -b`.
 
 #### Specify the number of processors available for the unit tests
 
-As default, the unit tests will use all available processors. If you want to limit the number of processors used for the unit tests, use the modifier `-n <number-of-processors>`. Thus, for example for using only 2 processors, from `<path-to-AixLib>\AixLib` execute `Resources\Scripts\runUnitTests.py -n 2`.
+As default, the unit tests will use all available processors. If you want to limit the number of processors used for the unit tests, use the modifier `-n <number-of-processors>`. Thus, for example for using only 2 processors, from `<path-to-AixLib>\AixLib` execute `..\bin\runUnitTests.py -n 2`.
 
 #### Run unit tests for a subpackage only, not for all of **AixLib**
 
-Especially for development, it may be useful to only run the unit tests for a specific subpackage, instead of for the whole library. To do this, use the modifier `-s <AixLib.package>`, with `<AixLib.package>` being a model path in dot notation. E.g. to only test the low order building models, from `<path-to-AixLib>\AixLib` execute `Resources\Scripts\runUnitTests.py -s AixLib.Building.LowOrder`. This will test the specified package and all its subpackages.
+Especially for development, it may be useful to only run the unit tests for a specific subpackage, instead of for the whole library. To do this, use the modifier `-s <AixLib.package>`, with `<AixLib.package>` being a model path in dot notation. E.g. to only test the low order building models, from `<path-to-AixLib>\AixLib` execute `..\bin\runUnitTests.py -s AixLib.Building.LowOrder`. This will test the specified package and all its subpackages.
 
 
 ## New Results
