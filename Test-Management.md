@@ -4,7 +4,7 @@ These [slides](https://modelica.org/events/modelica2017/documents/3ds_TestingTut
 
 # Unit Tests
 
-We want to make sure that all models in the library work correctly and that changes do not introduce unwanted side effects to exiting models or break them. Instead of testing each model manually, we use the unit testing functions of the Python package [BuildingsPy](https://github.com/lbl-srg/BuildingsPy) to automate the process. This process is very important for quality control of our library development.
+We want to make sure that all models in the library work correctly and that changes do not introduce unwanted side effects to exiting models or break them. Instead of testing each model manually, we use the unit testing functions of the Python package [BuildingsPy](https://github.com/lbl-srg/BuildingsPy) to automate the process. This process is very important for quality control of our library development. AixLib unit testing bases on the IBPSA core library's unit test recommendations. **Read [this wiki page](https://github.com/ibpsa/modelica-ibpsa/wiki/Unit-Tests) first**.
 
 A unit test for a Modelica model in our case consists of an example model that is automatically simulated by a `*.mos`-Script and a Python routine that compares the simulation results of the example model with stored reference results. Thus, if something causes the example model's results to change, this can be automatically detected. 
 
