@@ -1,4 +1,4 @@
-Welcome to the AixLib Wiki!
+# Welcome to the AixLib Wiki!
 
 Visit the sub-pages for via the _Table of contents_ sidebar.
 
