@@ -20,6 +20,4 @@ Taken from the description of the [Annex 60 library](https://github.com/iea-anne
 This concept is also illustrated by the following figure:
 ![Scheme of different libraries using the Annex 60 library](https://cloud.githubusercontent.com/assets/5516900/13010562/b3fb9820-d1a2-11e5-8814-fee7ce592e7f.png)
 
-The **merge the IBPSA core library** into the AixLib is explained [here](https://github.com/RWTH-EBC/AixLib/wiki/Versioning-and-Releasing)
-***
-[Unit Tests](https://github.com/RWTH-EBC/AixLib/wiki/Unit-tests)
+How to **merge the IBPSA core library into the AixLib** is explained [here](https://github.com/RWTH-EBC/AixLib/wiki/Versioning-and-Releasing)
