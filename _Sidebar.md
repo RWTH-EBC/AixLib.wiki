@@ -1,5 +1,5 @@
 [Home](https://github.com/RWTH-EBC/AixLib/wiki)
-* [Basics](https://github.com/RWTH-EBC/AixLib/wiki/Basics)
+* Basics
    * [Requirements](https://github.com/RWTH-EBC/AixLib/wiki/Requirements-and-dependencies)
    * [AixLib and Modelica IBPSA Library (former Annex 60)](https://github.com/RWTH-EBC/AixLib/wiki/AixLib-and-Modelica-IBPSA-Library-(former-Annex-60))
    * [Test Management](https://github.com/RWTH-EBC/AixLib/wiki/Test-Management)
