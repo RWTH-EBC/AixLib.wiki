@@ -12,7 +12,7 @@
 * [Git Workflow](https://github.com/RWTH-EBC/AixLib/wiki/Git-workflow)
    * [Structure of Repository](https://github.com/RWTH-EBC/AixLib/wiki/Structure-of-AixLib-Repository)
    * [Behind the Scenes](https://github.com/RWTH-EBC/AixLib/wiki/Behind-the-Scenes)
-* [Modelica Guidelines](https://github.com/RWTH-EBC/AixLib/wiki/Modelica-guidelines)
+* Modelica Guidelines
    * [Namespaces](https://github.com/RWTH-EBC/AixLib/wiki/Namespaces)
        * [Variable Naming](https://github.com/RWTH-EBC/AixLib/wiki/Variable-Naming)
    * [Architecture](https://github.com/RWTH-EBC/AixLib/wiki/Architecture)
@@ -21,7 +21,7 @@
    * [Functions](https://github.com/RWTH-EBC/AixLib/wiki/Functions)
    * [Documentation](https://github.com/RWTH-EBC/AixLib/wiki/Documentation)
    * [Conversion Scripts](https://github.com/RWTH-EBC/AixLib/wiki/Conversion-Scripts)
-* [How to ...](https://github.com/RWTH-EBC/AixLib/wiki/How-to-...)
+* How to ...
   * [Conditional input connectors](https://github.com/RWTH-EBC/AixLib/wiki/How-to:-Conditional-input-connectors)
   * [Dymola Python Interface](https://github.com/RWTH-EBC/AixLib/wiki/How-to:-Dymola-Python-Interface)
   * [Structure a Building Performance Simulation](https://github.com/RWTH-EBC/AixLib/wiki/How-to:-Structure-a-Building-Performance-Simulation)
