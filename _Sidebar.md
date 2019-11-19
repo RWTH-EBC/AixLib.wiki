@@ -1,4 +1,4 @@
-[Home](https://github.com/RWTH-EBC/AixLib/wiki)
+# Table of contents
 * Basics
    * [Requirements](https://github.com/RWTH-EBC/AixLib/wiki/Requirements-and-dependencies)
    * [AixLib and Modelica IBPSA Library (former Annex 60)](https://github.com/RWTH-EBC/AixLib/wiki/AixLib-and-Modelica-IBPSA-Library-(former-Annex-60))
