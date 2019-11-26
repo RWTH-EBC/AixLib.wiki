@@ -1,7 +1,7 @@
 # Table of contents
 * Basics
    * [Requirements](https://github.com/RWTH-EBC/AixLib/wiki/Requirements-and-dependencies)
-   * [AixLib and Modelica IBPSA Library (former Annex 60)](https://github.com/RWTH-EBC/AixLib/wiki/AixLib-and-Modelica-IBPSA-Library-(IBPSA-Project-1,-former-Annex-60))
+   * [AixLib and Modelica IBPSA Library (IBPSA Project 1, former Annex 60)](https://github.com/RWTH-EBC/AixLib/wiki/AixLib-and-Modelica-IBPSA-Library-(IBPSA-Project-1,-former-Annex-60))
    * [Test Management](https://github.com/RWTH-EBC/AixLib/wiki/Test-Management)
 * [Contribute to AixLib](https://github.com/RWTH-EBC/AixLib/wiki/Contribute-to-AixLib)
    * [Make your first contribution](https://github.com/RWTH-EBC/AixLib/wiki/First-contribution)
