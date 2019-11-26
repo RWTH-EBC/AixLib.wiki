@@ -42,7 +42,7 @@ With all this in place, you should be ready to go and be able to run the unit te
 
 ## Run the unit tests
 
-In order to run the unit tests open a command prompt and `cd` to the directory into which you cloned the **AixLib** repository. Let's call this directory `<path-to-AixLib>`. In `<path-to-AixLib>` there should be the directory `AixLib` that contains the `package.mo` file for the library. Next, `cd` to `AixLib`, so that your command prompt is now at `<path-to-AixLib>\AixLib`. From here, you can run the unit tests by typing `Resources\Scripts\runUnitTests.py`.
+In order to run the unit tests open a command prompt and `cd` to the directory into which you cloned the **AixLib** repository. Let's call this directory `<path-to-AixLib>`. In `<path-to-AixLib>` there should be the directory `AixLib` that contains the `package.mo` file for the library. Next, `cd` to `AixLib`, so that your command prompt is now at `<path-to-AixLib>\AixLib`. From here, you can run the unit tests by typing `..\bin\runUnitTests.py`.
 
 As a default, the unit tests simulate the example models and compare the simulation results with the reference results. In addition, the unit tests check the model documentations for correct html syntax. In some cases, it may be useful not to run all functions of the unit tests, but only part of it. For this, the unit test script offers a few modifiers:
 
