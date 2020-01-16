@@ -31,6 +31,8 @@ Then you can simply run the merge script at `AixLib\AixLib\Resources\Scripts\mer
     * AixLib.Controls.Continuous.Examples.PIDHysteresisTimer
     * AixLib.Controls.SetPoints.Examples.SupplyReturnTemperatureReset
     * AixLib.Airflow.Multizone.Examples.ClosedDoors
+Library check returns:
+
 
 ### Lessons learned from merge, for release 0.8.0 (2019-09-17)
 
