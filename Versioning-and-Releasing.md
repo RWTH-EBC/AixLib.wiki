@@ -24,7 +24,15 @@ Also, make sure that you have the [BuildingsPy](https://github.com/lbl-srg/Build
 
 Then you can simply run the merge script at `AixLib\AixLib\Resources\Scripts\mergeModelicaIBPSA.py`. More information available under [BuildingsPy Documentation](http://simulationresearch.lbl.gov/modelica/buildingspy/development.html#module-buildingspy.development.merger).
 
-### Lessons learned from latest merge, for release 0.8.0 (2019-09-17)
+### Lessons learned from lateset merge, for release 0.9.0 (2020-01-16)
+
+* Still for each UsersGuide package a UsersGuide mention is added in the package.order, which is unnecessary. revert
+* The ref results for the following IBPSA models where not copied by merge script:
+    * AixLib.Controls.Continuous.Examples.PIDHysteresisTimer
+    * AixLib.Controls.SetPoints.Examples.SupplyReturnTemperatureReset
+    * AixLib.Airflow.Multizone.Examples.ClosedDoors
+
+### Lessons learned from merge, for release 0.8.0 (2019-09-17)
 
 * Load AixLib in OpenModelica.
 * Check whole AixLib.
