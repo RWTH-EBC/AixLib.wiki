@@ -9,6 +9,8 @@ The new bus connector can be build up on existing bus connectors (e.g. if an exi
 If the connector extends another connector, all variables will be on the same level (e.g. the graphical "create connection" window or the plot window).
 If another connector is declared in the new connector, the variables will be arranged in a hierarchical structure.
 
+An Example can be found in: AixLib.Systems.HydraulicModules.BaseClasses.HydraulicBus
+
 **Naming conventions**
 
 New variables that have to be connected with the expandable connector should be declared in the new connector.
