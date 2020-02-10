@@ -23,6 +23,7 @@
    * [Conversion Scripts](https://github.com/RWTH-EBC/AixLib/wiki/Conversion-Scripts)
 * How to ...
   * [Conditional input connectors](https://github.com/RWTH-EBC/AixLib/wiki/How-to:-Conditional-input-connectors)
+  * [Expandable/Bus Connectors](https://github.com/RWTH-EBC/AixLib/wiki/Expandable-connector-(bus-connector)-in-systems-package)
   * [Dymola Python Interface](https://github.com/RWTH-EBC/AixLib/wiki/How-to:-Dymola-Python-Interface)
   * [Structure a Building Performance Simulation](https://github.com/RWTH-EBC/AixLib/wiki/How-to:-Structure-a-Building-Performance-Simulation)
   * [Exclude files or folders from merge](https://github.com/RWTH-EBC/AixLib/wiki/How-to:-Exclude-files-or-folder-from-merge)
