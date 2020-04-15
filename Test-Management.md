@@ -36,7 +36,7 @@ As fundamental changes to these packages happen more rarely, it is ok to install
 
 #### Have your `PATH` environmental variable point to your Dymola executable
 
-In order to be able to start Dymola for the simulation of the unit test example model, `PATH` must point to the Dymola executable. Therefore, add e.g. `C:\Program Files (x86)\Dymola 2015 FD01\bin64` to your `PATH` variable.
+In order to be able to start Dymola for the simulation of the unit test example model, `PATH` must point to the Dymola executable. Therefore, add e.g. `C:\Program Files\Dymola 2020\bin64` to your `PATH` variable.
 
 With all this in place, you should be ready to go and be able to run the unit tests.
 
@@ -62,6 +62,19 @@ As default, the unit tests will use all available processors. If you want to lim
 
 Especially for development, it may be useful to only run the unit tests for a specific subpackage, instead of for the whole library. To do this, use the modifier `-s <AixLib.package>`, with `<AixLib.package>` being a model path in dot notation. E.g. to only test the low order building models, from `<path-to-AixLib>\AixLib` execute `..\bin\runUnitTests.py -s AixLib.Building.LowOrder`. This will test the specified package and all its subpackages.
 
+### Maximal example
+Use  
+`python "C:\Path\to\lib\AixLib\bin\runUnitTests.py --help`  
+to get all available options.
+
+A two liner could look like (Windows `cmd`):
+```batch
+cd "C:\Path\to\lib\AixLib\AixLib"
+python ../bin/runUnitTests.py --batch --single-package AixLib.ThermalZones.ReducedOrder --path "C:/Path/to/lib/AixLib/AixLib" --number-of-processors 3 --show-gui --skip-verification
+```
+
+Be aware that `--batch` overwrites the options `--show-gui` and `--skip-verification`.
+
 ## Write a unit test
 
 1. Chose an example that does not have a unit test(maybe the example you just implemented).
@@ -83,7 +96,7 @@ Especially for development, it may be useful to only run the unit tests for a sp
     * Solve any other warnings which might appear.
 11. Commit your script and reference results.
 
-## New Results
+## New Reference Results
 
-You should accept new results for your new unit test and commit these results before submitting a pull request. If results have changed for existing unit tests, only accept the changes if you can explain them and make sure to document the reasons for the change on the issue tracker/ in the pull request.
+You should accept new results for your new unit test and commit these results before submitting a pull request. If results have changed for existing unit tests, only accept the changes if you can explain them and make sure to document the reasons for the change on the issue tracker / in the pull request.
 
