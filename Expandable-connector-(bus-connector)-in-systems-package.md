@@ -19,6 +19,6 @@ To clarify the direction of the signals (from controller to physical model or op
 Variables that are outputs of the physical model (e.g. measured temperature) end with the abbreviation `Mea`,
 Variables that are inputs of the physical model and therefore outputs of the controller (e.g. valve opening set point) end with the abbreviation `Set`.
 Further, the variable names should understandable and be written in camelCase e.g.:
-* TInMea
-* VFlowMea
-* ValveSet
+* `TInMea`
+* `VFlowMea`
+* `valveSet`
