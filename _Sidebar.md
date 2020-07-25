@@ -29,3 +29,15 @@
   * [Exclude files or folders from merge](https://github.com/RWTH-EBC/AixLib/wiki/How-to:-Exclude-files-or-folder-from-merge)
   * [Do a review](https://github.com/RWTH-EBC/AixLib/wiki/How-to:-Do-a-review)
   * [Add images to the Wiki](https://github.com/RWTH-EBC/AixLib/wiki/How-to:-Add-images-to-the-Wiki)
+
+* AixLib CI 
+  * [AixLib-CI-GitLab](https://github.com/RWTH-EBC/AixLib/wiki/AixLib-CI-GitLab)
+  * [Dymola-Docker](https://github.com/RWTH-EBC/AixLib/wiki/Dymola-Docker)
+  * [setup_gitlab_runner](https://github.com/RWTH-EBC/AixLib/wiki/setup_gitlab_runner)
+  * [CI-Tests](https://github.com/RWTH-EBC/AixLib/wiki/CI-Tests)
+	   * [Syntax-Tests](https://github.com/RWTH-EBC/AixLib/wiki/Syntax-Tests)
+	   * [Unit-Tests](https://github.com/RWTH-EBC/AixLib/wiki/Unit-Tests)
+			* [How-to-integrate-new-tests](https://github.com/RWTH-EBC/AixLib/wiki/How-to-integrate-new-tests)
+  * [CI-Templates](https://github.com/RWTH-EBC/AixLib/wiki/CI-Templates)
+  
+  
