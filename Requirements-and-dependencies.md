@@ -2,11 +2,8 @@
 
 If you need an introduction to [Modelica](https://modelica.org/), we recommend Michael Tiller's free online book [Modelica by Example](http://book.xogeny.com/).
 
-For working with **AixLib** and its repository, we assume you are familiar with using Git (see our [Git Workflow](https://github.com/RWTH-EBC/AixLib/wiki/Git-workflow)) and Python (e.g. for [running the unit tests](https://github.com/RWTH-EBC/AixLib/wiki/Running-the-unit-tests)), and that you have the necessary software installed on your system.
+For working with **AixLib** and its repository, we assume you are familiar with using Git (see our [Git Workflow](https://github.com/RWTH-EBC/AixLib/wiki/Git-workflow)) and that you have the necessary software installed on your system.
 
-For all developers, we recommend to install the Python packages [BuildingsPy](https://github.com/lbl-srg/BuildingsPy) and [ModelicaRes](https://github.com/kdavies4/ModelicaRes). We use [BuildingsPy](https://github.com/lbl-srg/BuildingsPy) for [running the unit tests](https://github.com/RWTH-EBC/AixLib/wiki/Running-the-unit-tests) as well as for automating the merge of [AixLib and Annex 60](https://github.com/RWTH-EBC/AixLib/wiki/AixLib-and-Annex-60) and automating the simulation of models with Python. [ModelicaRes](https://github.com/kdavies4/ModelicaRes) is useful for analyzing Modelica result files in Python.
+For developers, we recommend to install the Python packages [BuildingsPy](https://github.com/lbl-srg/BuildingsPy) and [ModelicaRes](https://github.com/kdavies4/ModelicaRes). We use [BuildingsPy](https://github.com/lbl-srg/BuildingsPy) for [running the regression and unit tests](https://github.com/RWTH-EBC/AixLib/wiki/Test-Management) as well as for automating the merge of the library [IBPSA into AixLib](https://github.com/RWTH-EBC/AixLib/wiki/AixLib-and-Modelica-IBPSA-Library-(IBPSA-Project-1,-former-Annex-60)) and automating the simulation of models with Python. [ModelicaRes](https://github.com/kdavies4/ModelicaRes) is useful for analyzing Modelica result files in Python.
 
 When installing [BuildingsPy](https://github.com/lbl-srg/BuildingsPy) and [ModelicaRes](https://github.com/kdavies4/ModelicaRes) on Windows, we recommend to clone their respective repositories and install the packages by typing `pip install -e <path-to-your-cloned-repository>` into your `cmd` prompt. This is because other **AixLib** developers will also work with the current master of these packages from the repositories instead of with current official release versions. Therefore, using `pip install buildingspy` or `pip install modelicares` may lead to you using different versions than other **AixLib** developers. 
-
-***
-[AixLib and Annex 60](https://github.com/RWTH-EBC/AixLib/wiki/AixLib-and-Annex-60)
