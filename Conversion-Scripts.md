@@ -1,5 +1,3 @@
-# Conversion Scripts
-
 **IMPORTANT:** Read chapter "Migrating to newer libraries" in "[Dymola User Manual Volume 2](https://usermanual.wiki/Pdf/Dymola20User20Manual20Volume202.681485852/view)" for detailed information!
 
 ## Why and when are conversion scripts necessary?
