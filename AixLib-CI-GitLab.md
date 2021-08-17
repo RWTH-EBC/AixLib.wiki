@@ -111,15 +111,15 @@ The variable is used for creating a pull request as well as create a new branch 
 
 This variable is necessary for the StyleCheck und will check the Style of a modelica model (e.g. "StyleModel: AixLib.Airflow.Multizone.DoorDiscretizedOpen")
 
-# Linking gitlab to github
+# Running GitLab-ci for a GitHub repo
 
-You can automatically link your github repo to the gitlab-ci following the guide here:
+You can automatically link your GitHub repo to the GitLab-ci following the guide here:
 https://docs.gitlab.com/ee/ci/ci_cd_for_external_repos/github_integration.html
 
 Additional steps that may are necessary before executing the guide:
 - Make sure the user supplying the personal access token has admin rights
-- Be sure to enable a runner in the created gitlab-repository
-- Set the pages of gitlab (if you're using them) to public
+- Be sure to enable a runner in the created GitLab repository
+- Set the pages of GitLab (if you're using them) to public
 - Once setup, the admin rights can be disabled again (e.g. to maintainer)
 
 ## Mirroring
