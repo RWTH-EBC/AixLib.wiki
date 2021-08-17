@@ -111,8 +111,22 @@ The variable is used for creating a pull request as well as create a new branch 
 
 This variable is necessary for the StyleCheck und will check the Style of a modelica model (e.g. "StyleModel: AixLib.Airflow.Multizone.DoorDiscretizedOpen")
 
+# Linking gitlab to github
+
+You can automatically link your github repo to the gitlab-ci following the guide here:
+https://docs.gitlab.com/ee/ci/ci_cd_for_external_repos/github_integration.html
+
+Additional steps that may are necessary before executing the guide:
+- Make sure the user supplying the personal access token has admin rights
+- Be sure to enable a runner in the created gitlab-repository
+- Set the pages of gitlab (if you're using them) to public
+- Once setup, the admin rights can be disabled again (e.g. to maintainer)
+
 ## Mirroring
+**Note: Possibly outdated.** 
+
 Repository mirroring allows for mirroring of repositories to and from external sources. It can be used to mirror branches, tags, and commits between repositories.
+
 
 ### Pull - [Mirroring](https://docs.gitlab.com/ee/user/project/repository/repository_mirroring.html) 
 Pull: for mirroring a repository from another location to GitLab. . 
