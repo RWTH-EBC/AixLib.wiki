@@ -6,7 +6,7 @@ In order to work with AixLib, you should have a basic understanding of Git and h
 
 If you need to get started with Modelica, we recommend you to work through Michael Tiller's free online book [Modelica by Example](http://book.xogeny.com/) before working with AixLib.
 
-Also, please read this Wiki before you start, especially our [Modelica Guidelines](https://github.com/RWTH-EBC/AixLib/wiki/Modelica-guidelines). Don't worry if not everything makes sense to you on your first read, it already helps to have an overview of what the Wiki contains for future reference.
+Also, please read this Wiki before you start, especially our [Modelica Guidelines](https://github.com/RWTH-EBC/AixLib/wiki/Namespaces). Don't worry if not everything makes sense to you on your first read, it already helps to have an overview of what the Wiki contains for future reference.
 
 In addition, make sure you have the latest version of Dymola on your machine and clone the AixLib repository to your local file system. As you will contribute to the current development of AixLib, switch from the `master` branch to the `development` branch in your local AixLib repository. Now you are ready to start.
 
