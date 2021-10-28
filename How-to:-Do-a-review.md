@@ -1,14 +1,16 @@
 # Check List
 ## The order
-* 	model comment
-* 	extend
-* 	import (but should be avoid where possible)
-* 	replacable package (e.g. Medium)
-* 	parameter (only set a value, if it is almost a 100 % generic value)
-* 	variables
-* 	connectors
-* 	component instances
-* 	protected (within the protected part stick to the same order as above)
+* model comment
+* extend
+* import (but should be avoid where possible)
+* replacable package (e.g. Medium)
+* parameter (only set a value, if it is almost a 100 % generic value)
+* input connectors
+* bidirectional connectors and busses
+* variables
+* component instances
+* output connectors
+* protected (within the protected part stick to the same order as above)
 
 ## Points to take care of
 * Do all paramaters, variables, models, etc. have a description?
