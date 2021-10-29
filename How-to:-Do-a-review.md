@@ -25,10 +25,9 @@
 * Is the [documentation correct](https://github.com/RWTH-EBC/AixLib/wiki/Documentation)?
 * Icons ok? (Avoid images!)
 * Stick to 80 characters per line (as long it makes sense)
-* Check model (F8 in Dymola)
-* Check whole library (AixLib) (F8 in Dymola)
-* Run examples of revised models
-* HTML Check: Will be done by Travis CI
+* Check revised models/packages (F8 in Dymola)
+* Add and run examples of new / revised models
+* Add simulate-and-plot script as regression test for new models ([Link to wiki page](https://github.com/RWTH-EBC/AixLib/wiki/Unit-Tests))!
 
 # What might be helpful?
 
