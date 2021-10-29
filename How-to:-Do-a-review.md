@@ -24,7 +24,7 @@
 * No Absolute paths to files! E.g. search for `C:` or `D:`. Replace with modelica://AixLib/...
 * Is the [documentation correct](https://github.com/RWTH-EBC/AixLib/wiki/Documentation)?
 * Icons ok? (Avoid images!)
-* Stick to 80 characters per line!
+* Stick to 80 characters per line (as long it makes sense)
 * Check model (F8 in Dymola)
 * Check whole library (AixLib) (F8 in Dymola)
 * Run examples of revised models
