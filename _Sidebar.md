@@ -30,8 +30,9 @@
   * [Do a review](https://github.com/RWTH-EBC/AixLib/wiki/How-to:-Do-a-review)
   * [Add images to the Wiki](https://github.com/RWTH-EBC/AixLib/wiki/How-to:-Add-images-to-the-Wiki)
 
-* AixLib CI 
-  * [AixLib-CI-GitLab](https://github.com/RWTH-EBC/AixLib/tree/development/bin)
+* Continuous Integration
+  * [AixLib-CI-GitLab (Link)](https://github.com/RWTH-EBC/AixLib/tree/development/bin)
+  * [GitHub Actions](https://github.com/RWTH-EBC/AixLib/wiki/github-actions)
  
   
   
