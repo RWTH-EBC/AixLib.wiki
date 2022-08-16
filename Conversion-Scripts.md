@@ -4,7 +4,7 @@
 **If you change the name of a model or the name of a model's parameter in AixLib, you have to create a conversion script. This is necessary to automatically change the paths or parameter mapping of the AixLib models that you are using in any other library. You must add the conversion script to the `conversion()` list and increase AixLib's version number in the `annotation()` of AixLib's `package.mo` file.**
 
 **Please note that Dymola offers the possibility to create conversion scripts automatically. We recommend to use this!**
-This ensures that no conversion commands are missing. Only the new library is used for conversion. All inheritances of the old library are lost. Therefore, in case of a renamed connector in the base class, a conversion must be performed for all models that extend from this base class in the old library.
+This ensures that no conversion commands are missing. Only the new library is used for conversion. All inheritances of the old library are lost. Therefore, in case of a renamed connector in the base class, a conversion must be performed for all models that extend from this base class in the old library. This functionality was improved with the latest release of Dymola (2022x). Some additional information how to configure this can be found in [this stackoverflow](https://stackoverflow.com/questions/56174800/how-to-automatically-create-conversion-script-in-dymola) thread.
 
 ## Writing a conversion script
 For instance, a model in AixLib is renamed from `AixLib.Fluid.HeatExchangers.HeaterCooler_T` to `AixLib.Fluid.HeatExchangers.Heater_T`, then in another model the path to this model remains `AixLib.Fluid.HeatExchangers.HeaterCooler_T`. Thus, a conversion script should be created in `./AixLib/Resources/Scripts` and should be named like `ConvertAixLib_from_<x.y.z>_to_<x.y.z+1>.mos`, where <x.y.z> denotes the version number still with the old model path and `z+1` with the new model path.
@@ -59,5 +59,4 @@ convertModifiers("AixLib.Utilities.HeatTransfer.HeatConv_outside", fill("",0), {
 ```
 
 ## Further information
-
 This [Claytex Technical Blog article](https://www.claytex.com/tech-blog/migration-to-newer-library-versions/) also contains helpful information.
