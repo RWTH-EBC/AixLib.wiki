@@ -31,7 +31,7 @@
   * [Add images to the Wiki](https://github.com/RWTH-EBC/AixLib/wiki/How-to:-Add-images-to-the-Wiki)
 
 * Continuous Integration
-  * [AixLib-CI-GitLab (Link)](https://github.com/RWTH-EBC/AixLib/tree/development/bin)
+  * [CI-GitLab (Link)](https://github.com/RWTH-EBC/AixLib/wiki/CI-GitLab)
   * [GitHub Actions](https://github.com/RWTH-EBC/AixLib/wiki/github-actions)
  
   
