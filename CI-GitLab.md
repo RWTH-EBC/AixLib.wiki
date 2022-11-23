@@ -16,6 +16,7 @@ The whole process is automatically triggered by checking into the version contro
 | `git commit -m "ci_check"`           | Check all models         |
 | `git commit -m "ci_regression_test"`           | Start the regression test          |
 | `git commit -m "ci_html"`           | Test only the html of models         |
+| `git commit -m "ci_style_check"`           | Test only the dymola-style of models         |
 | `git commit -m "ci_setting"`           | Test the CI settings         |
 | `git commit -m "ci_trigger_ibpsa"`           | trigger IBPSA merge         |
 | `git commit -m "ci_build_structure"`           | Build the CI structure         |
