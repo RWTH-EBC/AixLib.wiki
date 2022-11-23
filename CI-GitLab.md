@@ -36,3 +36,21 @@ Any non-successful simulation will cause this stage to fall.
 The regressions are performed using the [BuildingsPy library](https://github.com/lbl-srg/BuildingsPy).
 6) and 7)
 Failed regression tests will trigger the preparation of dynamic plots and the deployment of an additional GitLab page, which will display the new and existing, i.e., reference, results based on [Google Charts](https://developers.google.com/chart).
+
+
+## CI Structure 
+
+<p>The CI structure consists of three repositories. </p> 
+<p>1) The AixLib repository is a Github repository where for example Modelica models are. These are to be tested later with the CI. So that the CI pipelines has access to the gitlab templates, a reference to the templates in the template repository with the branch AixLib is made in the .gitlab-ci.yml via the command 'include'.  </p> 
+		
+	include:
+            project: 'EBC/EBC_all/gitlab_ci/templates'
+            ref: AixLib
+            file: 'dymola-ci-tests/.gitlab-ci.yml'  
+
+<p>2) The Template repository contains Gitlab templates according to whose syntax the Gitlab pipeline is later formed and triggered. To run the Dymola-python tests they must be cloned in each pipeline job.</p>  
+<p>3) The Dymola Python interface includes python scripts or tests.</p>
+<img src="https://user-images.githubusercontent.com/40233057/203502875-24faa442-94cd-4ed3-b8d6-7b8fefcba36d.png" width="600"> 
+
+
+
