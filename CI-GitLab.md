@@ -49,8 +49,11 @@ Failed regression tests will trigger the preparation of dynamic plots and the de
             file: 'dymola-ci-tests/.gitlab-ci.yml'  
 
 <p>2) The Template repository contains Gitlab templates according to whose syntax the Gitlab pipeline is later formed and triggered. To run the Dymola-python tests they must be cloned in each pipeline job.</p>  
-<p>3) The Dymola Python interface includes python scripts or tests.</p>
-<img src="https://user-images.githubusercontent.com/40233057/203502875-24faa442-94cd-4ed3-b8d6-7b8fefcba36d.png" width="600"> 
+3) The Dymola_Python_test Repository includes
+ python scripts or tests.
 
+<p>
+<img src="https://user-images.githubusercontent.com/40233057/203502875-24faa442-94cd-4ed3-b8d6-7b8fefcba36d.png" width="600"> 
+</p>
 
 
