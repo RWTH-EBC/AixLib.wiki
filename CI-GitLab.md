@@ -46,7 +46,7 @@ Failed regression tests will trigger the preparation of dynamic plots and the de
 	include:
             project: 'EBC/EBC_all/gitlab_ci/templates'
             ref: AixLib
-            file: 'dymola-ci-tests/.gitlab-ci.yml'  
+            file: 'dymola-ci-tests/ci_templates/.gitlab-ci.yml' 
 
 <p>2) The Template repository contains Gitlab templates according to whose syntax the Gitlab pipeline is later formed and triggered. To run the Dymola-python tests they must be cloned in each pipeline job.</p>  
 3) The Dymola_Python_test Repository includes
