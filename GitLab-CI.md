@@ -41,17 +41,16 @@ Failed regression tests will trigger the preparation of dynamic plots and the de
 
 ## CI Structure 
 
-<p>The CI structure consists of three repositories. </p> 
-<p>1) The AixLib repository is a Github repository where for example Modelica models are. These are to be tested later with the CI. So that the CI pipelines has access to the gitlab templates, a reference to the templates in the template repository with the branch AixLib is made in the .gitlab-ci.yml via the command 'include'.  </p> 
-		
+The CI structure consists of three repositories.
+1. The AixLib repository is a Github repository where for example Modelica models are. These are to be tested later with the CI. So that the CI pipelines has access to the gitlab templates, a reference to the templates in the template repository with the branch AixLib is made in the .gitlab-ci.yml via the command 'include'.  
+```	
 	include:
             project: 'EBC/EBC_all/gitlab_ci/templates'
             ref: AixLib
             file: 'dymola-ci-tests/ci_templates/.gitlab-ci.yml' 
-
-<p>2) The Template repository contains Gitlab templates according to whose syntax the Gitlab pipeline is later formed and triggered. To run the Dymola-python tests they must be cloned in each pipeline job.</p>  
-3) The Dymola_Python_test Repository includes
- python scripts or tests.
+```
+2. The [Template repository](https://git.rwth-aachen.de/EBC/EBC_all/gitlab_ci/templates/-/tree/AixLib) contains Gitlab templates according to whose syntax the Gitlab pipeline is later formed and triggered. To run the Dymola-python tests they must be cloned in each pipeline job. 
+3. The [Dymola_Python_test](https://git.rwth-aachen.de/EBC/EBC_all/gitlab_ci/Dymola_python_tests/-/tree/main/CITests) Repository includes python scripts or tests.
 
 <p>
 <img src="https://user-images.githubusercontent.com/40233057/203502875-24faa442-94cd-4ed3-b8d6-7b8fefcba36d.png" width="600"> 
