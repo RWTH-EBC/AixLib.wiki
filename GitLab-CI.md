@@ -20,7 +20,7 @@ The whole process is automatically triggered by checking into the version contro
 | `git commit -m "ci_setting"`           | Test the CI settings         |
 | `git commit -m "ci_trigger_ibpsa"`           | trigger IBPSA merge         |
 | `git commit -m "ci_build_structure"`           | Build the CI structure         |
-| `git commit -m " <<commit>> [skip ci]`           | Skip the CI pipeline       |
+| `git commit -m " <commit_msg> [skip ci]"`           | Skip the CI pipeline       |
 
 ## What CI Tests are implemented?
 ![aixlib_ci_new](https://user-images.githubusercontent.com/40233057/203280672-d72d7727-4df5-4e8a-bb9c-b241731e3355.svg)
