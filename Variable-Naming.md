@@ -1,6 +1,6 @@
-This is a copy of the IBPSA Project 1 naming convention table (June 2019).
+This is a copy of the IBPSA Project 1 naming convention table (June 2019). # _afu: Einfach nur weg oder darauf verweisen, dass es eine Kopie der buildings Konvention ist?_
 
-## Naming conventions for all libraries
+## Naming conventions
 
 | Meaning                         | Buildings(desired convention)               | AixLib(current version) | SI unit      | Modelica Type                                           |
 |---------------------------------|---------------------------------------------|-------------------------|--------------|---------------------------------------------------------|
@@ -63,6 +63,7 @@ This is a copy of the IBPSA Project 1 naming convention table (June 2019).
 | Width                           | w                                           | width                   | m            | Modelica.SIUnits.Length                                 |
 | Absolute humidity               | X_w                                         | X                       | kg/kg        | Modelica.SIUnits.MassFraction                           |
 | Mass fraction of substance i    | Xi                                          |                         | kg/kg        | Modelica.SIUnits.MassFraction                           |
+
 ## Exception
 
 **There are some exceptions for**
