@@ -63,37 +63,6 @@ This is a copy of the IBPSA Project 1 naming convention table (June 2019).
 | width           |                                             | width                 | w                                           | /          | Width                           | m            | Modelica.SIUnits.Length                                 |
 | x               | X_w                                         | X                     | X_w                                         | /          | Absolute humidity               | kg/kg        | Modelica.SIUnits.MassFraction                           |
 | Xi              | Xi                                          |                       | Xi                                          | /          | Mass fraction of substance i    | kg/kg        | Modelica.SIUnits.MassFraction                           |
-
-
-## Subscripts of variable names
-
-| BuildingsSystems | Annex60  | AixLib       | Buildings | IDEAS        | Meaning                    |
-|------------------|----------|--------------|-----------|--------------|----------------------------|
-| Air              |          | air          | Air       | /            | Air                        |
-| Amb              |          | amb          |           | amb          | Ambient                    |
-| Azi              |          |              | Azi       | azi          | Azimuth                    |
-| constant         | constant | const        |           | /            | Constant value             |
-| Dec              |          |              | Dec       | dec          | Declination                |
-| Deg              |          |              |           | /            | Degree                     |
-| Der              |          |              |           | /            | Derivation                 |
-| Dir              | Dir      | dir          | Dir       | /            | Direct                     |
-| Dif              | Dif      | diff         | Dif       | SolDif / Dif | Diffuse                    |
-| flow             | flow     | flow         | flow      | flow         | Flow of energy or mass     |
-| Hor              | Hor      | horizontal   | Hor       | horizontal   | Horizontal                 |
-| Hr               | Hou      |              | Hou       | /            | Hour                       |
-| Inc              | Inc      |              | Inc       | /            | Incident                   |
-| Layers           |          |              | Lay       | Lay          | Layers of a construction   |
-| Mean             |          |              |           |              | Mean value                 |
-| Nodes            |          |              |           |              | Numerical nodes            |
-| nominal          | nominal  | nominal, nom | nominal   | nominal      | Nominal value              |
-| Sat              | Sat      | sat          | Sat       | /            | Saturation                 |
-| start            | start    | start        | start     | start        | Start value                |
-| Til              | Til      |              | Til       | /            | Tilted                     |
-| Tot              |          |              | Tot       | /            | Total                      |
-| X, Y, Z          |          |              |           | /            | Subscripts of the 3D space |
-| Ver              |          |              |           | vertical     | Vertical                   |
-| Zen              |          |              | Zen       | zen          | Zenith                     |
-
 ## Exception
 
 **There are some exceptions for**
