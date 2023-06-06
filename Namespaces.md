@@ -20,5 +20,7 @@ Names of models, blocks and packages should start with an upper-case letter and 
 The **instance name** of a component is always displayed in its icon (= text string "%name") in **blue colour**. A connector class has the instance name definition in the diagram layer and not in the icon layer.
 If displayed, **parameter values**, e.g. resistance, mass, gear ratio, are displayed in the icon in **black colour** in a smaller font size as the instance name.
 
+## Sensor Names
+Sensors are named in the following format: Sen<Measurement><FlowDirection>. Measurement and flow direction are used as explained above. The resulting sensor names for temperature sensors in both flow directions (supply and return) would be `SenTSup` and `SenTRet`
 ***
 [Architecture](https://github.com/RWTH-EBC/AixLib/wiki/Architecture)
