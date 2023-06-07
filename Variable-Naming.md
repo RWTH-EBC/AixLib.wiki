@@ -1,5 +1,7 @@
 This is a copy of the IBPSA Project 1 naming convention table (June 2019). # _afu: Einfach nur weg oder darauf verweisen, dass es eine Kopie der buildings Konvention ist?_
 
+## Naming conventions
+
 | Meaning                         | Buildings(desired convention)               | AixLib(current version) | SI unit      | Modelica Type                                            |
 |---------------------------------|---------------------------------------------|-------------------------|--------------|----------------------------------------------------------|
 | Area                            | A                                           | A, area                 | m2           | Modelica.Units.SI.Area                                   |
@@ -61,6 +63,36 @@ This is a copy of the IBPSA Project 1 naming convention table (June 2019). # _af
 | Width                           | w                                           | width                   | m            | Modelica.Units.SI.Length                                 |
 | Absolute humidity               | X_w                                         | X                       | kg/kg        | Modelica.Units.SI.MassFraction                           |
 | Mass fraction of substance i    | Xi                                          |                         | kg/kg        | Modelica.Units.SI.MassFraction                           |
+
+## Subscripts of variable names
+
+|           Meaning          | Buildings |    AixLib    |
+|:--------------------------:|:---------:|:------------:|
+| Air                        | Air       | air          |
+| Ambient                    |           | amb          |
+| Azimuth                    | Azi       |              |
+| Constant value             |           | const        |
+| Declination                | Dec       |              |
+| Degree                     |           |              |
+| Derivation                 |           |              |
+| Direct                     | Dir       | dir          |
+| Diffuse                    | Dif       | diff         |
+| Flow of energy or mass     | flow      | flow         |
+| Horizontal                 | Hor       | horizontal   |
+| Hour                       | Hou       |              |
+| Incident                   | Inc       |              |
+| Layers of a construction   | Lay       |              |
+| Mean value                 |           |              |
+| Numerical nodes            |           |              |
+| Nominal value              | nominal   | nominal, nom |
+| Saturation                 | Sat       | sat          |
+| Start value                | start     | start        |
+| Tilted                     | Til       |              |
+| Total                      | Tot       |              |
+| Subscripts of the 3D space |           |              |
+| Vertical                   |           |              |
+| Zenith                     | Zen       |              |
+
 
 ## Exception
 
