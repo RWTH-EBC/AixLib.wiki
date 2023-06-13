@@ -34,7 +34,7 @@ You might come across failed regression tests, because the results after you cha
 
 2. The results still should be the same:
   * You made changes to a model that were required, maybe even a bugfix but this changed the results. But in this case the new results are correct or at least "more correct" than the old.
-&#8594; in this case you have to update the reference results. This again can be done by the CI, you simply need to delete the existing `<full_model_path>.txt` under `AixLib\Resources\ReferenceResults\Dymola`. The CI will check if a `.mos` script exists, but no `.txt` regression results and create them. After deleting the existing reference results and pushing this to remote branch, the CI will create the results and push them directly to the branch.
+&#8594; in this case you have to update the reference results. This again can be done by the CI, you simply need to delete the existing `<full_model_path>.txt` under `AixLib\Resources\ReferenceResults\Dymola`. The CI will check if a `.mos` script exists, but no `.txt` regression results and create them. After deleting the existing reference results and pushing this to remote branch, the CI will create the results and push them directly to the branch. Please make sure that a pull request already exists, otherwise the CI won't create reference results.
 
 For the Creation of reference results, you simply need to add the corresponding `.mos`script and push it to the remote branch. The CI will then generate the reference results in the same way as the update described above.
 
