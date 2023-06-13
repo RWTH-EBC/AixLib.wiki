@@ -12,7 +12,6 @@ The whole process is automatically triggered by checking into the version contro
 | `git commit -m "ci_create_model_wh"`          | create a whitelist with models that failed the check job         | 
 | `git commit -m "ci_create_html_wh"`           | create a whitelist with models that should not go through the html check         | 
 | `git commit -m "ci_create_example_wh"`           | create a whitelist with models that failed the simulate job         |
-| `git commit -m "ci_update_ref"`           | update reference results         |
 | `git commit -m "ci_simulate"`           | Simulate all examples         |
 | `git commit -m "ci_check"`           | Check all models         |
 | `git commit -m "ci_regression_test"`           | Start the regression test          |
