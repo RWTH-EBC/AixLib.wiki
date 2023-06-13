@@ -6,7 +6,8 @@ Typical actions are translating and linking the application parts, but in princi
 Usually, not only the entire system is rebuilt, but also automated tests are performed and software metrics are created to measure software quality. 
 The whole process is automatically triggered by checking into the version control system.
 
-## CI commands  
+## Interaction with the CI 
+### CI commands  
 | CI Command     | Description      | 
 | :------------- | :-------------: | 
 | `git commit -m "ci_create_model_wh"`          | create a whitelist with models that failed the check job         | 
@@ -21,6 +22,19 @@ The whole process is automatically triggered by checking into the version contro
 | `git commit -m "ci_trigger_ibpsa"`           | trigger IBPSA merge         |
 | `git commit -m "ci_build_structure"`           | Build the CI structure         |
 | `git commit -m " <commit_msg> [skip ci]"`           | Skip the CI pipeline       |
+
+### How to update/create reference results?
+You might come across failed regression tests, because the results after you changed something in a model might differ from the results before.Regression testing is particularly useful for showing changes in results. These can be intentional changes, but also unintentional ones. Especially for the last case, the check is useful, because it prevents accidental errors from creeping into the library. In more detail, there are two groups of reasons why a regression test fails:
+1. The model results still should be the same:
+  * You changed a model that is used in others models that you were not aware of
+  * You simply changed a model you didn't want to change
+  * You made a mistake in your modeling
+
+&#8594; In this case you need to fix your errors, so that the model again fits the existing regression results
+
+2. The results still should be the same:
+  * You made changes to a model that were required, maybe even a bugfix but this changed the results. But in this case the new results are correct or at least "more correct" than the old.
+&#8594; in this case you have to update the reference results. This again can be done by the CI, you simply need to delete the existing `<full_model_path>.txt` under `AixLib\Resources\ReferenceResults\Dymola`. The CI will check if a `.mos` script exists, but no `.txt` regression results and create them. After deleting the existing reference results and pushing this to remote branch, the CI will create the results and push them directly to the branch.
 
 ## What CI Tests are implemented?
 ![aixlib_ci_new](https://user-images.githubusercontent.com/40233057/203280672-d72d7727-4df5-4e8a-bb9c-b241731e3355.svg)
