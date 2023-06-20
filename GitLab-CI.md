@@ -24,7 +24,7 @@ The whole process is automatically triggered by checking into the version contro
 | `git commit -m " <commit_msg> [skip ci]"`           | Skip the CI pipeline       |
 
 ### How to update/create reference results?
-You might come across failed regression tests, because the results after you changed something in a model might differ from the results before.Regression testing is particularly useful for showing changes in results. These can be intentional changes, but also unintentional ones. Especially for the last case, the check is useful, because it prevents accidental errors from creeping into the library. In more detail, there are two groups of reasons why a regression test fails:
+You might come across failed regression tests, because the results after you changed something in a model might differ from the results before. Regression testing is particularly useful for showing changes in results. These can be intentional changes, but also unintentional ones. Especially for the last case, the check is useful, because it prevents accidental errors from creeping into the library. In more detail, there are two groups of reasons why a regression test fails:
 1. The model results still should be the same:
   * You changed a model that is used in others models that you were not aware of
   * You simply changed a model you didn't want to change
@@ -33,7 +33,7 @@ You might come across failed regression tests, because the results after you cha
 &#8594; In this case you need to fix your errors, so that the model again fits the existing regression results
 
 2. The results still should be the same:
-  * You made changes to a model that were required, maybe even a bugfix but this changed the results. But in this case the new results are correct or at least "more correct" than the old.
+  * You made changes to a model that were required, maybe even a bugfix but this changed the results. But in this case the new results are correct or at least "more correct" than the old ones.
 &#8594; in this case you have to update the reference results. This again can be done by the CI, you simply need to delete the existing `<full_model_path>.txt` under `AixLib\Resources\ReferenceResults\Dymola`. The CI will check if a `.mos` script exists, but no `.txt` regression results and create them. After deleting the existing reference results and pushing this to remote branch, the CI will create the results and push them directly to the branch. Please make sure that a pull request already exists, otherwise the CI won't create reference results.
 
 For the Creation of reference results, you simply need to add the corresponding `.mos`script and push it to the remote branch. The CI will then generate the reference results in the same way as the update described above.
