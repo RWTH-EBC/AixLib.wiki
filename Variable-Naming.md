@@ -6,7 +6,6 @@ Meaning | Buildings | AixLib | SI unit | Modelica Type
 -- | -- | -- | -- | --
 Absolute   humidity | X_w | X, hum | kg/kg | Modelica.Units.SI.MassFraction
 Air path   flow exponent | m | m | 1 | Real
-Angle in   radiant | ang |   | rad | Modelica.Units.SI.Angle
 Area | A | A, area | m2 | Modelica.Units.SI.Area
 Convective   heat transfer coeff. | hCon | hCon | W/(m2.K) | Modelica.Units.SI.SurfaceCoefficientOfHeatTransfer
 Current | I, i | I | A | Modelica.Units.SI.Current
