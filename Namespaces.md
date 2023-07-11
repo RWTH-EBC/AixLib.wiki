@@ -1,26 +1,63 @@
+For naming, follow the conventions of the [Buildings.UsersGuide](https://simulationresearch.lbl.gov/modelica/releases/latest/help/Buildings_UsersGuide.html#Buildings.UsersGuide.Conventions). Further details or deviations are explained below.
+
 ## General
-Class, instance and constant names are written in upper and lower case letters and may contain numbers, e.g., `ElectricCurrent`. An underscore is only used at the end of a name to characterize a lower or upper index, e.g., `pin_a`.
-
-## Class Names
-**Class names** start always with an upper case letter.
-
-## Instance Names
-**Instance names**, i.e., names of component instances and of variables (with the exception of constants), start usually with a lower case letter with only a few exceptions if this is common sense (such as `T` for a temperature variable).
+Class, instance and constant names may contain numbers.
 
 ## Constant Names
-**Constant names**, i.e., names of variables declared with the `constant` prefix, start usually with a upper case letter with only a few exceptions if this is common sense  e.g. `pi`, `cp`.
-
-## Parameter and Variable Names
-Parameter and variables names are usually a character, such as `T` for temperature and `p` for pressure, or a combination of the first three characters of a word, such as `higPreSetPoi` for high pressure set point. In Addition see chapter [Variable Naming](https://github.com/RWTH-EBC/AixLib/wiki/Variable-Naming). 
-
-## Model, Block and Package Names
-Names of models, blocks and packages should start with an upper-case letter and be a noun or a noun with a combination of adjectives and nouns. Use camel-case notation to combine multiple words, such as `HeatTransfer`.
-
-## Displayed Names
-The **instance name** of a component is always displayed in its icon (= text string "%name") in **blue colour**. A connector class has the instance name definition in the diagram layer and not in the icon layer.
-If displayed, **parameter values**, e.g. resistance, mass, gear ratio, are displayed in the icon in **black colour** in a smaller font size as the instance name.
+**Constant names**, i.e., names of variables declared with the `constant` prefix, usually start with an upper case letter with only a few exceptions if this is common sense  e.g. `pi`, `cp`.
 
 ## Sensor Names
 Sensors are named in the following format: Sen\<Measurement\>\<FlowDirection\>. Measurement and flow direction are used as explained above. The resulting sensor names for instances of temperature sensors in both flow directions (supply and return) would be `senTSup` and `senTRet`
+
+## Frequently used strings
+- Start variables: e.g. T_start, p_start ...
+- Indices of ports: e.g. port_a, port_b, heatPort_x1, heatPort_x2, radiationPort_in, radiationPort_out ...
+- Constant variables: e.g. x_const ...
+- Bus connector: [here](https://github.com/RWTH-EBC/AixLib/wiki/Expandable-connector-(bus-connector)-in-systems-package)
+
+## Exceptions
+The following table contains variable names that do not conform to the naming conventions in the [Buildings.UsersGuide](https://simulationresearch.lbl.gov/modelica/releases/latest/help/Buildings_UsersGuide.html#Buildings.UsersGuide.Conventions). A distinction is made between existing naming(s), for example due to old models, and desired naming as chosen exceptions from the convention. It is not (yet) a complete list of all exceptions to the naming conventions.
+
+
+|              Meaning              |               Existing naming(s)              | Desired naming |  SI unit |                       Modelica type                      |
+|:---------------------------------:|:---------------------------------------------:|:--------------:|:--------:|:--------------------------------------------------------:|
+| Absolute   humidity               | X, hum                                        | X              | kg/kg    | Modelica.Units.SI.MassFraction                           |
+| Air path   flow exponent          | m                                             |                | 1        | Real                                                     |
+| Area                              | A, area                                       | A              | m2       | Modelica.Units.SI.Area                                   |
+| Convective   heat transfer coeff. | hCon                                          |                | W/(m2.K) | Modelica.Units.SI.SurfaceCoefficientOfHeatTransfer       |
+| Current                           | I                                             | I              | A        | Modelica.Units.SI.Current                                |
+| Density                           | rho in .Movers but d in .Sensors   and .Media |                | kg/m3    | Modelica.Units.SI.Density                                |
+| Diameter                          | diameter, d, D, diam                          |                | m        | Modelica.Units.SI.Diameter                               |
+| Efficiency                        | eta, eff                                      |                | 1        | Modelica.Units.SI.Efficiency                             |
+| Electrical   resistance           | R                                             | R              | Ohm      | Modelica.Units.SI.Resistance                             |
+| Heat                              | Q                                             | Q              | J        | Modelica.Units.SI.Heat                                   |
+| Heat   capacity                   | C                                             | C              | J/K      | Modelica.Units.SI.HeatCapacity                           |
+| Heat   conductivity               | lambda, k                                     |                | W/(m.K)  | Modelica.Units.SI.ThermalConductivity                    |
+| Height                            | height, h                                     |                | m        | Modelica.Units.SI.Length                                 |
+| Internal   energy                 | U                                             | U              | J        | Modelica.Units.SI.Energy                                 |
+| Kinematic   viscosity             | nu                                            |                | m2/s     | Real                                                     |
+| Latitude   of the location        | lat, Latitude, latitude                       |                | deg      | Modelica.Units.SI.Angle                                  |
+| Length                            | length                                        |                | m        | Modelica.Units.SI.Length                                 |
+| Longitude   of the location       | Longitude                                     |                | deg      | BuildingSystems.Types.Angle_deg                          |
+| Long-wave   emittance             | eps, a, emissivity                            |                | 1        | Modelica.Units.SI.Emissivity                             |
+| Mass                              | m                                             | m              | kg       | Modelica.Units.SI.Mass                                   |
+| Number   of something (1,2,3,...) | n, N                                          |                | 1        | Real                                                     |
+| Prandtl   number                  | Pr                                            |                | 1        | Modelica.Units.SI.PrandtlNumber                          |
+| Relative   humidity               | relHum, phi                                   |                | 1        | Real                                                     |
+| Reynolds   number                 | Re                                            |                | 1        | Modelica.Units.SI.ReynoldsNumber                         |
+| Short-wave   absorptance          | solar_absorptance                             |                | 1        | BuildingSystems.Types.Absorptance                        |
+| Solar   irradiation               | H, I                                          |                | W/m2     | Modelica.Units.SI.RadiantEnergyFluenceRate               |
+| Spec.   heat capacity (const. p)  | cp                                            |                | J/(kg.K) | Modelica.Units.SI.SpecificHeatCapacityAtConstantPressure |
+| Specific   enthalpy               | h                                             |                | J/kg     | Modelica.Units.SI.SpecificEnthalpy                       |
+| Specific   heat capacity          | c                                             |                | J/(kg.K) | Modelica.Units.SI.SpecificHeatCapacity                   |
+| Thermal   conductance             | UA, C                                         |                | W/K      | Modelica.Units.SI.ThermalConductance                     |
+| Thickness                         | thickness, d, s                               |                | m        | Modelica.Units.SI.Thickness                              |
+| Time                              | time                                          |                | s        | Modelica.Units.SI.Time                                   |
+| Transmittance                     | tau                                           |                | 1        | Real                                                     |
+| Velocity                          | v, velocity                                   |                | m/s      | Modelica.Units.SI.Velocity                               |
+| Voltage                           | V                                             |                | V        | Modelica.Units.SI.Voltage                                |
+| Volume                            | V, vol, volume                                |                | m3       | Modelica.Units.SI.Volume                                 |
+| Width                             | width                                         |                | m        | Modelica.Units.SI.Length                                 |
+
 ***
 [Architecture](https://github.com/RWTH-EBC/AixLib/wiki/Architecture)
