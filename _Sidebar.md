@@ -14,7 +14,6 @@
    * [Behind the Scenes](https://github.com/RWTH-EBC/AixLib/wiki/Behind-the-Scenes)
 * Modelica Guidelines
    * [Namespaces](https://github.com/RWTH-EBC/AixLib/wiki/Namespaces)
-       * [Variable Naming](https://github.com/RWTH-EBC/AixLib/wiki/Variable-Naming)
    * [Architecture](https://github.com/RWTH-EBC/AixLib/wiki/Architecture)
    * [Type Declarations](https://github.com/RWTH-EBC/AixLib/wiki/Type-Declarations)
    * [Equations](https://github.com/RWTH-EBC/AixLib/wiki/Equations)
