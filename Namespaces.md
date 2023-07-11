@@ -24,40 +24,40 @@ The following table contains variable names that do not conform to the naming co
 | Absolute   humidity               | X, hum                                        | X              | kg/kg    | Modelica.Units.SI.MassFraction                           |
 | Air path   flow exponent          | m                                             |                | 1        | Real                                                     |
 | Area                              | A, area                                       | A              | m2       | Modelica.Units.SI.Area                                   |
-| Convective   heat transfer coeff. | hCon                                          |                | W/(m2.K) | Modelica.Units.SI.SurfaceCoefficientOfHeatTransfer       |
+| Convective   heat transfer coeff. | hCon                                          | hCon           | W/(m2.K) | Modelica.Units.SI.SurfaceCoefficientOfHeatTransfer       |
 | Current                           | I                                             | I              | A        | Modelica.Units.SI.Current                                |
-| Density                           | rho in .Movers but d in .Sensors   and .Media |                | kg/m3    | Modelica.Units.SI.Density                                |
-| Diameter                          | diameter, d, D, diam                          |                | m        | Modelica.Units.SI.Diameter                               |
-| Efficiency                        | eta, eff                                      |                | 1        | Modelica.Units.SI.Efficiency                             |
+| Density                           | rho in .Movers but d in .Sensors   and .Media | rho            | kg/m3    | Modelica.Units.SI.Density                                |
+| Diameter                          | diameter, d, D, diam                          | d              | m        | Modelica.Units.SI.Diameter                               |
+| Efficiency                        | eta, eff                                      | eta            | 1        | Modelica.Units.SI.Efficiency                             |
 | Electrical   resistance           | R                                             | R              | Ohm      | Modelica.Units.SI.Resistance                             |
 | Heat                              | Q                                             | Q              | J        | Modelica.Units.SI.Heat                                   |
 | Heat   capacity                   | C                                             | C              | J/K      | Modelica.Units.SI.HeatCapacity                           |
-| Heat   conductivity               | lambda, k                                     |                | W/(m.K)  | Modelica.Units.SI.ThermalConductivity                    |
-| Height                            | height, h                                     |                | m        | Modelica.Units.SI.Length                                 |
+| Heat   conductivity               | lambda, k                                     | lambda         | W/(m.K)  | Modelica.Units.SI.ThermalConductivity                    |
+| Height                            | height, h                                     | height         | m        | Modelica.Units.SI.Length                                 |
 | Internal   energy                 | U                                             | U              | J        | Modelica.Units.SI.Energy                                 |
-| Kinematic   viscosity             | nu                                            |                | m2/s     | Real                                                     |
-| Latitude   of the location        | lat, Latitude, latitude                       |                | deg      | Modelica.Units.SI.Angle                                  |
-| Length                            | length                                        |                | m        | Modelica.Units.SI.Length                                 |
-| Longitude   of the location       | Longitude                                     |                | deg      | BuildingSystems.Types.Angle_deg                          |
-| Long-wave   emittance             | eps, a, emissivity                            |                | 1        | Modelica.Units.SI.Emissivity                             |
+| Kinematic   viscosity             | nu                                            | nu             | m2/s     | Real                                                     |
+| Latitude   of the location        | lat, Latitude, latitude                       | lat            | deg      | Modelica.Units.SI.Angle                                  |
+| Length                            | length                                        | len            | m        | Modelica.Units.SI.Length                                 |
+| Longitude   of the location       | Longitude                                     | lon            | deg      | BuildingSystems.Types.Angle_deg                          |
+| Long-wave   emittance             | eps, a, emissivity                            | eps            | 1        | Modelica.Units.SI.Emissivity                             |
 | Mass                              | m                                             | m              | kg       | Modelica.Units.SI.Mass                                   |
-| Number   of something (1,2,3,...) | n, N                                          |                | 1        | Real                                                     |
-| Prandtl   number                  | Pr                                            |                | 1        | Modelica.Units.SI.PrandtlNumber                          |
-| Relative   humidity               | relHum, phi                                   |                | 1        | Real                                                     |
-| Reynolds   number                 | Re                                            |                | 1        | Modelica.Units.SI.ReynoldsNumber                         |
-| Short-wave   absorptance          | solar_absorptance                             |                | 1        | BuildingSystems.Types.Absorptance                        |
-| Solar   irradiation               | H, I                                          |                | W/m2     | Modelica.Units.SI.RadiantEnergyFluenceRate               |
-| Spec.   heat capacity (const. p)  | cp                                            |                | J/(kg.K) | Modelica.Units.SI.SpecificHeatCapacityAtConstantPressure |
-| Specific   enthalpy               | h                                             |                | J/kg     | Modelica.Units.SI.SpecificEnthalpy                       |
-| Specific   heat capacity          | c                                             |                | J/(kg.K) | Modelica.Units.SI.SpecificHeatCapacity                   |
-| Thermal   conductance             | UA, C                                         |                | W/K      | Modelica.Units.SI.ThermalConductance                     |
-| Thickness                         | thickness, d, s                               |                | m        | Modelica.Units.SI.Thickness                              |
-| Time                              | time                                          |                | s        | Modelica.Units.SI.Time                                   |
-| Transmittance                     | tau                                           |                | 1        | Real                                                     |
-| Velocity                          | v, velocity                                   |                | m/s      | Modelica.Units.SI.Velocity                               |
-| Voltage                           | V                                             |                | V        | Modelica.Units.SI.Voltage                                |
-| Volume                            | V, vol, volume                                |                | m3       | Modelica.Units.SI.Volume                                 |
-| Width                             | width                                         |                | m        | Modelica.Units.SI.Length                                 |
+| Number   of something (1,2,3,...) | n, N                                          | n              | 1        | Real                                                     |
+| Prandtl   number                  | Pr                                            | Pr             | 1        | Modelica.Units.SI.PrandtlNumber                          |
+| Relative   humidity               | relHum, phi                                   | relHum         | 1        | Real                                                     |
+| Reynolds   number                 | Re                                            | Re             | 1        | Modelica.Units.SI.ReynoldsNumber                         |
+| Short-wave   absorptance          | solar_absorptance                             | solabs         | 1        | BuildingSystems.Types.Absorptance                        |
+| Solar   irradiation               | H, I                                          | H              | W/m2     | Modelica.Units.SI.RadiantEnergyFluenceRate               |
+| Spec.   heat capacity (const. p)  | cp                                            | cp             | J/(kg.K) | Modelica.Units.SI.SpecificHeatCapacityAtConstantPressure |
+| Specific   enthalpy               | h                                             | h              | J/kg     | Modelica.Units.SI.SpecificEnthalpy                       |
+| Specific   heat capacity          | c                                             | c              | J/(kg.K) | Modelica.Units.SI.SpecificHeatCapacity                   |
+| Thermal   conductance             | UA, C                                         | UA             | W/K      | Modelica.Units.SI.ThermalConductance                     |
+| Thickness                         | thickness, d, s                               | s              | m        | Modelica.Units.SI.Thickness                              |
+| Time                              | time                                          | time           | s        | Modelica.Units.SI.Time                                   |
+| Transmittance                     | tau                                           | tau            | 1        | Real                                                     |
+| Velocity                          | v, velocity                                   | vel            | m/s      | Modelica.Units.SI.Velocity                               |
+| Voltage                           | V                                             | V              | V        | Modelica.Units.SI.Voltage                                |
+| Volume                            | V, vol, volume                                | vol            | m3       | Modelica.Units.SI.Volume                                 |
+| Width                             | width                                         | width          | m        | Modelica.Units.SI.Length                                 |
 
 ***
 [Architecture](https://github.com/RWTH-EBC/AixLib/wiki/Architecture)
