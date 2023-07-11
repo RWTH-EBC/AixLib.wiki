@@ -13,7 +13,10 @@ Sensors are named in the following format: Sen\<Measurement\>\<FlowDirection\>. 
 - Start variables: e.g. T_start, p_start ...
 - Indices of ports: e.g. port_a, port_b, heatPort_x1, heatPort_x2, radiationPort_in, radiationPort_out ...
 - Constant variables: e.g. x_const ...
-- Bus connector: [here](https://github.com/RWTH-EBC/AixLib/wiki/Expandable-connector-(bus-connector)-in-systems-package)
+
+## Bus Connector
+For further guidelines concerning expandable connectors refer to [bus connector conventions](https://github.com/RWTH-EBC/AixLib/wiki/Expandable-connector-(bus-connector)-in-systems-package).
+
 
 ## Exceptions
 The following table contains variable names that do not conform to the naming conventions in the [Buildings.UsersGuide](https://simulationresearch.lbl.gov/modelica/releases/latest/help/Buildings_UsersGuide.html#Buildings.UsersGuide.Conventions). A distinction is made between existing naming(s), for example due to old models, and desired naming as chosen exceptions from the convention. It is not (yet) a complete list of all exceptions to the naming conventions.
