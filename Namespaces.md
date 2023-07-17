@@ -46,7 +46,7 @@ The following table contains variable names that do not conform to the naming co
 | Mass                              | m                                             | m              | kg       | Modelica.Units.SI.Mass                                   |
 | Number   of something (1,2,3,...) | n, N                                          | n              | 1        | Real                                                     |
 | Prandtl   number                  | Pr                                            | Pr             | 1        | Modelica.Units.SI.PrandtlNumber                          |
-| Relative   humidity               | relHum, phi                                   | relHum         | 1        | Real                                                     |
+| Relative   humidity               | relHum, phi                                   | phi         | 1        | Real                                                     |
 | Reynolds   number                 | Re                                            | Re             | 1        | Modelica.Units.SI.ReynoldsNumber                         |
 | Short-wave   absorptance          | solar_absorptance                             | solabs         | 1        | BuildingSystems.Types.Absorptance                        |
 | Solar   irradiation               | H, I                                          | H              | W/m2     | Modelica.Units.SI.RadiantEnergyFluenceRate               |
@@ -59,7 +59,7 @@ The following table contains variable names that do not conform to the naming co
 | Transmittance                     | tau                                           | tau            | 1        | Real                                                     |
 | Velocity                          | v, velocity                                   | vel            | m/s      | Modelica.Units.SI.Velocity                               |
 | Voltage                           | V                                             | V              | V        | Modelica.Units.SI.Voltage                                |
-| Volume                            | V, vol, volume                                | vol            | m3       | Modelica.Units.SI.Volume                                 |
+| Volume                            | V, vol, volume                                | V            | m3       | Modelica.Units.SI.Volume                                 |
 | Width                             | width                                         | width          | m        | Modelica.Units.SI.Length                                 |
 
 ***
