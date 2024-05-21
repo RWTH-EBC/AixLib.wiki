@@ -24,7 +24,7 @@ The following table contains variable names that do not conform to the naming co
 
 |              Meaning              |               Existing naming(s)              | Desired naming |  SI unit |                       Modelica type                      |
 |:---------------------------------:|:---------------------------------------------:|:--------------:|:--------:|:--------------------------------------------------------:|
-| Absolute   humidity               | X, hum                                        | X              | kg/kg    | Modelica.Units.SI.MassFraction                           |
+| Absolute   humidity               | X, hum                                        | absHum              | kg/kg    | Modelica.Units.SI.MassFraction                           |
 | Air path   flow exponent          | m                                             |                | 1        | Real                                                     |
 | Area                              | A, area                                       | A              | m2       | Modelica.Units.SI.Area                                   |
 | Convective   heat transfer coeff. | hCon                                          | hCon           | W/(m2.K) | Modelica.Units.SI.SurfaceCoefficientOfHeatTransfer       |
@@ -32,8 +32,7 @@ The following table contains variable names that do not conform to the naming co
 | Density                           | rho in .Movers but d in .Sensors   and .Media | rho            | kg/m3    | Modelica.Units.SI.Density                                |
 | Diameter                          | diameter, d, D, diam                          | d              | m        | Modelica.Units.SI.Diameter                               |
 | Efficiency                        | eta, eff                                      | eta            | 1        | Modelica.Units.SI.Efficiency                             |
-| Electrical   resistance           | R                                             | R              | Ohm      | Modelica.Units.SI.Resistance                             |
-| Heat                              | Q                                             | Q              | J        | Modelica.Units.SI.Heat                                   |
+| Electrical   resistance           | R                                             | R              | Ohm      | Modelica.Units.SI.Resistance                             * *                                   |
 | Heat   capacity                   | C                                             | C              | J/K      | Modelica.Units.SI.HeatCapacity                           |
 | Heat   conductivity               | lambda, k                                     | lambda         | W/(m.K)  | Modelica.Units.SI.ThermalConductivity                    |
 | Height                            | height, h                                     | height         | m        | Modelica.Units.SI.Length                                 |
@@ -46,7 +45,7 @@ The following table contains variable names that do not conform to the naming co
 | Mass                              | m                                             | m              | kg       | Modelica.Units.SI.Mass                                   |
 | Number   of something (1,2,3,...) | n, N                                          | n              | 1        | Real                                                     |
 | Prandtl   number                  | Pr                                            | Pr             | 1        | Modelica.Units.SI.PrandtlNumber                          |
-| Relative   humidity               | relHum, phi                                   | phi         | 1        | Real                                                     |
+| Relative   humidity               | relHum, phi                                   | relHum         | 1        | Real                                                     |
 | Reynolds   number                 | Re                                            | Re             | 1        | Modelica.Units.SI.ReynoldsNumber                         |
 | Short-wave   absorptance          | solar_absorptance                             | solabs         | 1        | BuildingSystems.Types.Absorptance                        |
 | Solar   irradiation               | H, I                                          | H              | W/m2     | Modelica.Units.SI.RadiantEnergyFluenceRate               |
