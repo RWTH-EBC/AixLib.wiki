@@ -23,7 +23,7 @@
     * [Add images to the Wiki](https://github.com/RWTH-EBC/AixLib/wiki/How-to:-Add-images-to-the-Wiki)
   * Important tools 
     * [Simulation automation and post-processing](https://github.com/RWTH-EBC/AixLib/wiki/Important-Tools#automation-and-postprocessing)
-    * [Tools interfacing with AixLib](https://github.com/RWTH-EBC/AixLib/wiki/Tools-interfacing-with-AixLib)
+    * [Tools interfacing with AixLib](https://github.com/RWTH-EBC/AixLib/wiki/Important-Tools#generative-tools-interfacing-with-aixlib)
 * **Contribution guide**
   * [Git Workflow](https://github.com/RWTH-EBC/AixLib/wiki/Git-workflow)
    * [Structure of Repository](https://github.com/RWTH-EBC/AixLib/wiki/Structure-of-AixLib-Repository)
