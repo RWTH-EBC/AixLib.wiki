@@ -1,9 +1,24 @@
 # Table of contents
 * **Getting started**
   * [Introduction](https://github.com/RWTH-EBC/AixLib/wiki/Introduction)
-  * [Installation Guide](https://github.com/RWTH-EBC/AixLib/wiki/Installation-Guide)
-  * [Modelica Basics](https://github.com/RWTH-EBC/AixLib/wiki/Modelica-Basics)
+  * [Installation guide](https://github.com/RWTH-EBC/AixLib/wiki/Installation-Guide)
+  * [Modelica basics](https://github.com/RWTH-EBC/AixLib/wiki/Modelica-Basics)
   * [Development history and related libraries](https://github.com/RWTH-EBC/AixLib/wiki/Development-history-and-related-libraries)
+* **Modeling guide**
+  * **Modelica Guidelines**
+   * [Namespaces](https://github.com/RWTH-EBC/AixLib/wiki/Namespaces)
+   * [Architecture](https://github.com/RWTH-EBC/AixLib/wiki/Architecture)
+   * [Type Declarations](https://github.com/RWTH-EBC/AixLib/wiki/Type-Declarations)
+   * [Equations](https://github.com/RWTH-EBC/AixLib/wiki/Equations)
+   * [Functions](https://github.com/RWTH-EBC/AixLib/wiki/Functions)
+   * [Documentation](https://github.com/RWTH-EBC/AixLib/wiki/Documentation)
+   * [Conversion Scripts](https://github.com/RWTH-EBC/AixLib/wiki/Conversion-Scripts)
+  * [**Contribute to AixLib**](https://github.com/RWTH-EBC/AixLib/wiki/Contribute-to-AixLib)
+   * [Make your first contribution](https://github.com/RWTH-EBC/AixLib/wiki/First-contribution)
+   * [Report an error/suggest an improvement](https://github.com/RWTH-EBC/AixLib/wiki/Report-an-error)
+   * [Add a new model](https://github.com/RWTH-EBC/AixLib/wiki/Adding-a-new-model)
+   * [Problems during contribution process](https://github.com/RWTH-EBC/AixLib/wiki/Problems-during-contribution-process)
+   * [Versioning, Releasing and IBPSA merge](https://github.com/RWTH-EBC/AixLib/wiki/Versioning-and-Releasing)
 * [**Simulation automation and post-processing**](https://github.com/RWTH-EBC/AixLib/wiki/Simulation-automation)
 
 * **How to contribute**
@@ -12,23 +27,11 @@
 * Developer-Guide
    * [Requirements](https://github.com/RWTH-EBC/AixLib/wiki/Requirements-and-dependencies)
    * [Test Management](https://github.com/RWTH-EBC/AixLib/wiki/Test-Management)
-* [Contribute to AixLib](https://github.com/RWTH-EBC/AixLib/wiki/Contribute-to-AixLib)
-   * [Make your first contribution](https://github.com/RWTH-EBC/AixLib/wiki/First-contribution)
-   * [Report an error/suggest an improvement](https://github.com/RWTH-EBC/AixLib/wiki/Report-an-error)
-   * [Add a new model](https://github.com/RWTH-EBC/AixLib/wiki/Adding-a-new-model)
-   * [Problems during contribution process](https://github.com/RWTH-EBC/AixLib/wiki/Problems-during-contribution-process)
-   * [Versioning, Releasing and IBPSA merge](https://github.com/RWTH-EBC/AixLib/wiki/Versioning-and-Releasing)
+
 * [Git Workflow](https://github.com/RWTH-EBC/AixLib/wiki/Git-workflow)
    * [Structure of Repository](https://github.com/RWTH-EBC/AixLib/wiki/Structure-of-AixLib-Repository)
    * [Behind the Scenes](https://github.com/RWTH-EBC/AixLib/wiki/Behind-the-Scenes)
-* Modelica Guidelines
-   * [Namespaces](https://github.com/RWTH-EBC/AixLib/wiki/Namespaces)
-   * [Architecture](https://github.com/RWTH-EBC/AixLib/wiki/Architecture)
-   * [Type Declarations](https://github.com/RWTH-EBC/AixLib/wiki/Type-Declarations)
-   * [Equations](https://github.com/RWTH-EBC/AixLib/wiki/Equations)
-   * [Functions](https://github.com/RWTH-EBC/AixLib/wiki/Functions)
-   * [Documentation](https://github.com/RWTH-EBC/AixLib/wiki/Documentation)
-   * [Conversion Scripts](https://github.com/RWTH-EBC/AixLib/wiki/Conversion-Scripts)
+
 * How to ...
   * [Conditional input connectors](https://github.com/RWTH-EBC/AixLib/wiki/How-to:-Conditional-input-connectors)
   * [Expandable/Bus Connectors](https://github.com/RWTH-EBC/AixLib/wiki/Expandable-connector-(bus-connector)-in-systems-package)
