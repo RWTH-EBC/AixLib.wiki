@@ -1,5 +1,5 @@
 # Table of contents
-* Getting started
+* **Getting started**
   * [Introduction](https://github.com/RWTH-EBC/AixLib/wiki/Introduction)
   * [Modelica Basics](https://github.com/RWTH-EBC/AixLib/wiki/Modelica-Basics)
 * 
