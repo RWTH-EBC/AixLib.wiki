@@ -1,0 +1,1 @@
+If you need an introduction to [Modelica](https://modelica.org/), we recommend Michael Tiller's free online book [Modelica by Example](http://book.xogeny.com/).
