@@ -1,6 +1,7 @@
 # Table of contents
 * **Getting started**
   * [Introduction](https://github.com/RWTH-EBC/AixLib/wiki/Introduction)
+  * [Installation Guide](https://github.com/RWTH-EBC/AixLib/wiki/Installation-Guide)
   * [Modelica Basics](https://github.com/RWTH-EBC/AixLib/wiki/Modelica-Basics)
   * [Library Setup](https://github.com/RWTH-EBC/AixLib/wiki/AixLib-and-Modelica-IBPSA-Library-(IBPSA-Project-1,-former-Annex-60))
 * 
