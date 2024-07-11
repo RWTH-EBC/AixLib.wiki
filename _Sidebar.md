@@ -19,7 +19,7 @@
     *  [Dymola Python Interface](https://github.com/RWTH-EBC/AixLib/wiki/How-to:-Dymola-Python-Interface)
     * [Structure a Building Performance Simulation](https://github.com/RWTH-EBC/AixLib/wiki/How-to:-Structure-a-Building-Performance-Simulation)
   * Important tools around AixLib
-    * [Simulation automation and post-processing](https://github.com/RWTH-EBC/AixLib/wiki/Important-Tools#automation-and-postprocessing)
+    * [Simulation automation and post-processing](https://github.com/RWTH-EBC/AixLib/wiki/Important-Tools#simulation-automation-and-postprocessing)
     * [Tools interfacing with AixLib](https://github.com/RWTH-EBC/AixLib/wiki/Important-Tools#generative-tools-interfacing-with-aixlib)
 * **Contribution guide**
   * [Git Workflow](https://github.com/RWTH-EBC/AixLib/wiki/Git-workflow)
