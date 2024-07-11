@@ -3,7 +3,7 @@
   * [Introduction](https://github.com/RWTH-EBC/AixLib/wiki/Introduction)
   * [Installation Guide](https://github.com/RWTH-EBC/AixLib/wiki/Installation-Guide)
   * [Modelica Basics](https://github.com/RWTH-EBC/AixLib/wiki/Modelica-Basics)
-  * [Development history and related libraries](https://github.com/RWTH-EBC/AixLib/wiki/Development history and related libraries)
+  * [Development history and related libraries](https://github.com/RWTH-EBC/AixLib/wiki/Development-history-and-related-libraries)
 * 
 * User-Guide
 * Developer-Guide
