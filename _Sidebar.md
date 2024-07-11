@@ -1,7 +1,8 @@
 # Table of contents
-* [Introduction](https://github.com/RWTH-EBC/AixLib/wiki/Introduction)
-
-* Modelica Basics
+* Starting
+  * [Introduction](https://github.com/RWTH-EBC/AixLib/wiki/Introduction)
+  * [Modelica Basics](https://github.com/RWTH-EBC/AixLib/wiki/Modelica-Basics)
+* 
 * User-Guide
 * Developer-Guide
    * [Requirements](https://github.com/RWTH-EBC/AixLib/wiki/Requirements-and-dependencies)
