@@ -2,6 +2,7 @@
 * **Getting started**
   * [Introduction](https://github.com/RWTH-EBC/AixLib/wiki/Introduction)
   * [Modelica Basics](https://github.com/RWTH-EBC/AixLib/wiki/Modelica-Basics)
+  * [Library Setup](https://github.com/RWTH-EBC/AixLib/wiki/AixLib-and-Modelica-IBPSA-Library-(IBPSA-Project-1,-former-Annex-60))
 * 
 * User-Guide
 * Developer-Guide
