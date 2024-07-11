@@ -4,7 +4,10 @@
   * [Installation Guide](https://github.com/RWTH-EBC/AixLib/wiki/Installation-Guide)
   * [Modelica Basics](https://github.com/RWTH-EBC/AixLib/wiki/Modelica-Basics)
   * [Development history and related libraries](https://github.com/RWTH-EBC/AixLib/wiki/Development-history-and-related-libraries)
-* 
+* [**Simulation automation and post-processing**](https://github.com/RWTH-EBC/AixLib/wiki/Simulation-automation)
+
+* **How to contribute**
+* ****
 * User-Guide
 * Developer-Guide
    * [Requirements](https://github.com/RWTH-EBC/AixLib/wiki/Requirements-and-dependencies)
