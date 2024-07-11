@@ -33,8 +33,8 @@
     * [Problems during contribution process](https://github.com/RWTH-EBC/AixLib/wiki/Problems-during-contribution-process)
     * [Versioning, Releasing and IBPSA merge](https://github.com/RWTH-EBC/AixLib/wiki/Versioning-and-Releasing)
   * Other Stuff
-   * [Requirements](https://github.com/RWTH-EBC/AixLib/wiki/Requirements-and-dependencies)
-   * [Test Management](https://github.com/RWTH-EBC/AixLib/wiki/Test-Management)
+    * [Requirements](https://github.com/RWTH-EBC/AixLib/wiki/Requirements-and-dependencies)
+    * [Test Management](https://github.com/RWTH-EBC/AixLib/wiki/Test-Management)
   * Continuous Integration
     * [GitLab-CI](https://github.com/RWTH-EBC/AixLib/wiki/GitLab-CI)
     * [GitHub Actions](https://github.com/RWTH-EBC/AixLib/wiki/github-actions)
