@@ -15,7 +15,3 @@ In connection with AixLib, various tools have been developed that utilize AixLib
 ## Simulation automation and Postprocessing
 
 ## Generative Tools interfacing with AixLib
-
-##  [sub-section](child.md#sub-section)
-
-
