@@ -25,3 +25,5 @@ How to **merge the IBPSA core library into the AixLib** is explained [here](http
 
 # Related libraries
 1-2 SÄtze + Link auf AixLib Paper
+
+https://2022.american.conference.modelica.org/documents/01_papers/02_full/1_Wullhorst.pdf
