@@ -18,7 +18,7 @@
     * [Expandable/Bus Connectors](https://github.com/RWTH-EBC/AixLib/wiki/Expandable-connector-(bus-connector)-in-systems-package)
     *  [Dymola Python Interface](https://github.com/RWTH-EBC/AixLib/wiki/How-to:-Dymola-Python-Interface)
     * [Structure a Building Performance Simulation](https://github.com/RWTH-EBC/AixLib/wiki/How-to:-Structure-a-Building-Performance-Simulation)
-  * Important tools 
+  * Important tools around AixLib
     * [Simulation automation and post-processing](https://github.com/RWTH-EBC/AixLib/wiki/Important-Tools#automation-and-postprocessing)
     * [Tools interfacing with AixLib](https://github.com/RWTH-EBC/AixLib/wiki/Important-Tools#generative-tools-interfacing-with-aixlib)
 * **Contribution guide**
