@@ -5,7 +5,7 @@
   * [Modelica basics](https://github.com/RWTH-EBC/AixLib/wiki/Modelica-Basics)
   * [Development history and related libraries](https://github.com/RWTH-EBC/AixLib/wiki/Development-history-and-related-libraries)
 * **Modeling and simulation guide**
-  * Modelica Guidelines
+  * Modelica guidelines
     * [Namespaces](https://github.com/RWTH-EBC/AixLib/wiki/Namespaces)
     * [Architecture](https://github.com/RWTH-EBC/AixLib/wiki/Architecture)
     * [Type Declarations](https://github.com/RWTH-EBC/AixLib/wiki/Type-Declarations)
@@ -34,12 +34,12 @@
     * [Add a new model](https://github.com/RWTH-EBC/AixLib/wiki/Adding-a-new-model)
     * [Problems during contribution process](https://github.com/RWTH-EBC/AixLib/wiki/Problems-during-contribution-process)
     * [Versioning, Releasing and IBPSA merge](https://github.com/RWTH-EBC/AixLib/wiki/Versioning-and-Releasing)
-  * Other Stuff
+  * Model quality management
     * [Requirements](https://github.com/RWTH-EBC/AixLib/wiki/Requirements-and-dependencies)
     * [Test Management](https://github.com/RWTH-EBC/AixLib/wiki/Test-Management)
-  * Continuous Integration
-    * [GitLab-CI](https://github.com/RWTH-EBC/AixLib/wiki/GitLab-CI)
-    * [GitHub Actions](https://github.com/RWTH-EBC/AixLib/wiki/github-actions)
+    * Continuous Integration
+      * [GitLab-CI](https://github.com/RWTH-EBC/AixLib/wiki/GitLab-CI)
+      * [GitHub Actions](https://github.com/RWTH-EBC/AixLib/wiki/github-actions)
  
   
   
