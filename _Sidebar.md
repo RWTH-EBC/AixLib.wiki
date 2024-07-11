@@ -18,9 +18,6 @@
     * [Expandable/Bus Connectors](https://github.com/RWTH-EBC/AixLib/wiki/Expandable-connector-(bus-connector)-in-systems-package)
     *  [Dymola Python Interface](https://github.com/RWTH-EBC/AixLib/wiki/How-to:-Dymola-Python-Interface)
     * [Structure a Building Performance Simulation](https://github.com/RWTH-EBC/AixLib/wiki/How-to:-Structure-a-Building-Performance-Simulation)
-    * [Exclude files or folders from merge](https://github.com/RWTH-EBC/AixLib/wiki/How-to:-Exclude-files-or-folder-from-merge)
-    * [Do a review](https://github.com/RWTH-EBC/AixLib/wiki/How-to:-Do-a-review)
-    * [Add images to the Wiki](https://github.com/RWTH-EBC/AixLib/wiki/How-to:-Add-images-to-the-Wiki)
   * Important tools 
     * [Simulation automation and post-processing](https://github.com/RWTH-EBC/AixLib/wiki/Important-Tools#automation-and-postprocessing)
     * [Tools interfacing with AixLib](https://github.com/RWTH-EBC/AixLib/wiki/Important-Tools#generative-tools-interfacing-with-aixlib)
@@ -34,6 +31,9 @@
     * [Add a new model](https://github.com/RWTH-EBC/AixLib/wiki/Adding-a-new-model)
     * [Problems during contribution process](https://github.com/RWTH-EBC/AixLib/wiki/Problems-during-contribution-process)
     * [Versioning, Releasing and IBPSA merge](https://github.com/RWTH-EBC/AixLib/wiki/Versioning-and-Releasing)
+    * [Exclude files or folders from merge](https://github.com/RWTH-EBC/AixLib/wiki/How-to:-Exclude-files-or-folder-from-merge)
+    * [Do a review](https://github.com/RWTH-EBC/AixLib/wiki/How-to:-Do-a-review)
+    * [Add images to the Wiki](https://github.com/RWTH-EBC/AixLib/wiki/How-to:-Add-images-to-the-Wiki)
   * Model quality management
     * [Requirements](https://github.com/RWTH-EBC/AixLib/wiki/Requirements-and-dependencies)
     * [Test Management](https://github.com/RWTH-EBC/AixLib/wiki/Test-Management)
