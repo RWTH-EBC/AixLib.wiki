@@ -2,5 +2,4 @@ If you need an introduction to [Modelica](https://modelica.org/), we recommend M
 
 [Spoken tutorials](https://spoken-tutorial.org/tutorial-search/?search_foss=OpenModelica&search_language=English) for beginners are available for the modeling and simulation environment [OpenModelica](https://openmodelica.org/).
 
-To start using Modelica, run some of the example models of the **AixLib** library. Make variations in these examples by changing values of model parameters or by replacing existing component models by other components of the **AixLib** library or the **MSL** (Modelica Standard Library). The example models can be found in the packages **Examples**.
-
+To start using Modelica, run some of the example models of the **AixLib** library. The example models can be found in the packages **Examples**. Make variations in these examples by changing values of model parameters or by replacing existing component models by other components of the **AixLib** library or the **MSL** ([Modelica Standard Library](https://github.com/modelica/ModelicaStandardLibrary)). The **MSL** is automatically loaded when starting [Dymola](https://www.3ds.com/products/catia/dymola) or [OpenModelica](https://openmodelica.org/).
