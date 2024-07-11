@@ -21,7 +21,9 @@
     * [Exclude files or folders from merge](https://github.com/RWTH-EBC/AixLib/wiki/How-to:-Exclude-files-or-folder-from-merge)
     * [Do a review](https://github.com/RWTH-EBC/AixLib/wiki/How-to:-Do-a-review)
     * [Add images to the Wiki](https://github.com/RWTH-EBC/AixLib/wiki/How-to:-Add-images-to-the-Wiki)
-  * [Simulation automation and post-processing](https://github.com/RWTH-EBC/AixLib/wiki/Simulation-automation)
+  * Important tools 
+    * [Simulation automation and post-processing](https://github.com/RWTH-EBC/AixLib/wiki/Simulation-automation)
+    * [Tools interfacing with AixLib](https://github.com/RWTH-EBC/AixLib/wiki/Tools-interfacing-with-AixLib)
 * **Contribution guide**
   * [Git Workflow](https://github.com/RWTH-EBC/AixLib/wiki/Git-workflow)
    * [Structure of Repository](https://github.com/RWTH-EBC/AixLib/wiki/Structure-of-AixLib-Repository)
