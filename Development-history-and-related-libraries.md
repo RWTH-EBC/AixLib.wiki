@@ -1,3 +1,4 @@
+# Development history
 **AixLib** is intended to be used for building performance simulation by engineers, researchers, and students. In the past, development of Modelica libraries for building performance simulation suffered from uncoordinated parallel development and incompatibility between different libraries. In order to overcome this unsatisfying situation, several developer groups have joined forces within the Annex 60 project (http://www.iea-annex60.org) of the International Energy Agency's Energy in Buildings and Communities Programme. Together, these groups have developed the [Annex 60 library](https://github.com/iea-annex60/modelica-annex60), that was intended as a common base library for other Modelica building libraries for end-users. By using common base classes, the aim is to ensure compatibility between different libraries. The development ran between 2012 and 2017 through the Annex 60 project and continues through the [IBPSA Project 1](https://ibpsa.github.io/project1) of the International Building Performance Simulation Association (IBPSA).  
 
 Taken from the description of the [Annex 60 library](https://github.com/iea-annex60/modelica-annex60):
@@ -21,3 +22,6 @@ This concept is also illustrated by the following figure:
 ![Scheme of different libraries using the Annex 60 library](https://cloud.githubusercontent.com/assets/5516900/13010562/b3fb9820-d1a2-11e5-8814-fee7ce592e7f.png)
 
 How to **merge the IBPSA core library into the AixLib** is explained [here](https://github.com/RWTH-EBC/AixLib/wiki/Versioning-and-Releasing)
+
+# Related libraries
+1-2 SÄtze + Link auf AixLib Paper
