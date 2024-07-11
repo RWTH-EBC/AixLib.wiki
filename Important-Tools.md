@@ -12,7 +12,7 @@ In connection with AixLib, various tools have been developed that utilize AixLib
 
 
 
-## Automation and Postprocessing
+## Simulation automation and Postprocessing
 
 ## Generative Tools interfacing with AixLib
 
