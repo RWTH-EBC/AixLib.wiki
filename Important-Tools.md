@@ -16,13 +16,13 @@ In connection with AixLib, various tools have been developed that utilize AixLib
 For Simulation automation and postprocessing we recommend the tools [ebcpy](https://github.com/RWTH-EBC/ebcpy) and [AixCaliBuHA](https://github.com/RWTH-EBC/AixCaliBuHA). Please use the links to get familiar. The following gives you only a short overview:
 
 
-[ebcpy](https://github.com/RWTH-EBC/ebcpy)
-* **Simulation automation** with a Dymola Api in Python
-* **Postprocessing** of simulation results (independent from **Simulation automation**)
-* **FMU Simulation** to interact with the model during the simulation 
+* [ebcpy](https://github.com/RWTH-EBC/ebcpy)
+* * **Simulation automation** with a Dymola Api in Python
+* * **Postprocessing** of simulation results (independent from **Simulation automation**)
+* * **FMU Simulation** to interact with the model during the simulation 
 
 
-[AixCaliBuHA](https://github.com/RWTH-EBC/AixCaliBuHA) allows calibrating simulation models based on time series data like measurements.
+* [AixCaliBuHA](https://github.com/RWTH-EBC/AixCaliBuHA) allows calibrating simulation models based on time series data like measurements.
 
 ## Generative Tools interfacing with AixLib
 [TEASER](https://github.com/RWTH-EBC/TEASER) can be used to create building simulation models based on easy to create parametric models in Python. TEASER is the way to go, to create the models for the ReducedOrder Package inside the ThermalZone package of AixLib.
