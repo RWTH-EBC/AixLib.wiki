@@ -1,4 +1,4 @@
-In order to use **AixLib**, you will need a simulation environment supporting the modeling language Modelica:
+In order to use **AixLib**, you need a simulation environment supporting the modeling language Modelica:
 * We recommend the commercial tool [Dymola](http://www.3ds.com/products-services/catia/products/dymola)
 * As an alternative the non-commercial tool [OpenModelica](https://www.openmodelica.org/) can be used but a few AixLib models won´t work
 
