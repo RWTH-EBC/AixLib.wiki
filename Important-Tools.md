@@ -25,9 +25,11 @@ For Simulation automation and postprocessing we recommend the tools [ebcpy](http
 * [AixCaliBuHA](https://github.com/RWTH-EBC/AixCaliBuHA) allows calibrating simulation models based on time series data like measurements.
 
 ## Generative Tools interfacing with AixLib
-[TEASER](https://github.com/RWTH-EBC/TEASER) can be used to create building simulation models based on easy to create parametric models in Python. TEASER is the way to go, to create the models for the ReducedOrder Package inside the ThermalZone package of AixLib.
+* [TEASER](https://github.com/RWTH-EBC/TEASER) can be used to create building simulation models based on easy to create parametric models in Python. TEASER is the way to go, to create the models for the ReducedOrder Package inside the ThermalZone package of AixLib.
 
-[uesgraphs](https://github.com/RWTH-EBC/uesgraphs) is a framework that enables the user to create district heating models on the basis of geo-data. The models use models like pipe-models from the **AixLib**. 
-[bim2sim](https://github.com/BIM2SIM/bim2sim) is a framework that enables the user to create simulation models for multiple domains (Building Performance Simulation (BPS), Heating Ventilation and Air Conditiong (HVAC) simulation and more) based on Building Information Modeling (BIM) data in form of IFC. The created HVAC models use the AixLib and the created BPS models uses TEASER to create AixLib Modelica models as well.
+* [uesgraphs](https://github.com/RWTH-EBC/uesgraphs) is a framework that enables the user to create district heating models on the basis of geo-data. The models use models like pipe-models from the **AixLib**. 
+
+
+* [bim2sim](https://github.com/BIM2SIM/bim2sim) is a framework that enables the user to create simulation models for multiple domains (Building Performance Simulation (BPS), Heating Ventilation and Air Conditiong (HVAC) simulation and more) based on Building Information Modeling (BIM) data in form of IFC. The created HVAC models use the AixLib and the created BPS models uses TEASER to create AixLib Modelica models as well.
 
 
