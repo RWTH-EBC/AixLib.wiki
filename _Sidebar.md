@@ -1,5 +1,9 @@
 # Table of contents
-* Basics
+* [Introduction](https://github.com/RWTH-EBC/AixLib/wiki/Introduction)
+
+* Modelica Basics
+* User-Guide
+* Developer-Guide
    * [Requirements](https://github.com/RWTH-EBC/AixLib/wiki/Requirements-and-dependencies)
    * [AixLib and Modelica IBPSA Library (IBPSA Project 1, former Annex 60)](https://github.com/RWTH-EBC/AixLib/wiki/AixLib-and-Modelica-IBPSA-Library-(IBPSA-Project-1,-former-Annex-60))
    * [Test Management](https://github.com/RWTH-EBC/AixLib/wiki/Test-Management)
