@@ -21,6 +21,7 @@
   * [Important tools around AixLib](https://github.com/RWTH-EBC/AixLib/wiki/Important-Tools)
     * [Simulation automation and post-processing](https://github.com/RWTH-EBC/AixLib/wiki/Important-Tools#simulation-automation-and-postprocessing)
     * [Tools interfacing with AixLib](https://github.com/RWTH-EBC/AixLib/wiki/Important-Tools#generative-tools-interfacing-with-aixlib)
+  * [Move from HeatPump to ModularReversible](https://github.com/RWTH-EBC/AixLib/wiki/Switch-from-model-HeatPump-to-ModularReversible)
 * **Contribution guide**
   * [Git Workflow](https://github.com/RWTH-EBC/AixLib/wiki/Git-workflow)
    * [Structure of Repository](https://github.com/RWTH-EBC/AixLib/wiki/Structure-of-AixLib-Repository)
