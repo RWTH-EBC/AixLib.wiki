@@ -1,4 +1,4 @@
-If you need an introduction to [Modelica](https://modelica.org/), we recommend Michael Tiller's free online book [Modelica by Example](http://book.xogeny.com/) and the [Modelica Tutorial](https://mbe.modelica.university/). Although the [Modelica Tutorial](https://modelica.org/documents/ModelicaTutorial14.pdf) is for an older version (Modelica 1.4), it is still instructive and relevant to understand the concepts of the language.
+If you need an introduction to [Modelica](https://modelica.org/), we recommend Michael Tiller's free online book [Modelica by Example](https://mbe.modelica.university/). Although the [Modelica Tutorial](https://modelica.org/documents/ModelicaTutorial14.pdf) is for an older version (Modelica 1.4), it is still instructive and relevant to understand the concepts of the language.
 
 [Spoken tutorials](https://spoken-tutorial.org/tutorial-search/?search_foss=OpenModelica&search_language=English) for beginners are available for the modeling and simulation environment [OpenModelica](https://openmodelica.org/).
 
